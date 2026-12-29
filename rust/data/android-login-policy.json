@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "product": "nvshen-daily",
+  "revision": 1796078099595735800,
+  "minimum_sequence": 0,
+  "allow_rollback": false,
+  "release": {
+    "schema": 1,
+    "product": "nvshen-daily",
+    "version": "0.2.0",
+    "build": "android-xigu-2129",
+    "sequence": 202612010004,
+    "size": 64101672,
+    "sha256": "bf76bd09b9ffa38b34d22bc5d583dcd59e2aceaf19cd28029ffb6e44e1730cdc",
+    "url": "https://github.com/scxshhree/nvshen-daily-releases/releases/download/android-202612010004/NvshenDaily-Android-202612010004-bf76bd09b9ff.apk",
+    "notes": "新增女神魅之章渠道SDK账号登录、原包配置本机加密导入及换机携带。可选更新；无游戏规则或日常任务改版。",
+    "published_at": 1796078099,
+    "signature": "S0FACl7advWVCRjh9YGnyuqQaqbrnOKAH5tOgpoSJY42CCJfKHWB/qyQckplvNtvOm9ao/2ZWSQ2Z7RGQwebCg=="
+  },
+  "android": {
+    "package_name": "com.nvshen.workbench.preview",
+    "architecture": "aarch64",
+    "version_code": 2129
+  },
+  "signature": "n3M2JUZQjkdyJg4lbthP+XR+QXrCPZfZ1OE3B5awlpuRqyZ008hi30u03xN8BHsT3qmOitLIHAywQwoQ7kQgCA=="
+}

@@ -1,0 +1,213 @@
+{
+ "_note": "活动刷新周期（供框架按周期分类）。只读实测产出，未发任何写/领奖命令。",
+ "_generated": "Read-only activity cadence observations.",
+ "_evidence_tiers": {
+  "Observed": "本会话实测回包 / 源码直读 / 配置直读",
+  "Inferred": "由实测时间差或已确证映射推导",
+  "Assumed": "假设，附验证动作"
+ },
+ "_sampling_caveat": {
+  "single_sample": true,
+  "why": "只采到一个时间点（2026-10-12），服务端只下发 end_time / remain_sec，**不下发 start_time**，所以单个活动的绝对周期无法从一次采样直接读出。",
+  "how_periods_were_derived": [
+   "① 同批活动共享同一绝对结束时刻 ⇒ 存在批次轮换（Observed）",
+   "② 主批与长批结束时刻相差恰好 604800s = 7 天（Observed）",
+   "③ 主批两名成员的服务端 args_key=24 字段带**字面日期区间**，均为 7 天（Observed）",
+   "④ 主题卡池配置 data_get_rules 的字面活动时间只有 7 天 / 14 天两档（Observed，10×7 + 10×14）"
+  ]
+ },
+ "timestamp_convention": {
+  "note": "★ 服务端 16605 返回的是 **23:59:59** 形式的绝对时间戳（该日最后一秒），而 16601 用 remain_sec 反算会得到次日 **00:00:00**（+15s 漂移）。两者是同一瞬间，只是表示法不同。",
+  "example": "1791993599 = 2026-10-14 23:59:59（周三） ≡ 2026-10-15 00:00:00（周四）"
+ },
+ "anchor": {
+  "weekday": 4,
+  "weekday_cn": "周四",
+  "hour": 0,
+  "boundary_ts": 1791993599,
+  "boundary_str": "2026-10-14 23:59:59（周三）≡ 2026-10-15 00:00（周四）",
+  "tier": "Inferred",
+  "evidence": "26 个活动（主批）共享同一绝对结束时刻 1791993599（16605 实测）；长批结束时刻 1792598399 与之相差恰好 604800s = 7×86400s。",
+  "note": "本服轮换锚点（Inferred，需跨周实测确证）"
+ },
+ "authoritative_oracles": {
+  "16605": {
+   "desc": "按 bid 批量查 → status[{bid, code, end_time}]，end_time 是**绝对 Unix 时间戳**",
+   "coverage": "39/39 个在开活动，其中 32 个 code==1 有 end_time，7 个无",
+   "src": "protos.json recv.16605"
+  },
+  "16660": {
+   "desc": "兑换类活动 → holiday_exchanges[{bid, end_time, exchange_name}]，绝对时间戳",
+   "coverage": "3 个（993075 / 993067 / 993057）",
+   "src": "protos.json recv.16660"
+  },
+  "10925": {
+   "desc": "{id=cli_type} → {status, int_args[0] = 绝对结束时间戳}",
+   "coverage": "14 个去重 cli_type，其中 4 个有值（544 / 621 / 635 / 636）",
+   "src": "protos.json recv.10925；消费者 game/mainui/icon/function_icon_vo.lua:75 self.end_time = self.int_args[1].val"
+  },
+  "30116": {
+   "desc": "週一補給专用 → {end_time}（**相对剩余秒**，不是绝对时间戳）",
+   "measured": "end_time=29359 → 采样时刻+29359s = 2026-10-13 00:00:00",
+   "src": "protos.json recv.30116"
+  },
+  "16603": {
+   "desc": "{bid} → {remain_sec, aim_list, args[]}；args_key=24 带**字面日期区间**，args_key=1/2 对主题卡池 = group_id / 抽数",
+   "src": "config 侧 action_constants.lua:163 ActivityFestvalTime=24；game/activity_new/view/hero_theme_summon.lua:182 group_id = arr_args[1].args_val"
+  }
+ },
+ "batches_by_end_instant": {
+  "_desc": "★ 按 16605 绝对 end_time 分桶（权威）。这是框架最实用的分组：同桶 = 同一时刻一起轮换。",
+  "1791820799": {"str": "2026-10-12 23:59:59（周一，=今晚）", "bids": [91022]},
+  "1791993599": {"str": "2026-10-14 23:59:59（周三）≡ 10-15 00:00 周四", "bids": [91305, 93018, 93208, 97002, 97060, 97062, 991026, 991027, 991047, 991057, 991080, 991099, 991113, 991115, 991118, 991123, 991304, 993014, 993057, 993059, 993105, 997021, 997031, 997032, 997061, 997063], "n": 26},
+  "1792079999": {"str": "2026-10-15 23:59:59（周四）", "bids": [993067, 993075]},
+  "1792166399": {"str": "2026-10-16 23:59:59（周五）", "bids": [91006]},
+  "1792598399": {"str": "2026-10-21 23:59:59（周三）≡ 10-22 00:00 周四", "bids": [997019, 97006]}
+ },
+ "buckets": {
+  "weekly": {
+   "cn": "每周活动",
+   "period_days": 7,
+   "tier": "Observed（主批成员）/ Inferred（同桶外推）",
+   "evidence": "① 26 个 bid 共享绝对 end_time=1791993599（16605 实测）；② 其中 991027 雙節簽到 / 997061 簽到有禮 的 16603 args_key=24 服务端下发的字面日期区间分别为 '2025.1.9-1.15' 与 '2025.1.16-1.22'，**均为 7 天**；③ 长批 end 与其相差恰好 604800s=7 天。",
+   "bids": [91305, 93018, 93208, 97002, 97060, 97062, 991026, 991027, 991047, 991057, 991080, 991099, 991113, 991115, 991118, 991123, 991304, 993014, 993057, 993059, 993075, 993105, 993107, 997021, 997031, 997032, 997061, 997063]
+  },
+  "biweekly": {
+   "cn": "双周活动",
+   "period_days": 14,
+   "tier": "Inferred",
+   "evidence": "① 997019/97006 的绝对 end_time=1792598399，比主批晚恰好 604800s=7 天 ⇒ 同起点、时长多 7 天 ⇒ 14 天（Observed 时间差）；② 两者同属 复合主题卡池 家族（holiday_composite_theme_data.lua，8 个 group），实测同时开 2 个且结束时刻相差 7 天（997021 group9 → 10-14，997019 group8 → 10-21）⇒ 14 天池、每周滚动错开（Inferred）；③ 993067 的 16603 args[1]=11 → HolidayThemePoolData.data_get_rules[11] 活动时间 '12月29日-1月11日' = 14 天（Observed 映射 + Inferred 周期）。",
+   "bids": [993067, 997019, 97006]
+  },
+  "daily": {
+   "cn": "每日活动",
+   "period_days": 1,
+   "tier": "Inferred",
+   "evidence": "91022 累計充值 的绝对 end_time=1791820799=**今晚（10-12 周一）24:00**，是全部 39 个里最早的边界，且不在任何批次锚点上；消费面板 game/action/view/action_acc_charge_panel.lua:147 有「今日累充」语义（aim_args_key=3 val=1）。",
+   "bids": [91022]
+  },
+  "permanent": {
+   "cn": "常驻活动",
+   "period_days": 0,
+   "tier": "Observed",
+   "evidence": "16605 对这 6 个返回 code!=1（**无 end_time**）；10925 对其 cli_type（546/550/551/0/13）返回 status=0 且 int_args 为空；16601 里 remain_sec==0。三条独立证据一致 ⇒ 无倒计时、无时间轮换。991021 積天豪禮 的 holiday_client_data.lua:52 luxury_rules 明写「15檔獎勵為一輪，領取滿15檔獎勵自動刷新第二輪」⇒ 它按**进度**刷新，不按时间。",
+   "bids": [991008, 991021, 991050, 993103, 993108, 993109]
+  },
+  "other": {
+   "cn": "其他（周期未定）",
+   "period_days": -1,
+   "tier": "Assumed",
+   "evidence": "91006 孤立单桶（1792166399），无同批活动可做时间差推算；config game/mall/view/charge_time_panel.lua:19 只有 self.holiday_bid = 91006，无周期字段。",
+   "bids": [91006]
+  }
+ },
+ "per_bid": {
+  "91305": {"title": "累計充值", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "end_str": "2026-10-14 23:59:59", "tier": "Inferred", "evidence": "16605 end_time=1791993599，与主批 26 个完全同桶"},
+  "93018": {"title": "盛典活躍挑戰", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "93208": {"title": "精英招募", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "97002": {"title": "速戰達人", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "97060": {"title": "奪寶奇兵", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "97062": {"title": "累充豪禮", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "991026": {"title": "星願禮包", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "991027": {"title": "雙節簽到", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Observed", "evidence": "★ 16605 end=1791993599 同主批；且 16603 args_key=24 args_str='2025.1.9-1.15' ⇒ **服务端自述 7 天**（config 侧字段名 ActivityFestvalTime=24，action_constants.lua:163）"},
+  "991047": {"title": "投資計劃", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "991057": {"title": "専屬升星", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599（16603 无回包，走专用链 29200 家族）"},
+  "991080": {"title": "折扣商城", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "991099": {"title": "鑽石周卡", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599；名字含「周卡」；action_constants.lua:307 diamond_week=991099"},
+  "991113": {"title": "單筆豪禮", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "991115": {"title": "限時商城", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "991118": {"title": "源晶商城", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "991123": {"title": "專武升格", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "991304": {"title": "精英周卡", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599；名字含「周卡」"},
+  "993014": {"title": "升星有禮", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "993057": {"title": "專武淬煉", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599；16660 holiday_exchanges end_time=1791993599 一致"},
+  "993059": {"title": "寶石戰靈", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599；10925 cli_type=544 → int_args[0]=1791993599（独立第二源印证）"},
+  "993075": {"title": "緋刃出鞘", "period_days": 7, "bucket": "weekly", "end_abs": 1792079999, "tier": "Inferred", "evidence": "16605 end=1792079999（10-15 23:59:59）；16660 兑换 end_time 一致；16603 args[1]=19 → HolidayThemePoolData.data_get_rules[19] 活动时间 '5月15日-5月21日' = **7 天**（hero_theme_summon.lua:182 确证 args[1]=group_id）。★ 与 993067 同桶但周期不同 ⇒ 起点错开"},
+  "993105": {"title": "盛典祈願", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599；30111 end_time=207260 → 2026-10-14 23:59:40 一致"},
+  "993107": {"title": "週一補給", "period_days": 7, "bucket": "weekly", "end_abs": 1791820800, "end_str": "2026-10-13 00:00:00（周二）", "tier": "Observed", "evidence": "★ 16601 里 remain_sec==0（看似常驻），但 10925 {id=621} 返回 status=1 int_args[0]=**1791820800**，且 30116 end_time=29359 → 采样时刻+29359s = 2026-10-13 00:00:00，两源一致 ⇒ **周一开启、当日 24:00 结束**，出现周期 7 天（实例时长 1 天）。config: action_constants.lua:357 mondaygify=993107"},
+  "997021": {"title": "海淵塞壬", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599；10925 cli_type=636 → int_args[0]=1791993599（独立第二源印证）"},
+  "997031": {"title": "限時兌換", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "997032": {"title": "尊享禮包", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+  "997061": {"title": "簽到有禮", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Observed", "evidence": "★ 16605 end=1791993599 同主批；且 16603 args_key=24 args_str='2025.1.16-1.22' ⇒ **服务端自述 7 天**；config 侧 function_data.lua:623 名「七日簽到」"},
+  "997063": {"title": "尊享禮包", "period_days": 7, "bucket": "weekly", "end_abs": 1791993599, "tier": "Inferred", "evidence": "16605 同桶 1791993599"},
+
+  "993067": {"title": "盛典卡池", "period_days": 14, "bucket": "biweekly", "end_abs": 1792079999, "tier": "Inferred", "evidence": "16603 args[1]=11 → HolidayThemePoolData.data_group_const[11].holiday_id=993067（config 直读）→ data_get_rules[11] 活动时间 '12月29日-1月11日' = **14 天**；16605/16660 end=1792079999 一致。★ 与同桶的 993075（7 天）周期不同，说明本桶内两个池是错开起点的"},
+  "997019": {"title": "樱花妹·阿璃", "period_days": 14, "bucket": "biweekly", "end_abs": 1792598399, "tier": "Inferred", "evidence": "★ 16605 end=1792598399，比主批晚**恰好 604800s = 7 天**；10925 cli_type=635 → 1792598399（独立第二源印证）；config holiday_composite_theme_data.lua:18 group_id=8 holiday_id=997019，该家族共 8 个 group，实测同时开 2 个且结束相差 7 天 ⇒ 14 天池每周滚动"},
+  "97006": {"title": "阿璃試煉", "period_days": 14, "bucket": "biweekly", "end_abs": 1792598399, "tier": "Inferred", "evidence": "与 997019 完全同 end（1792598399，16605 + 16620 两源一致），是樱花妹·阿璃的伴生活动（game/actionthemesummon/view/action_ts_main_view.lua:161 与 997019 同处打开）⇒ 共享 14 天窗口"},
+
+  "91022": {"title": "累計充值", "period_days": 1, "bucket": "daily", "end_abs": 1791820799, "end_str": "2026-10-12 23:59:59（周一，今晚）", "tier": "Assumed", "evidence": "16605 end=1791820799 = 全部 39 个中最早的边界（今晚 24:00），不落在任何批次锚点；消费面板 game/action/view/action_acc_charge_panel.lua:147 有「今日累充」语义。", "verify_action": "明日（10-13）再跑一次 16605 查 91022：若 end 变为 1791907199（10-13 24:00）⇒ 每日；若变为 1792425599（10-19 24:00）⇒ 每周。"},
+
+  "991008": {"title": "成長基金", "period_days": 0, "bucket": "permanent", "end_abs": null, "tier": "Observed", "evidence": "16605 code!=1 无 end_time；10925 cli_type=0 status=0 int_args 空；16601 remain_sec=0。action_constants.lua:184 ActionSpecialID.growfund=991008（福利界面，不进活动面板）"},
+  "991021": {"title": "積天豪禮", "period_days": 0, "bucket": "permanent", "end_abs": null, "tier": "Observed", "evidence": "16605 无 end_time；10925 cli_type=13 空；16601 remain_sec=0。holiday_client_data.lua:52 luxury_rules「15檔獎勵為一輪，領取滿15檔獎勵自動刷新第二輪」⇒ 按进度刷新，不按时间"},
+  "991050": {"title": "成長自選", "period_days": 0, "bucket": "permanent", "end_abs": null, "tier": "Observed", "evidence": "16605 无 end_time；10925 cli_type=13 空；16601 remain_sec=0；action_constants.lua:286 grow_gift=991050"},
+  "993103": {"title": "神話首充", "period_days": 0, "bucket": "permanent", "end_abs": null, "tier": "Observed", "evidence": "16605 无 end_time；10925 cli_type=546 status=0 int_args 空；16601 remain_sec=0；action_constants.lua:350 myth_first_charge=993103"},
+  "993108": {"title": "決勝特權", "period_days": 0, "bucket": "permanent", "end_abs": null, "tier": "Observed", "evidence": "16605 无 end_time；10925 cli_type=550 status=0 int_args 空；16601 remain_sec=0；action_constants.lua:351 newplayer_first_charge=993108"},
+  "993109": {"title": "榮耀特權", "period_days": 0, "bucket": "permanent", "end_abs": null, "tier": "Observed", "evidence": "16605 无 end_time；10925 cli_type=551 status=0 int_args 空；16601 remain_sec=0"},
+
+  "91006": {"title": "禮包搶購", "period_days": null, "bucket": "other", "end_abs": 1792166399, "end_str": "2026-10-16 23:59:59（周五）", "tier": "Assumed", "evidence": "16605 end=1792166399（10-16 23:59:59），比 993067/993075 桶晚 1 天，孤立单桶，无同批伙伴可推周期；config game/mall/view/charge_time_panel.lua:19 self.holiday_bid = 91006（限時禮包），无周期字段。", "verify_action": "下次采样看它的 end 是否落在 10-23（⇒ 7 天）或 10-17（⇒ 每日）；也可查 16620/16603 是否新增 args 字段。"}
+ },
+ "config_period_evidence": {
+  "_desc": "配置侧直接写明天数的字段（Observed，供框架建静态规则表）",
+  "holiday_theme_pool_data.lua": {
+   "path": "G:\\mubiao\\_lab_nvshen\\src_lua\\config\\holiday_theme_pool_data.lua",
+   "what": "data_get_rules[group][1].content 的「活動時間：X月Y日-A月B日」",
+   "result": "20 个池：**10 个 7 天 + 10 个 14 天**（无其他档位）",
+   "seven_day": [993066, 993068, 993070, 993072, 993073, 993074, 993075, 993076, 993077, 993080],
+   "fourteen_day": [993067, 993069, 993071, 993078, 993079, 993081, 993082, 993083, 993084, 993085]
+  },
+  "holiday_composite_theme_data.lua": {
+   "path": "G:\\mubiao\\_lab_nvshen\\src_lua\\config\\holiday_composite_theme_data.lua",
+   "what": "8 个 group（997013/997014/997015/997016/97017/997018/997019/997021），无时间字段；周期只能靠实测（见 997019 证据）"
+  },
+  "holiday_return_data.lua": {"path": "...\\holiday_return_data.lua", "line": "12, 31-35", "text": "回歸特權共持續14天；data_action_holiday min_day=1 max_day=14", "period_days": 14},
+  "holiday_christmas_wish_data.lua": {"path": "...\\holiday_christmas_wish_data.lua", "line": "14", "text": "活動持續 7 天；許願7天必定獲得許願大獎", "period_days": 7},
+  "holiday_activity_fjgx_data.lua": {"path": "...\\holiday_activity_fjgx_data.lua", "line": "13", "text": "持續迴圈開啟，每期於每週日晚23:59結束", "period_days": 7},
+  "holiday_boss_new_data.lua": {"path": "...\\holiday_boss_new_data.lua", "line": "16, 1045", "text": "試煉之境每週重置都會進行一次更新", "period_days": 7},
+  "holiday_new_war_order_data.lua": {"path": "...\\holiday_new_war_order_data.lua", "line": "12", "text": "英雄崛起活動週期持續30天，過期將重新循環", "period_days": 30},
+  "holiday_war_order_data.lua": {"path": "...\\holiday_war_order_data.lua", "line": "2131+", "text": "戰令 quest min_day/max_day 分段 = 1-7 / 8-15 / 16-22 / 23-30 ⇒ 每期 30 天、按周切段", "period_days": 30}
+ },
+ "config_fields_that_do_NOT_exist": {
+  "_desc": "★ 重要负面结论：holiday 活动**没有**静态周期字段",
+  "searched": ["keep_day", "last_day", "continue_day", "close_day", "day_num", "keep_time", "period", "open_day", "open_time", "duration", "循环", "週期", "周期"],
+  "result": "在 65 个 holiday_*.lua 里，`keep_day`/`last_day`/`continue_day`/`close_day`/`day_num`/`keep_time` **全部 0 命中**；`period` 只出现在 戰令/回歸 的**期数索引**（1..N），不是天数；`open_day` 在 holiday_* 里一律是**开服天数**（数值），不是周几。",
+  "exception": "holiday_dial_data.lua:16 / holiday_gemstone_dial_data.lua:16 的 `continue_time` 是**连抽次数**，不是时间。"
+ },
+ "unresolved": [
+  {
+   "item": "993067 盛典卡池 的真实周期（7 天 vs 14 天）",
+   "why": "配置 data_get_rules[11] 写字面 14 天，但它与 993075（配置字面 7 天）**共享同一结束时刻** 1792079999。若两者周期真的不同，则起点必须错开 —— 单次采样无法区分「14 天池 + 错开起点」与「同为 7 天」。",
+   "tier": "Assumed",
+   "verify_action": "在 2026-10-15（周四）之后、2026-10-16 之前再抓一次 16605：若 993067 仍以 993067 出现且 end 跳到 1792684799（10-29）⇒ 14 天；若 end 跳到 1792684799 但 993075 已换池 ⇒ 两者不同周期；若 993067 消失并换成别的 pool ⇒ 说明卡池是「每次换 group」而非「原地续期」。"
+  },
+  {
+   "item": "91006 禮包搶購 的真实周期",
+   "why": "孤立单桶（1792166399），无同批活动可做时间差推算，配置无周期字段。",
+   "tier": "Assumed",
+   "verify_action": "跨日再抓 16605，观察其 end 是否按 7 天或 1 天递进。"
+  },
+  {
+   "item": "91022 累計充值 是每日还是每周",
+   "why": "end 落在今晚 24:00（最早边界），像每日重置，但无直接字段证明。",
+   "tier": "Assumed",
+   "verify_action": "明日（10-13）再抓 16605 查 91022。"
+  },
+  {
+   "item": "锚点「周四 00:00」未经跨周实测确证",
+   "why": "只采到一个时间点（2026-10-12）。「周四 00:00 换批」是从 26 个同批 + 604800s 整差推出的 Inferred。",
+   "tier": "Inferred",
+   "verify_action": "每天 00:05 抓一次 16605，连续 14 天，记录每批 bid 集合与 end 变化。预期：主批在 10-15 00:00 整批替换，且新批 end = 1792598399。"
+  },
+  {
+   "item": "所有活动的 **start_time** 服务端不下发",
+   "why": "16601/16603/16605/16620 均只有 remain_sec / end_time；16645/16656 有 start_time 字段但实测 start_time=0（本服未开该活动）。⇒ 绝对周期无法从单次采样直接读出。",
+   "tier": "Observed",
+   "verify_action": "轮换时刻前后各抓一次 16605，用「新 bid 首次出现时刻」当作 start_time。"
+  },
+  {
+   "item": "16607 轮换推送未实测到",
+   "why": "源码 action_controller.lua:1666 on16607 type==0「0點更新」→ 重拉 16601；我方是短连接探测，收不到服务端主动推送。",
+   "tier": "Observed（源码）/ 未实测",
+   "verify_action": "长连接挂机跨 0 点。"
+  }
+ ]
+}

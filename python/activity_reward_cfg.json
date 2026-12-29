@@ -1,0 +1,2484 @@
+{
+  "self_select": {
+    "1": {
+      "gift_id": 1,
+      "charge_id": 0,
+      "limit_buy": 1,
+      "slots": {
+        "1": [
+          [
+            3,
+            100
+          ],
+          [
+            37001,
+            3
+          ],
+          [
+            10040,
+            80
+          ],
+          [
+            10001,
+            200
+          ],
+          [
+            1,
+            500000
+          ],
+          [
+            204100102,
+            100
+          ]
+        ],
+        "2": [
+          [
+            3,
+            100
+          ],
+          [
+            72005,
+            80
+          ],
+          [
+            10001,
+            200
+          ],
+          [
+            1,
+            500000
+          ],
+          [
+            204100102,
+            100
+          ]
+        ]
+      }
+    },
+    "2": {
+      "gift_id": 2,
+      "charge_id": 9301,
+      "limit_buy": 3,
+      "slots": {
+        "1": [
+          [
+            3,
+            1088
+          ],
+          [
+            14001,
+            5
+          ],
+          [
+            37002,
+            10
+          ],
+          [
+            10403,
+            15
+          ],
+          [
+            204100102,
+            300
+          ]
+        ],
+        "2": [
+          [
+            10001,
+            2500
+          ],
+          [
+            37001,
+            35
+          ],
+          [
+            10450,
+            3500
+          ],
+          [
+            72001,
+            300
+          ]
+        ]
+      }
+    },
+    "3": {
+      "gift_id": 3,
+      "charge_id": 9302,
+      "limit_buy": 3,
+      "slots": {
+        "1": [
+          [
+            3,
+            2088
+          ],
+          [
+            216011,
+            60
+          ],
+          [
+            10403,
+            30
+          ],
+          [
+            10408,
+            20
+          ],
+          [
+            204100102,
+            500
+          ],
+          [
+            10603,
+            8
+          ]
+        ],
+        "2": [
+          [
+            10001,
+            5000
+          ],
+          [
+            37002,
+            10
+          ],
+          [
+            10450,
+            6000
+          ],
+          [
+            72001,
+            500
+          ],
+          [
+            10040,
+            130
+          ],
+          [
+            72005,
+            400
+          ]
+        ],
+        "3": [
+          [
+            39194,
+            1
+          ],
+          [
+            205100103,
+            1
+          ],
+          [
+            204100101,
+            100
+          ]
+        ]
+      }
+    },
+    "4": {
+      "gift_id": 4,
+      "charge_id": 9303,
+      "limit_buy": 3,
+      "slots": {
+        "1": [
+          [
+            3,
+            3588
+          ],
+          [
+            23077,
+            1
+          ],
+          [
+            23079,
+            1
+          ],
+          [
+            23083,
+            1
+          ],
+          [
+            216006,
+            40
+          ],
+          [
+            10403,
+            50
+          ],
+          [
+            39097,
+            2
+          ],
+          [
+            17210,
+            45
+          ]
+        ],
+        "2": [
+          [
+            10001,
+            10000
+          ],
+          [
+            10450,
+            10000
+          ],
+          [
+            92001,
+            2
+          ],
+          [
+            72005,
+            700
+          ],
+          [
+            204100102,
+            1000
+          ]
+        ],
+        "3": [
+          [
+            39195,
+            1
+          ],
+          [
+            205100104,
+            1
+          ],
+          [
+            204100101,
+            200
+          ]
+        ]
+      }
+    },
+    "5": {
+      "gift_id": 5,
+      "charge_id": 9304,
+      "limit_buy": 3,
+      "slots": {
+        "1": [
+          [
+            3,
+            6888
+          ],
+          [
+            500100,
+            100
+          ],
+          [
+            39168,
+            1
+          ],
+          [
+            39175,
+            1
+          ],
+          [
+            39176,
+            1
+          ],
+          [
+            39427,
+            1
+          ]
+        ],
+        "2": [
+          [
+            17211,
+            40
+          ],
+          [
+            72005,
+            1400
+          ],
+          [
+            205100106,
+            1
+          ],
+          [
+            204100102,
+            1500
+          ],
+          [
+            10090,
+            10
+          ]
+        ],
+        "3": [
+          [
+            10001,
+            20000
+          ],
+          [
+            10450,
+            20000
+          ],
+          [
+            92001,
+            3
+          ],
+          [
+            39082,
+            5
+          ],
+          [
+            500099,
+            1500
+          ]
+        ]
+      }
+    },
+    "6": {
+      "gift_id": 6,
+      "charge_id": 9305,
+      "limit_buy": 3,
+      "slots": {
+        "1": [
+          [
+            3,
+            9888
+          ],
+          [
+            92004,
+            2
+          ],
+          [
+            23081,
+            1
+          ],
+          [
+            39056,
+            1
+          ],
+          [
+            10454,
+            2
+          ],
+          [
+            39509,
+            1
+          ],
+          [
+            39175,
+            2
+          ],
+          [
+            39176,
+            2
+          ],
+          [
+            39427,
+            2
+          ],
+          [
+            16202,
+            3
+          ]
+        ],
+        "2": [
+          [
+            16202,
+            3
+          ],
+          [
+            500102,
+            50
+          ],
+          [
+            10040,
+            680
+          ],
+          [
+            72005,
+            2600
+          ],
+          [
+            39428,
+            1
+          ],
+          [
+            205100107,
+            1
+          ]
+        ],
+        "3": [
+          [
+            10460,
+            35
+          ],
+          [
+            10490,
+            1
+          ],
+          [
+            10001,
+            38500
+          ],
+          [
+            10450,
+            38500
+          ],
+          [
+            39095,
+            1
+          ],
+          [
+            204100102,
+            5000
+          ],
+          [
+            10090,
+            30
+          ]
+        ]
+      }
+    },
+    "7": {
+      "gift_id": 7,
+      "charge_id": 9306,
+      "limit_buy": 1,
+      "slots": {
+        "1": [
+          [
+            3,
+            6888
+          ],
+          [
+            600608,
+            3
+          ],
+          [
+            500102,
+            50
+          ],
+          [
+            600607,
+            3
+          ],
+          [
+            39168,
+            1
+          ],
+          [
+            39175,
+            1
+          ],
+          [
+            39176,
+            1
+          ],
+          [
+            39427,
+            1
+          ]
+        ],
+        "2": [
+          [
+            600603,
+            5
+          ],
+          [
+            500101,
+            75
+          ],
+          [
+            205100106,
+            1
+          ],
+          [
+            204100102,
+            1500
+          ],
+          [
+            10090,
+            10
+          ]
+        ],
+        "3": [
+          [
+            600602,
+            20
+          ],
+          [
+            500100,
+            50
+          ],
+          [
+            10450,
+            20000
+          ],
+          [
+            92001,
+            3
+          ],
+          [
+            39082,
+            5
+          ]
+        ]
+      }
+    }
+  },
+  "battle_pass": {
+    "1": [
+      {
+        "reward_id": 1,
+        "activity": 60
+      },
+      {
+        "reward_id": 2,
+        "activity": 120
+      },
+      {
+        "reward_id": 3,
+        "activity": 180
+      },
+      {
+        "reward_id": 4,
+        "activity": 240
+      },
+      {
+        "reward_id": 5,
+        "activity": 300
+      },
+      {
+        "reward_id": 6,
+        "activity": 360
+      },
+      {
+        "reward_id": 7,
+        "activity": 420
+      },
+      {
+        "reward_id": 8,
+        "activity": 480
+      },
+      {
+        "reward_id": 9,
+        "activity": 540
+      },
+      {
+        "reward_id": 10,
+        "activity": 600
+      }
+    ],
+    "2": [
+      {
+        "reward_id": 1,
+        "activity": 60
+      },
+      {
+        "reward_id": 2,
+        "activity": 100
+      },
+      {
+        "reward_id": 3,
+        "activity": 140
+      },
+      {
+        "reward_id": 4,
+        "activity": 180
+      },
+      {
+        "reward_id": 5,
+        "activity": 220
+      },
+      {
+        "reward_id": 6,
+        "activity": 260
+      },
+      {
+        "reward_id": 7,
+        "activity": 300
+      },
+      {
+        "reward_id": 8,
+        "activity": 340
+      },
+      {
+        "reward_id": 9,
+        "activity": 380
+      },
+      {
+        "reward_id": 10,
+        "activity": 420
+      }
+    ],
+    "3": [
+      {
+        "reward_id": 1,
+        "activity": 60
+      },
+      {
+        "reward_id": 2,
+        "activity": 100
+      },
+      {
+        "reward_id": 3,
+        "activity": 140
+      },
+      {
+        "reward_id": 4,
+        "activity": 180
+      },
+      {
+        "reward_id": 5,
+        "activity": 220
+      },
+      {
+        "reward_id": 6,
+        "activity": 260
+      },
+      {
+        "reward_id": 7,
+        "activity": 300
+      },
+      {
+        "reward_id": 8,
+        "activity": 340
+      },
+      {
+        "reward_id": 9,
+        "activity": 380
+      },
+      {
+        "reward_id": 10,
+        "activity": 420
+      }
+    ],
+    "4": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "5": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "6": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "7": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "8": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "9": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "10": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "11": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "12": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "13": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "14": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "15": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "16": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "17": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "18": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "19": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "20": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "21": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "22": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "23": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "24": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "25": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "26": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "27": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "28": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "29": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "30": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "31": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "32": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "33": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "34": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "35": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "36": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "37": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "38": [
+      {
+        "reward_id": 1,
+        "activity": 120
+      },
+      {
+        "reward_id": 2,
+        "activity": 200
+      },
+      {
+        "reward_id": 3,
+        "activity": 280
+      },
+      {
+        "reward_id": 4,
+        "activity": 360
+      },
+      {
+        "reward_id": 5,
+        "activity": 400
+      },
+      {
+        "reward_id": 6,
+        "activity": 430
+      },
+      {
+        "reward_id": 7,
+        "activity": 460
+      },
+      {
+        "reward_id": 8,
+        "activity": 500
+      },
+      {
+        "reward_id": 9,
+        "activity": 520
+      },
+      {
+        "reward_id": 10,
+        "activity": 550
+      }
+    ],
+    "39": [
+      {
+        "reward_id": 1,
+        "activity": 10
+      },
+      {
+        "reward_id": 2,
+        "activity": 30
+      },
+      {
+        "reward_id": 3,
+        "activity": 60
+      },
+      {
+        "reward_id": 4,
+        "activity": 90
+      },
+      {
+        "reward_id": 5,
+        "activity": 120
+      },
+      {
+        "reward_id": 6,
+        "activity": 150
+      },
+      {
+        "reward_id": 7,
+        "activity": 180
+      },
+      {
+        "reward_id": 8,
+        "activity": 210
+      },
+      {
+        "reward_id": 9,
+        "activity": 240
+      },
+      {
+        "reward_id": 10,
+        "activity": 270
+      },
+      {
+        "reward_id": 11,
+        "activity": 300
+      },
+      {
+        "reward_id": 12,
+        "activity": 330
+      },
+      {
+        "reward_id": 13,
+        "activity": 360
+      },
+      {
+        "reward_id": 14,
+        "activity": 390
+      },
+      {
+        "reward_id": 15,
+        "activity": 420
+      },
+      {
+        "reward_id": 16,
+        "activity": 450
+      },
+      {
+        "reward_id": 17,
+        "activity": 480
+      },
+      {
+        "reward_id": 18,
+        "activity": 510
+      },
+      {
+        "reward_id": 19,
+        "activity": 540
+      },
+      {
+        "reward_id": 20,
+        "activity": 570
+      },
+      {
+        "reward_id": 21,
+        "activity": 600
+      }
+    ],
+    "40": [
+      {
+        "reward_id": 1,
+        "activity": 50
+      },
+      {
+        "reward_id": 2,
+        "activity": 120
+      },
+      {
+        "reward_id": 3,
+        "activity": 220
+      },
+      {
+        "reward_id": 4,
+        "activity": 320
+      },
+      {
+        "reward_id": 5,
+        "activity": 380
+      },
+      {
+        "reward_id": 6,
+        "activity": 400
+      },
+      {
+        "reward_id": 7,
+        "activity": 420
+      },
+      {
+        "reward_id": 8,
+        "activity": 480
+      },
+      {
+        "reward_id": 9,
+        "activity": 500
+      }
+    ],
+    "41": [
+      {
+        "reward_id": 1,
+        "activity": 50
+      },
+      {
+        "reward_id": 2,
+        "activity": 120
+      },
+      {
+        "reward_id": 3,
+        "activity": 220
+      },
+      {
+        "reward_id": 4,
+        "activity": 320
+      },
+      {
+        "reward_id": 5,
+        "activity": 380
+      },
+      {
+        "reward_id": 6,
+        "activity": 400
+      },
+      {
+        "reward_id": 7,
+        "activity": 420
+      },
+      {
+        "reward_id": 8,
+        "activity": 480
+      },
+      {
+        "reward_id": 9,
+        "activity": 500
+      }
+    ],
+    "42": [
+      {
+        "reward_id": 1,
+        "activity": 50
+      },
+      {
+        "reward_id": 2,
+        "activity": 120
+      },
+      {
+        "reward_id": 3,
+        "activity": 220
+      },
+      {
+        "reward_id": 4,
+        "activity": 320
+      },
+      {
+        "reward_id": 5,
+        "activity": 380
+      },
+      {
+        "reward_id": 6,
+        "activity": 400
+      },
+      {
+        "reward_id": 7,
+        "activity": 420
+      },
+      {
+        "reward_id": 8,
+        "activity": 480
+      },
+      {
+        "reward_id": 9,
+        "activity": 500
+      }
+    ],
+    "43": [
+      {
+        "reward_id": 1,
+        "activity": 50
+      },
+      {
+        "reward_id": 2,
+        "activity": 120
+      },
+      {
+        "reward_id": 3,
+        "activity": 220
+      },
+      {
+        "reward_id": 4,
+        "activity": 320
+      },
+      {
+        "reward_id": 5,
+        "activity": 380
+      },
+      {
+        "reward_id": 6,
+        "activity": 400
+      },
+      {
+        "reward_id": 7,
+        "activity": 420
+      },
+      {
+        "reward_id": 8,
+        "activity": 480
+      },
+      {
+        "reward_id": 9,
+        "activity": 500
+      }
+    ],
+    "44": [
+      {
+        "reward_id": 1,
+        "activity": 50
+      },
+      {
+        "reward_id": 2,
+        "activity": 120
+      },
+      {
+        "reward_id": 3,
+        "activity": 220
+      },
+      {
+        "reward_id": 4,
+        "activity": 320
+      },
+      {
+        "reward_id": 5,
+        "activity": 380
+      },
+      {
+        "reward_id": 6,
+        "activity": 400
+      },
+      {
+        "reward_id": 7,
+        "activity": 420
+      },
+      {
+        "reward_id": 8,
+        "activity": 480
+      },
+      {
+        "reward_id": 9,
+        "activity": 500
+      }
+    ],
+    "45": [
+      {
+        "reward_id": 1,
+        "activity": 50
+      },
+      {
+        "reward_id": 2,
+        "activity": 120
+      },
+      {
+        "reward_id": 3,
+        "activity": 220
+      },
+      {
+        "reward_id": 4,
+        "activity": 320
+      },
+      {
+        "reward_id": 5,
+        "activity": 380
+      },
+      {
+        "reward_id": 6,
+        "activity": 400
+      },
+      {
+        "reward_id": 7,
+        "activity": 420
+      },
+      {
+        "reward_id": 8,
+        "activity": 480
+      },
+      {
+        "reward_id": 9,
+        "activity": 500
+      }
+    ],
+    "47": [
+      {"reward_id": 1, "activity": 50},
+      {"reward_id": 2, "activity": 120},
+      {"reward_id": 3, "activity": 220},
+      {"reward_id": 4, "activity": 320},
+      {"reward_id": 5, "activity": 380},
+      {"reward_id": 6, "activity": 400},
+      {"reward_id": 7, "activity": 420},
+      {"reward_id": 8, "activity": 480},
+      {"reward_id": 9, "activity": 500}
+    ],
+    "46": [
+      {
+        "reward_id": 1,
+        "activity": 50
+      },
+      {
+        "reward_id": 2,
+        "activity": 120
+      },
+      {
+        "reward_id": 3,
+        "activity": 220
+      },
+      {
+        "reward_id": 4,
+        "activity": 320
+      },
+      {
+        "reward_id": 5,
+        "activity": 380
+      },
+      {
+        "reward_id": 6,
+        "activity": 400
+      },
+      {
+        "reward_id": 7,
+        "activity": 420
+      },
+      {
+        "reward_id": 8,
+        "activity": 480
+      },
+      {
+        "reward_id": 9,
+        "activity": 500
+      }
+    ]
+  }
+}

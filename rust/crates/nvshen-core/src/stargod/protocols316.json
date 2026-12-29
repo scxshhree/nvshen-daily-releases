@@ -1,0 +1,269 @@
+{
+  "send": {
+    "31600": [],
+    "31604": [],
+    "31606": [],
+    "31607": [
+      {
+        "type": "uint32",
+        "name": "partner_id"
+      },
+      {
+        "type": "uint16",
+        "name": "fish_id"
+      },
+      {
+        "type": "uint8",
+        "name": "slot_id"
+      }
+    ],
+    "31626": [
+      {
+        "type": "uint32",
+        "name": "rid"
+      },
+      {
+        "type": "string",
+        "name": "srv_id"
+      },
+      {
+        "type": "uint32",
+        "name": "partner_id"
+      }
+    ]
+  },
+  "recv": {
+    "31600": [
+      {
+        "type": "uint16",
+        "name": "dots"
+      },
+      {
+        "type": "uint8",
+        "name": "lev"
+      },
+      {
+        "name": "list",
+        "type": "array",
+        "fields": [
+          {
+            "type": "uint16",
+            "name": "fish_id"
+          },
+          {
+            "type": "uint8",
+            "name": "star"
+          },
+          {
+            "type": "uint8",
+            "name": "wear_num"
+          }
+        ]
+      },
+      {
+        "name": "resonate_list",
+        "type": "array",
+        "fields": [
+          {
+            "type": "uint8",
+            "name": "type"
+          },
+          {
+            "type": "uint8",
+            "name": "group"
+          },
+          {
+            "type": "uint8",
+            "name": "star"
+          }
+        ]
+      },
+      {
+        "type": "uint8",
+        "name": "draw_round"
+      },
+      {
+        "type": "uint16",
+        "name": "left_must_draw_times"
+      },
+      {
+        "type": "uint16",
+        "name": "rare_fish_draw_times"
+      },
+      {
+        "type": "uint16",
+        "name": "max_rare_fish_draw_times"
+      },
+      {
+        "type": "uint32",
+        "name": "rare_fish_item_id"
+      },
+      {
+        "type": "uint32",
+        "name": "left_time"
+      },
+      {
+        "name": "gift_list",
+        "type": "array",
+        "fields": [
+          {
+            "type": "uint8",
+            "name": "gift_id"
+          },
+          {
+            "type": "uint8",
+            "name": "times"
+          }
+        ]
+      }
+    ],
+    "31604": [
+      {
+        "name": "list",
+        "type": "array",
+        "fields": [
+          {
+            "type": "uint32",
+            "name": "partner_id"
+          },
+          {
+            "name": "fishing_list",
+            "type": "array",
+            "fields": [
+              {
+                "type": "uint8",
+                "name": "slot_id"
+              },
+              {
+                "type": "uint32",
+                "name": "fish_id"
+              }
+            ]
+          },
+          {
+            "name": "fishing_ext_list",
+            "type": "array",
+            "fields": [
+              {
+                "type": "uint8",
+                "name": "slot_id"
+              },
+              {
+                "type": "uint32",
+                "name": "fish_id"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "31606": [
+      {
+        "name": "list",
+        "type": "array",
+        "fields": [
+          {
+            "type": "uint32",
+            "name": "partner_id"
+          },
+          {
+            "name": "fishing_list",
+            "type": "array",
+            "fields": [
+              {
+                "type": "uint8",
+                "name": "slot_id"
+              },
+              {
+                "type": "uint32",
+                "name": "fish_id"
+              }
+            ]
+          },
+          {
+            "name": "fishing_ext_list",
+            "type": "array",
+            "fields": [
+              {
+                "type": "uint8",
+                "name": "slot_id"
+              },
+              {
+                "type": "uint32",
+                "name": "fish_id"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "31607": [
+      {
+        "type": "uint8",
+        "name": "code"
+      },
+      {
+        "type": "string",
+        "name": "msg"
+      },
+      {
+        "type": "uint16",
+        "name": "fish_id"
+      },
+      {
+        "type": "uint8",
+        "name": "slot_id"
+      }
+    ],
+    "31626": [
+      {
+        "type": "uint32",
+        "name": "rid"
+      },
+      {
+        "type": "string",
+        "name": "srv_id"
+      },
+      {
+        "type": "uint32",
+        "name": "partner_id"
+      },
+      {
+        "name": "fishing_list",
+        "type": "array",
+        "fields": [
+          {
+            "type": "uint8",
+            "name": "slot_id"
+          },
+          {
+            "type": "uint8",
+            "name": "fish_id"
+          },
+          {
+            "type": "uint8",
+            "name": "star"
+          }
+        ]
+      },
+      {
+        "name": "fishing_ext_list",
+        "type": "array",
+        "fields": [
+          {
+            "type": "uint8",
+            "name": "slot_id"
+          },
+          {
+            "type": "uint8",
+            "name": "fish_id"
+          },
+          {
+            "type": "uint8",
+            "name": "star"
+          }
+        ]
+      }
+    ]
+  }
+}

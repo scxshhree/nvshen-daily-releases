@@ -1,0 +1,4781 @@
+{
+  "schema": 1,
+  "legacyContractPreserved": true,
+  "adaptedLegacyCases": [
+    {
+      "name": "normal",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24130,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "remaining": 0
+    },
+    {
+      "name": "preview",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": true
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 2
+    },
+    {
+      "name": "disabled",
+      "options": {
+        "submit": false,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 2
+    },
+    {
+      "name": "zero",
+      "options": {
+        "submit": true,
+        "max_claim": 0,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 2
+    },
+    {
+      "name": "bounded",
+      "options": {
+        "submit": true,
+        "max_claim": 1,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "remaining": 1
+    },
+    {
+      "name": "empty",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": []
+        },
+        "magic": {
+          "list": []
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": []
+        },
+        "magic": {
+          "list": []
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": []
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": []
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "already",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 0,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 0,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 0,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "reject",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 0,
+            "msg": ""
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "no-progress",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "partial",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24130,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 1,
+      "remaining": 0
+    },
+    {
+      "name": "other-changed",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 2,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 2,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "magic-changed",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "progress-changed",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 2
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 2
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "removed",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "added",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            },
+            {
+              "id": 103,
+              "finish": 0,
+              "target_val": 1,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              },
+              {
+                "id": 103,
+                "finish": 0,
+                "target_val": 1,
+                "value": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "unknown",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 99999,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 99999,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 99999,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "duplicate",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            },
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            },
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              },
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "wrong-target",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 2,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 2,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 2,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "not-ready",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 0
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 0
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 0
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "invalid-finish",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 3,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 3,
+              "target_val": 1,
+              "value": 1
+            },
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 3,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "unsorted",
+      "options": {
+        "submit": true,
+        "max_claim": 24,
+        "dry_run": false
+      },
+      "before": {
+        "tasks": {
+          "list": [
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            },
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 1,
+              "value": 1
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 1,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "after": {
+        "tasks": {
+          "list": [
+            {
+              "id": 102,
+              "finish": 0,
+              "target_val": 5,
+              "value": 0
+            },
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 1,
+              "value": 1
+            }
+          ]
+        },
+        "magic": {
+          "list": [
+            {
+              "id": 101,
+              "finish": 2,
+              "target_val": 70,
+              "value": 180
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              },
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24122,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              },
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 1,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        },
+        {
+          "command": 24130,
+          "values": {
+            "id": 101
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 24100,
+          "values": {},
+          "reply": {
+            "hallows": [
+              {
+                "id": 1,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 2,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 3,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 4,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              },
+              {
+                "id": 5,
+                "step": 1,
+                "lucky": 0,
+                "lucky_endtime": 0,
+                "seal": 0,
+                "add_attr": [],
+                "skill": [],
+                "look_id": 0,
+                "refine_lev": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24120,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 102,
+                "finish": 0,
+                "target_val": 5,
+                "value": 0
+              },
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 24128,
+          "values": {},
+          "reply": {
+            "list": [
+              {
+                "id": 101,
+                "finish": 2,
+                "target_val": 70,
+                "value": 180
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "remaining": 0
+    }
+  ]
+}

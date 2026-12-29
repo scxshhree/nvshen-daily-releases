@@ -1,0 +1,6 @@
+//! Public standalone entry routes to the complete existing canonical activity producer.
+use super::*;use crate::{economic_callers::ExecutionAdmission,free_rewards::{Kind,ResultSummary}};
+impl LoginService{#[inline(never)]pub(super) fn activity_entry_boxed<'a>(&'a self,context:&'a Context,operation:&'a Operation,execution:&'a ExecutionAdmission,key:&'static str)->std::pin::Pin<Box<dyn std::future::Future<Output=super::festivalclaim_service::FestivalclaimRun>+Send+'a>>{Box::pin(async move{
+ let result=(||{self.active(operation)?;let entry=execution.activity_entry_binding(key)?;let role=context.selected.as_ref().ok_or("原活动角色缺失")?;let account=context.account_guard.as_ref().ok_or("原活动已保存账号缺失")?;execution.activity_entry_public_preflight(account,&context.account,context.channel.id(),role,key)?;Ok::<_,String>(entry)})();
+ match result{Ok(entry)=>{let mut run=if entry.options().no_query(){super::festivalclaim_service::FestivalclaimRun{summary:ResultSummary{task:key,kind:Kind::Ready,done:0,remaining_rewards:0,detail:"原活动范围为空，未查询或领奖".into(),evidence:vec![],observations:vec![]},halt:false,incomplete:false}}else{self.festivalclaim_entry_boxed(context,operation,execution,entry).await};run.summary.task=key;run},Err(reason)=>super::festivalclaim_service::FestivalclaimRun{summary:ResultSummary::failure(key,reason),halt:true,incomplete:true}}
+})}}

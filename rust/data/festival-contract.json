@@ -1,0 +1,4430 @@
+{
+  "schema": 1,
+  "syntheticOnly": true,
+  "accountDataIncluded": false,
+  "nativeFixtures": {
+    "serverTime": 1793621877,
+    "role": {
+      "rid": 7,
+      "srv_id": "ns_300",
+      "name": "Fixture",
+      "lev": 90,
+      "is_vip": 0,
+      "vip_lev": 0,
+      "vip_exp": 0,
+      "is_show_vip": 0,
+      "sex": 0,
+      "career": 0,
+      "face_id": 0,
+      "event": 0,
+      "gid": 0,
+      "gsrv_id": "",
+      "position": 0,
+      "gname": "",
+      "signature": "",
+      "exp_max": 0,
+      "exp_total_nextlev": 0,
+      "buffs": [],
+      "reg_time": 0,
+      "guild_lev": 0,
+      "power": 0,
+      "is_first_rename": 0,
+      "avatar_base_id": 0,
+      "guild_quit_time": 0,
+      "look_id": 0,
+      "max_power": 0,
+      "auto_pk": 0,
+      "fans_num": 0,
+      "arena_elite_lev": 0,
+      "city_id": 0,
+      "room_bbs_set": 0,
+      "backdrop_id": 0,
+      "is_open_home": 0,
+      "sprite_lev": 0,
+      "sprites": [],
+      "face_file": "",
+      "face_update_time": 0,
+      "helper_base_id": 0
+    },
+    "values": {
+      "16601": {
+        "holiday_list": [
+          {
+            "camp_id": 80638,
+            "bid": 93018,
+            "title": "Fixture Festival",
+            "title2": "",
+            "ico": "",
+            "type_ico": 0,
+            "top_banner": "",
+            "rule_str": "",
+            "time_str": "",
+            "bottom_alert": "",
+            "aim_title": "",
+            "panel_type": 102,
+            "channel_ban": "",
+            "sort_val": 0,
+            "reward_title": "",
+            "remain_sec": 3600,
+            "cli_type": 55,
+            "cli_type_name": ""
+          }
+        ]
+      },
+      "24810": {
+        "camp_id": 80638,
+        "quest_list": [
+          {
+            "id": 13890,
+            "finish": 1,
+            "end_time": 1793623677,
+            "finish_time": 0,
+            "progress": [
+              {
+                "id": 0,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": 13891,
+            "finish": 0,
+            "end_time": 1793623677,
+            "finish_time": 0,
+            "progress": [
+              {
+                "id": 0,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      "24812": {
+        "code": 1,
+        "msg": "",
+        "id": 13890
+      },
+      "1199": {
+        "time": 1793621877
+      }
+    },
+    "replies": {
+      "16601": {
+        "value": {
+          "holiday_list": [
+            {
+              "camp_id": 80638,
+              "bid": 93018,
+              "title": "Fixture Festival",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 102,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 55,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "hex": "000100013afe00016b5a00104669787475726520466573746976616c00000000000000000000000000000066000000000000000e10000000370000"
+      },
+      "24810": {
+        "value": {
+          "camp_id": 80638,
+          "quest_list": [
+            {
+              "id": 13890,
+              "finish": 1,
+              "end_time": 1793623677,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 0,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13891,
+              "finish": 0,
+              "end_time": 1793623677,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 0,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        },
+        "hex": "000200003642016ae8867d00000000000100000100000000000000010000000100003643006ae8867d00000000000100000100000000000000010000000100013afe"
+      },
+      "24812": {
+        "value": {
+          "code": 1,
+          "msg": "",
+          "id": 13890
+        },
+        "hex": "01000000003642"
+      },
+      "1199": {
+        "value": {
+          "time": 1793621877
+        },
+        "hex": "6ae87f75"
+      }
+    },
+    "adaptations": [
+      "Synthetic original source time100 is translated to a valid native server day.",
+      "Fresh complete catalog/task preflight before every durable mutation permit.",
+      "Full role/name/server/session/day/epoch/stop context surrounds all reads and writes.",
+      "Strict complete native ACKs and independent finish2/deadline proof are required.",
+      "Prior confirmed rows persist; unrelated progress/countdown may advance.",
+      "Initial plan is fixed; later ready tasks remain pending for the next run.",
+      "Unknown receipts survive restart and server-day rollover."
+    ]
+  },
+  "originalPythonBaselines": [
+    {
+      "name": "normal",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "two-ready",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13791
+          },
+          "reply": {
+            "code": 1,
+            "id": 13791,
+            "msg": ""
+          },
+          "requestHex": "000035df",
+          "replyHex": "010000000035df"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df02000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 2,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790,
+              13791
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": true
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13791,
+            "end_time": 200,
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "preview",
+      "sourceServerTime": 100,
+      "sourceOptions": {
+        "dry_run": true
+      },
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": false,
+        "skipped": true,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "zero-budget",
+      "sourceServerTime": 100,
+      "sourceOptions": {
+        "max_claim": 0
+      },
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [],
+            "quests": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "limit-one",
+      "sourceServerTime": 100,
+      "sourceOptions": {
+        "max_claim": 1
+      },
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "zero-deadline",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 0,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 0,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de0100000000000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 0,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de0200000000000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 0,
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "unfinished",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de00000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [],
+            "quests": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "claimed",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 2,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [],
+            "quests": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "over",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 3,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 3,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de03000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [],
+            "quests": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "expired",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 100,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 100,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de0100000064000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [],
+            "quests": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": []
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": []
+          },
+          "requestHex": "",
+          "replyHex": "000000013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [],
+            "quests": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "closed-standalone",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93019,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93019,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5b0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": []
+      }
+    },
+    {
+      "name": "closed-allowed",
+      "sourceServerTime": 100,
+      "sourceOptions": {
+        "allow_closed": true
+      },
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93019,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93019,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5b0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 16601,
+            "closed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "expected-camp",
+      "sourceServerTime": 100,
+      "sourceOptions": {
+        "expected_camp": 80633
+      },
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": []
+      }
+    },
+    {
+      "name": "reject",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 0,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "000000000035de"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "unknown-code",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 255,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "ff0000000035de"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "wrong-id",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 99,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "01000000000063"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "eof",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": null,
+          "requestHex": "000035de"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "no-progress",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "disappeared",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "deadline-reset",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 300,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de020000012c000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp-change",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80633,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af9"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "partial-second",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13791
+          },
+          "reply": null,
+          "requestHex": "000035df"
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790,
+              13791
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": true
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13791,
+            "end_time": 200,
+            "confirmed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-ready",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 0,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 0,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df00000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "prior-regression",
+      "sourceServerTime": 100,
+      "sourceOptions": {},
+      "before": {
+        "catalog": {
+          "holiday_list": [
+            {
+              "bid": 93018,
+              "camp_id": 80632,
+              "title": "盛典活躍挑戰",
+              "panel_type": 102,
+              "remain_sec": 100,
+              "cli_type": 55
+            }
+          ]
+        },
+        "tasks": {
+          "camp_id": 80632,
+          "quest_list": [
+            {
+              "id": 13790,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": 13791,
+              "finish": 1,
+              "end_time": 200,
+              "finish_time": 0,
+              "progress": [
+                {
+                  "id": 1,
+                  "finish": 1,
+                  "target": 0,
+                  "target_val": 1,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13790
+          },
+          "reply": {
+            "code": 1,
+            "id": 13790,
+            "msg": ""
+          },
+          "requestHex": "000035de",
+          "replyHex": "010000000035de"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de02000000c8000000000001000101000000000000000100000001000035df01000000c800000000000100010100000000000000010000000100013af8"
+        },
+        {
+          "command": 24812,
+          "values": {
+            "id": 13791
+          },
+          "reply": {
+            "code": 1,
+            "id": 13791,
+            "msg": ""
+          },
+          "requestHex": "000035df",
+          "replyHex": "010000000035df"
+        },
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "bid": 93018,
+                "camp_id": 80632,
+                "title": "盛典活躍挑戰",
+                "panel_type": 102,
+                "remain_sec": 100,
+                "cli_type": 55
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100013af800016b5a0012e79b9be585b8e6b4bbe8ba8de68c91e688b000000000000000000000000000000066000000000000000064000000370000"
+        },
+        {
+          "command": 24810,
+          "values": {},
+          "reply": {
+            "camp_id": 80632,
+            "quest_list": [
+              {
+                "id": 13790,
+                "finish": 1,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "id": 13791,
+                "finish": 2,
+                "end_time": 200,
+                "finish_time": 0,
+                "progress": [
+                  {
+                    "id": 1,
+                    "finish": 1,
+                    "target": 0,
+                    "target_val": 1,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "0002000035de01000000c8000000000001000101000000000000000100000001000035df02000000c800000000000100010100000000000000010000000100013af8"
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 2,
+        "idle": false,
+        "skipped": false,
+        "records": [
+          {
+            "cmd": 24810,
+            "camp_id": 80632,
+            "ready": [
+              13790,
+              13791
+            ],
+            "quests": 2
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13790,
+            "end_time": 200,
+            "confirmed": true
+          },
+          {
+            "cmd": 24812,
+            "camp_id": 80632,
+            "id": 13791,
+            "end_time": 200,
+            "confirmed": true
+          }
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "bot/festival_runtime.py": "2a881383b4db6a1253c2bb9c4d8f533cc45ae7e883545e527818a1ae0307980d",
+    "bot/test_festival_runtime.py": "9f4565523e633352b7ebac9abc90d0fd412ce37ad0a6ef0540439abd3ee212e2",
+    "bot/task_feature.py": "38ffe4500ba3282bac5bf934fffd8f20aa0345082b9e71c704b2b9816fdd94bf",
+    "bot/task_config.py": "4b1f3cc0f06d3b0ac51fa041d7f8f5712b04b7a3445fcc007802678868e271b5",
+    "bot/protos.json": "8b4ce6bb20e76c304ea2056c3cdfc449dd0f8fb8a1d92efd52c1eb02b89059d8"
+  }
+}

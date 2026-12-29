@@ -1,0 +1,7997 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "name": "normal",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 212
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "remaining": []
+    },
+    {
+      "name": "preview",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": true
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": [
+        211,
+        212
+      ]
+    },
+    {
+      "name": "zero-limit",
+      "levels": false,
+      "options": {
+        "max_claim": 0,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": [
+        211,
+        212
+      ]
+    },
+    {
+      "name": "bounded",
+      "levels": false,
+      "options": {
+        "max_claim": 1,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "remaining": [
+        212
+      ]
+    },
+    {
+      "name": "empty",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          },
+          {
+            "id": 2
+          },
+          {
+            "id": 3
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": []
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": []
+    },
+    {
+      "name": "reject",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 0,
+            "msg": ""
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        211,
+        212
+      ]
+    },
+    {
+      "name": "no-progress",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        211,
+        212
+      ]
+    },
+    {
+      "name": "partial",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 212
+          },
+          "reply": null
+        }
+      ],
+      "ok": false,
+      "done": 1,
+      "remaining": [
+        212
+      ]
+    },
+    {
+      "name": "changed-period",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 3,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        211,
+        212
+      ]
+    },
+    {
+      "name": "changed-day",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 2,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        211,
+        212
+      ]
+    },
+    {
+      "name": "changed-end",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000001,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        211,
+        212
+      ]
+    },
+    {
+      "name": "regress-claimed",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 211
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 212
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 1,
+      "remaining": [
+        212
+      ]
+    },
+    {
+      "name": "unknown-closed",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 14,
+        "cur_day": 0,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 0,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 14,
+            "cur_day": 0,
+            "end_time": 2000000000,
+            "lev": 0,
+            "exp": 0,
+            "list": []
+          }
+        },
+        {
+          "command": 10924,
+          "values": {},
+          "reply": {
+            "act_list": []
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": []
+    },
+    {
+      "name": "unknown-open",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 14,
+        "cur_day": 0,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 0,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "activity": {
+        "act_list": [
+          {
+            "id": 602,
+            "status": 1,
+            "int_args": [],
+            "ext_args": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 14,
+            "cur_day": 0,
+            "end_time": 2000000000,
+            "lev": 0,
+            "exp": 0,
+            "list": []
+          }
+        },
+        {
+          "command": 10924,
+          "values": {},
+          "reply": {
+            "act_list": [
+              {
+                "id": 602,
+                "status": 1,
+                "int_args": [],
+                "ext_args": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": []
+    },
+    {
+      "name": "locked-charge",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 2001,
+            "finish": 0,
+            "target_val": 100,
+            "value": 0
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 2001,
+                "finish": 0,
+                "target_val": 100,
+                "value": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": []
+    },
+    {
+      "name": "ready-charge",
+      "levels": false,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 2001,
+            "finish": 1,
+            "target_val": 100,
+            "value": 100
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 2001,
+                "finish": 1,
+                "target_val": 100,
+                "value": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13606,
+          "values": {
+            "id": 2001
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 2001,
+                "finish": 2,
+                "target_val": 100,
+                "value": 100
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "remaining": []
+    },
+    {
+      "name": "normal",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 3
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              },
+              {
+                "id": 3
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "remaining": []
+    },
+    {
+      "name": "preview",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": true
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "zero-limit",
+      "levels": true,
+      "options": {
+        "max_claim": 0,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "bounded",
+      "levels": true,
+      "options": {
+        "max_claim": 1,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "remaining": [
+        3
+      ]
+    },
+    {
+      "name": "empty",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          },
+          {
+            "id": 2
+          },
+          {
+            "id": 3
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": []
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              },
+              {
+                "id": 3
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": []
+    },
+    {
+      "name": "reject",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 0,
+            "msg": ""
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "no-progress",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "partial",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 3
+          },
+          "reply": null
+        }
+      ],
+      "ok": false,
+      "done": 1,
+      "remaining": [
+        3
+      ]
+    },
+    {
+      "name": "changed-period",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 3,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "changed-day",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 2,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "changed-end",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000001,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "wrong-level",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 4,
+            "reward_list": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "regress-claimed",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 140,
+        "list": [
+          {
+            "id": 211,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 212,
+            "finish": 1,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 213,
+            "finish": 0,
+            "target_val": 1,
+            "value": 1
+          },
+          {
+            "id": 214,
+            "finish": 2,
+            "target_val": 1,
+            "value": 1
+          }
+        ]
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13608,
+          "values": {
+            "id": 2
+          },
+          "reply": {
+            "flag": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 2,
+            "cur_day": 1,
+            "end_time": 2000000000,
+            "lev": 3,
+            "exp": 140,
+            "list": [
+              {
+                "id": 211,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 212,
+                "finish": 1,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 213,
+                "finish": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 214,
+                "finish": 2,
+                "target_val": 1,
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "reward_list": [
+              {
+                "id": 2
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "unknown-closed",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 14,
+        "cur_day": 0,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 0,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "activity": {
+        "act_list": []
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 14,
+            "cur_day": 0,
+            "end_time": 2000000000,
+            "lev": 0,
+            "exp": 0,
+            "list": []
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "reward_list": []
+          }
+        },
+        {
+          "command": 10924,
+          "values": {},
+          "reply": {
+            "act_list": []
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": []
+    },
+    {
+      "name": "unknown-open",
+      "levels": true,
+      "options": {
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "base": {
+        "period": 14,
+        "cur_day": 0,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 0,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "activity": {
+        "act_list": [
+          {
+            "id": 602,
+            "status": 1,
+            "int_args": [],
+            "ext_args": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 13604,
+          "values": {},
+          "reply": {
+            "period": 14,
+            "cur_day": 0,
+            "end_time": 2000000000,
+            "lev": 0,
+            "exp": 0,
+            "list": []
+          }
+        },
+        {
+          "command": 13607,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "reward_list": []
+          }
+        },
+        {
+          "command": 10924,
+          "values": {},
+          "reply": {
+            "act_list": [
+              {
+                "id": 602,
+                "status": 1,
+                "int_args": [],
+                "ext_args": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": []
+    }
+  ],
+  "levelBoundaries": [
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 2,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 3,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 5,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 6,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 8,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 9,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 10,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 11,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 12,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 9,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 9,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 0,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 0,
+        "reward_list": []
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": []
+      },
+      "ready": [
+        1
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 1,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 1,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": []
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 2,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 2,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 3,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 3,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 4,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 4,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 5,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 5,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 6,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 6,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 7,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 7,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": []
+      },
+      "ready": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "base": {
+        "period": 13,
+        "cur_day": 1,
+        "end_time": 2000000000,
+        "lev": 8,
+        "exp": 9999,
+        "list": []
+      },
+      "levelState": {
+        "lev": 8,
+        "reward_list": [
+          {
+            "id": 1
+          }
+        ]
+      },
+      "ready": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

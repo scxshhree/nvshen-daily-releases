@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "sources": {
+    "bot/guildboss_runtime.py": "d4ae3aef45f058d9a55e430f6c11d6db98271522b9d1d369f31167ebbc59163a",
+    "bot/task_runner.py": "9a8244c71a5a51073efbfb989d420bee6d66648a2a5c0d403a7497454a29d274",
+    "bot/task_config.py": "f788afab2fe248f4867b3b10049e1125b4003ac517eafc283612f5f0c8835fa6",
+    "bot/daily_runtime.py": "f9133faeccfa61c9b4433aba30dce62fd2547c3009f0406da3c4c1f21da8cd36",
+    "bot/unattended_runtime.py": "71d937ed8f7e844acf127b2497dc68d5fd14a44b0ca1e21f9a56391a9b9c2c88",
+    "bot/query_runtime.py": "715153410a81ac9de5190d7bac3a4425cb26df18ee30b98acf293c1991715ff8",
+    "bot/panel_partner.py": "de1739279818b979f9289395a3f27a1b42e8256cbf03405908c01b747c9a70d5",
+    "bot/spending.py": "b8c8c9d5c2944d10d9b6277713e75b46b2d9b3887821ac4e035ab0a5f3e3fcce",
+    "bot/test_guildboss_runtime.py": "d179b306ecb1ffc64ad1c100e9fb939a5088413b3c8e8e330168900295874c1a",
+    "bot/test_unattended_runtime.py": "0ee5e484a182619d3a2071e6eb39a84b5863b7cdc8f6e64d01f4c6a7810f955b",
+    "bot/protos.json": "8b4ce6bb20e76c304ea2056c3cdfc449dd0f8fb8a1d92efd52c1eb02b89059d8",
+    "src_lua/config/guild_dun_data.lua": "5e7b17d27de46490bc495c5c173c6a6642540274e97436f30d7fe9132cf79245",
+    "src_lua/config/formation_data.lua": "b268cddfc19455ca35a1530462723b3cf538fe9c500f0184be4948e27eb17ab5",
+    "src_lua/config/quest_data.lua": "754e94ed348809d141368f04ba654fea47b4fb80c330224caf89f6681886d3f9",
+    "src_lua/game/guildboss/guildboss_controller.lua": "26bc25d917b7eb6bd896931dbe29b7a676cc64ceae24ee4ed5695cce7bfe84dc",
+    "src_lua/game/guildboss/view/guildboss_main_window.lua": "fa99213775cd0d737121bebbcdf18057745500949ba35b01b711b17bf7d6b456",
+    "src_lua/game/partner/partner_const.lua": "4531986d449986721b17d17704491b29f534dcd795ef7aab5f4cc266eb427562",
+    "src_lua/game/hero/view/form/form_go_fight_panel.lua": "bfb4cbac00b47c2600a34db9a7820ce6b3a4b824c94c3aad701be26f8ff26bff",
+    "src_lua/game/battle/battle_const.lua": "ce0b49675e6aa503b7392048663d20a5b02b491f1bd6658ae527521a30e48e36"
+  },
+  "dailyId": 90013,
+  "dailyTarget": 3,
+  "savedFormationType": 4,
+  "combatType": 9,
+  "firstPaidCost": {
+    "nativeAsset": 15,
+    "amount": 20,
+    "wallet": "gold",
+    "redGoldPermitted": false
+  },
+  "formations": {
+    "11": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "12": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "13": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "14": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "15": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "16": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "separateRewardsPartOfRegisteredTask": false
+}

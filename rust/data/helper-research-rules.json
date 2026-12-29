@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "hatchRateSeconds": 5,
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "eggs": {
+    "10601": {
+      "item": 10601,
+      "points": 1,
+      "durationSeconds": 5,
+      "dropId": 81001
+    },
+    "10602": {
+      "item": 10602,
+      "points": 2,
+      "durationSeconds": 10,
+      "dropId": 81002
+    },
+    "10603": {
+      "item": 10603,
+      "points": 3,
+      "durationSeconds": 15,
+      "dropId": 81003
+    }
+  },
+  "sources": {
+    "hotfix_lua/config/sprite_data.lua": "7F8AFFF8E848866AC38565F5687333A0F3532BE97E944FEF237DC4B26330D88E"
+  }
+}

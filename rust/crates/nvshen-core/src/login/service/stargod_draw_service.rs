@@ -1,0 +1,21 @@
+//! Original saved-account entry for both separate native modules.
+use super::*;
+use crate::{economic_callers::ExecutionAdmission,run_scope::{NativeClockUse,RunScope,Constraints},free_rewards::{ResultSummary,Kind}};
+use serde_json::json;
+pub(super) struct StargodDrawRun{pub(super) summary:ResultSummary,pub(super) halt:bool,pub(super) incomplete:bool}
+impl LoginService{
+    #[inline(never)]pub(super) fn stargod_draw_task_boxed<'a>(&'a self,context:&'a Context,operation:&'a Operation,execution:&'a ExecutionAdmission,task:&'a str)->std::pin::Pin<Box<dyn std::future::Future<Output=StargodDrawRun>+Send+'a>>{Box::pin(self.stargod_draw_context(context,operation,execution,task))}
+    async fn stargod_draw_context(&self,context:&Context,operation:&Operation,execution:&ExecutionAdmission,task:&str)->StargodDrawRun{
+        let key=match task{"stargodup"=>"stargodup","wish"=>"wish",_=>return StargodDrawRun{summary:ResultSummary::failure("stargodup","星神任务身份无效".into()),halt:true,incomplete:true}};
+        let work=async{self.active(operation)?;let options=execution.stargod_draw_options(task)?;let role=context.selected.as_ref().ok_or("星神任务原角色缺失")?;let account=context.account_guard.as_ref().ok_or("星神任务需要原已保存账号")?;
+            execution.stargod_draw_public_preflight(account,&context.account,context.channel.id(),role,task)?;super::super::legacy_process::ensure_absent()?;let session=context.session.as_ref().ok_or("星神任务原Session缺失")?;
+            session.request(crate::codec::Codec::bundled().map_err(|e|e.to_string())?,crate::transport::RequestSpec{command:10300,expected:10301,effect:crate::transport::Effect::ReadOnly,timeout:std::time::Duration::from_secs(6)},&json!({}),&operation.cancel).await.map_err(|e|e.to_string())?;
+            let sampled=session.observe_clock_for(&operation.cancel,NativeClockUse::MutationPreparation).await.map_err(|e|e.to_string())?;let now=sampled.server_time_for(session,NativeClockUse::MutationPreparation).map_err(|e|e.to_string())?;let scope=RunScope::from_native(session,role,now,&sampled)?;
+            let admission=self.bind_stargod_draw(context,operation,execution,&scope,&sampled,&Constraints::role_day(),task)?;let report=session.run_stargod_draw(admission,&operation.cancel).await.map_err(|e|e.to_string())?;
+            let incomplete=report.pending||report.stopped.is_some()||!report.satisfied;let kind=if report.pending{Kind::Pending}else if report.stopped.is_some(){Kind::Failed}else if !options.writes(){Kind::Queried}else if report.closed||report.claims+report.upgrades+report.draws==0{Kind::Skipped}else if report.satisfied{Kind::Completed}else{Kind::Deferred};let done=report.claims as usize+report.upgrades as usize+report.draws as usize;
+            let detail=if task=="stargodup"{format!("星神殿确认领取{}次、升级{}次{}",report.claims,report.upgrades,report.stopped.as_ref().map_or(String::new(),|e|format!("；{e}")))}else{format!("模因祈願确认抽取{}次，鑽石预算使用{}{}",report.draws,report.spent,report.stopped.as_ref().map_or(String::new(),|e|format!("；{e}")))};
+            Ok::<_,String>(StargodDrawRun{summary:ResultSummary{task:key,kind,done,remaining_rewards:usize::from(incomplete),detail,evidence:vec![json!({"nativeFacts":report.facts,"last":report.last,"closed":report.closed,"satisfied":report.satisfied,"pending":report.pending,"grantsReplay":false})],observations:vec![]},halt:report.pending||report.stopped.is_some(),incomplete})}.await;
+        work.unwrap_or_else(|detail|StargodDrawRun{summary:ResultSummary::failure(key,detail),halt:true,incomplete:true})
+    }
+    #[cfg(all(test,windows))]pub(crate) async fn stargod_draw_original_service_fixture(&self,execution:ExecutionAdmission,task:&str)->Result<ResultSummary,String>{let operation=self.begin()?;let work=async{self.active(&operation)?;self.check_policy(&operation).await?;let held=self.context.lock().await;let context=held.as_ref().ok_or("Original star context missing")?;let role=context.selected.as_ref().ok_or("Original star role missing")?;self.license.lock().await.check(&context.account,role,chrono::Utc::now().timestamp()).map_err(|e|e.to_string())?;self.active(&operation)?;Ok(self.stargod_draw_task_boxed(context,&operation,&execution,task).await.summary)}.await;self.finish(&operation);work}
+}

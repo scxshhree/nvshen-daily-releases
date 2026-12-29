@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "totem": {
+    "bid": 993066,
+    "group": 10,
+    "item": 500098,
+    "single": [
+      3,
+      300
+    ],
+    "ten": [
+      3,
+      2700
+    ],
+    "limit": 10,
+    "exchangeSeconds": 86400
+  },
+  "wish": {
+    "bid": 993063,
+    "otherBid": 993064,
+    "item": 600501,
+    "single": [
+      3,
+      150
+    ],
+    "ten": [
+      3,
+      1500
+    ],
+    "limit": 10,
+    "pity": 70
+  },
+  "sourceHashes": {
+    "hotfix_lua/config/holiday_theme_pool_data.lua": "325f1df9e95b0ef4569f0ee33b30c2ba8e3ac409fbfdefb89d6a4b84421252f0",
+    "hotfix_lua/config/holiday_blastia_data.lua": "f555de375ff273afec40c5afb71b53369c3ce4ffd03862559d78f0625902451e"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "preset1": {
+    "name": "★ 刷钻石优先",
+    "icon": "💎",
+    "desc": "没钻石时用。派遣只要蓝色以上钻石单，红单全接，金非钻不接。",
+    "notes": [
+      "派遣排除绿钻(20/30)和灰钻(10/15)，只接蓝(40/60)/紫(120)/金(300)/红(600)",
+      "红单(不朽)不限奖励全接 —— 因为红单本身稀缺",
+      "金单(传说)非钻石不接 —— 只给材料，不符合刷钻目标",
+      "关掉「兜底补满3单」，宁可少派也不乱派"
+    ],
+    "tasks": [
+      "hangji",
+      "sign",
+      "donate",
+      "equipmake",
+      "friendenergy",
+      "recruit",
+      "date",
+      "mail",
+      "actdaily",
+      "goldtouch",
+      "endless2",
+      "guildboss",
+      "arena",
+      "fastcombat",
+      "stonedun",
+      "tower",
+      "element",
+      "heavenruins",
+      "interstellar",
+      "labyrinth",
+      "dispatch",
+      "actdaily",
+      "arena",
+      "guildboss",
+      "dispatch",
+      "mallbuy",
+      "mallbuy_daily"
+    ],
+    "params": {
+      "dispatch": {
+        "dry_run": false,
+        "max_orders": 3,
+        "pick_mode": "default",
+        "quality_min": 2,
+        "auto_refresh": true,
+        "refresh_max": 8,
+        "stop_on_coin": true,
+        "claim_first": true,
+        "only_diamond": true,
+        "max_refresh": 12
+      },
+      "totem": {
+        "dry_run": false,
+        "times": 10
+      },
+      "stargodup": {
+        "dry_run": false,
+        "rounds": 60
+      },
+      "gemrealm": {
+        "do_occupy": true,
+        "vip_gate": 5
+      },
+      "recruit": {
+        "allow_gold": false,
+        "high_times": 1,
+        "normal_times": 2
+      },
+      "arena": {
+        "target_wins": 3,
+        "max_fights": 6,
+        "dry_run": false
+      },
+      "guildboss": {
+        "dry_run": false,
+        "want": 3,
+        "buy_limit": 1
+      },
+      "tower": {
+        "dry_run": false,
+        "max_buy": 1
+      },
+      "equipmake": {
+        "dry_run": false
+      }
+    }
+  },
+  "preset2": {
+    "name": "日常全量（旧默认）",
+    "icon": "📋",
+    "desc": "最全的一套。派遣绿钻也接、金单全接、兜底补满 3 单。",
+    "notes": [
+      "派遣接绿钻(20/30)及以上 + 红单 + 金单（旧规则）",
+      "兜底补满 3 单 —— 保证 90020 派遣任务 target=3",
+      "适合活跃度优先、不在乎订单品质的场景"
+    ],
+    "tasks": [
+      "hangji",
+      "sign",
+      "donate",
+      "equipmake",
+      "friendenergy",
+      "recruit",
+      "date",
+      "mail",
+      "actdaily",
+      "goldtouch",
+      "endless2",
+      "guildboss",
+      "arena",
+      "fastcombat",
+      "stonedun",
+      "tower",
+      "element",
+      "heavenruins",
+      "interstellar",
+      "labyrinth",
+      "dispatch",
+      "actdaily",
+      "arena",
+      "guildboss",
+      "dispatch",
+      "mallbuy",
+      "mallbuy_daily"
+    ],
+    "params": {
+      "dispatch": {
+        "dry_run": false,
+        "max_orders": 3,
+        "pick_mode": "default",
+        "quality_min": 2,
+        "auto_refresh": true,
+        "refresh_max": 3,
+        "stop_on_coin": true,
+        "claim_first": true,
+        "only_diamond": true,
+        "max_refresh": 12
+      },
+      "totem": {
+        "dry_run": false,
+        "times": 10
+      },
+      "stargodup": {
+        "dry_run": false,
+        "rounds": 60
+      },
+      "gemrealm": {
+        "do_occupy": true,
+        "vip_gate": 5
+      },
+      "recruit": {
+        "allow_gold": false,
+        "high_times": 1,
+        "normal_times": 2
+      },
+      "arena": {
+        "target_wins": 3,
+        "max_fights": 6,
+        "dry_run": false
+      },
+      "guildboss": {
+        "dry_run": false,
+        "want": 3,
+        "buy_limit": 1
+      },
+      "tower": {
+        "dry_run": false,
+        "max_buy": 1
+      },
+      "equipmake": {
+        "dry_run": false
+      }
+    }
+  },
+  "preset3": {
+    "name": "周末重活",
+    "icon": "🔥",
+    "desc": "周六/周日用。加组队竞技场、精英赛、公会战（这些只在周末开）。",
+    "notes": [
+      "精英赛 24903 结算要 22~29 秒，代码已把超时改 60 秒",
+      "组队竞技场是队伍制，用 team_is_friend() 整队跳自己人",
+      "多人竞技现在全服 state=0，等开期"
+    ],
+    "tasks": [
+      "hangji",
+      "sign",
+      "donate",
+      "equipmake",
+      "friendenergy",
+      "recruit",
+      "date",
+      "mail",
+      "actdaily",
+      "goldtouch",
+      "endless2",
+      "guildboss",
+      "arena",
+      "fastcombat",
+      "stonedun",
+      "tower",
+      "element",
+      "heavenruins",
+      "interstellar",
+      "labyrinth",
+      "elitematch",
+      "arenateam",
+      "arenamany",
+      "guildwar",
+      "dispatch",
+      "actdaily",
+      "arena",
+      "guildboss",
+      "dispatch",
+      "mallbuy",
+      "mallbuy_daily"
+    ],
+    "params": {
+      "dispatch": {
+        "quality_min": 2,
+        "auto_refresh": true,
+        "refresh_max": 8,
+        "dry_run": false,
+        "max_orders": 3,
+        "only_diamond": true,
+        "max_refresh": 12
+      },
+      "elitematch": {
+        "dry_run": false,
+        "times": 6
+      },
+      "arenateam": {
+        "dry_run": false
+      },
+      "arenamany": {
+        "dry_run": false
+      },
+      "guildwar": {
+        "fight": false,
+        "dry_run": false
+      },
+      "arena": {
+        "target_wins": 3,
+        "max_fights": 6,
+        "dry_run": false
+      },
+      "guildboss": {
+        "dry_run": false,
+        "want": 3,
+        "buy_limit": 1
+      },
+      "tower": {
+        "dry_run": false,
+        "max_buy": 1
+      },
+      "equipmake": {
+        "dry_run": false
+      }
+    }
+  },
+  "preset4": {
+    "name": "只领不花",
+    "icon": "🛡",
+    "desc": "钻石见底时用。全部 dry_run，只领挂机/签到/邮件这些白给的。",
+    "notes": [
+      "所有消耗类任务 dry_run=True，一个包都不发写操作",
+      "只做挂机/签到/邮件/活跃度提交（这四个不花钱）",
+      "适合「今天不想动，只保底」"
+    ],
+    "tasks": [
+      "hangji",
+      "sign",
+      "donate",
+      "equipmake",
+      "friendenergy",
+      "recruit",
+      "date",
+      "mail",
+      "actdaily",
+      "actdaily",
+      "labyrinth",
+      "mallbuy",
+      "mallbuy_daily"
+    ],
+    "params": {
+      "totem": {
+        "dry_run": true
+      },
+      "stargodup": {
+        "dry_run": true
+      },
+      "wish": {
+        "dry_run": true
+      },
+      "equipmake": {
+        "dry_run": false
+      },
+      "halidom": {
+        "dry_run": true
+      },
+      "dispatch": {
+        "dry_run": false,
+        "max_orders": 3,
+        "quality_min": 2,
+        "only_diamond": true,
+        "auto_refresh": true,
+        "max_refresh": 12
+      },
+      "recruit": {
+        "dry_run": true
+      },
+      "blackshop": {
+        "dry_run": true
+      },
+      "exchange": {
+        "dry_run": true
+      },
+      "elitematch": {
+        "dry_run": true
+      },
+      "arenateam": {
+        "dry_run": true
+      },
+      "arenamany": {
+        "dry_run": true
+      },
+      "arena": {
+        "target_wins": 3,
+        "max_fights": 6,
+        "dry_run": false
+      },
+      "guildboss": {
+        "dry_run": false,
+        "want": 3,
+        "buy_limit": 1
+      },
+      "tower": {
+        "dry_run": false,
+        "max_buy": 1
+      }
+    }
+  }
+}

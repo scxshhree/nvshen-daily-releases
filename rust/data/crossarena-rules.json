@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "ticket": 10103,
+  "cost": 3,
+  "skipAfter": 10,
+  "minimumLevel": 105,
+  "maximumActions": 15,
+  "weekdays": [
+    2,
+    4,
+    6
+  ],
+  "awards": {
+    "1": [
+      [
+        30,
+        100
+      ]
+    ],
+    "3": [
+      [
+        30,
+        200
+      ]
+    ],
+    "5": [
+      [
+        30,
+        200
+      ],
+      [
+        10403,
+        1
+      ]
+    ]
+  },
+  "sources": {
+    "src_lua/config/arena_cluster_data.lua": "79CC7C9246D08ABCFE34684E14559595A1AA6222C911D60D81F0769C48102376",
+    "src_lua/config/combat_type_data.lua": "C5463BEB883286CAF6926A6050D050C0E7BB5C5CD38E402D09770434E640FC00"
+  }
+}

@@ -1,0 +1,1502 @@
+{
+  "schema": 1,
+  "protocols": {
+    "send": {
+      "10315": [
+        {
+          "type": "uint32",
+          "name": "rid"
+        },
+        {
+          "type": "string",
+          "name": "srv_id"
+        }
+      ],
+      "11061": [
+        {
+          "type": "uint32",
+          "name": "r_rid"
+        },
+        {
+          "type": "string",
+          "name": "r_srvid"
+        },
+        {
+          "type": "uint32",
+          "name": "partner_id"
+        }
+      ],
+      "31626": [
+        {
+          "type": "uint32",
+          "name": "rid"
+        },
+        {
+          "type": "string",
+          "name": "srv_id"
+        },
+        {
+          "type": "uint32",
+          "name": "partner_id"
+        }
+      ],
+      "31500": [],
+      "13314": [
+        {
+          "type": "string",
+          "name": "name"
+        }
+      ],
+      "13300": [],
+      "24309": [],
+      "20201": [],
+      "25601": [],
+      "12900": [
+        {
+          "type": "uint16",
+          "name": "type"
+        },
+        {
+          "type": "uint8",
+          "name": "start"
+        },
+        {
+          "type": "uint8",
+          "name": "num"
+        },
+        {
+          "type": "uint8",
+          "name": "is_cluster"
+        }
+      ]
+    },
+    "recv": {
+      "10315": [
+        {
+          "type": "uint32",
+          "name": "rid"
+        },
+        {
+          "type": "string",
+          "name": "srv_id"
+        },
+        {
+          "type": "string",
+          "name": "name"
+        },
+        {
+          "type": "string",
+          "name": "gname"
+        },
+        {
+          "type": "uint16",
+          "name": "lev"
+        },
+        {
+          "type": "uint32",
+          "name": "face_id"
+        },
+        {
+          "type": "uint32",
+          "name": "power"
+        },
+        {
+          "type": "uint32",
+          "name": "elite_lev"
+        },
+        {
+          "name": "partner_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "id"
+            },
+            {
+              "type": "uint32",
+              "name": "bid"
+            },
+            {
+              "type": "uint16",
+              "name": "lev"
+            },
+            {
+              "type": "uint8",
+              "name": "star"
+            },
+            {
+              "type": "uint8",
+              "name": "quality"
+            },
+            {
+              "type": "uint32",
+              "name": "awaken_lev"
+            },
+            {
+              "type": "uint32",
+              "name": "use_skin"
+            },
+            {
+              "type": "uint8",
+              "name": "end_time"
+            },
+            {
+              "type": "uint32",
+              "name": "resonate_lev"
+            }
+          ]
+        },
+        {
+          "name": "room_partner_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "id"
+            },
+            {
+              "type": "uint32",
+              "name": "bid"
+            },
+            {
+              "type": "uint16",
+              "name": "lev"
+            },
+            {
+              "type": "uint8",
+              "name": "star"
+            },
+            {
+              "type": "uint8",
+              "name": "quality"
+            },
+            {
+              "type": "uint32",
+              "name": "awaken_lev"
+            },
+            {
+              "type": "uint32",
+              "name": "use_skin"
+            },
+            {
+              "type": "uint8",
+              "name": "pos"
+            },
+            {
+              "type": "uint8",
+              "name": "end_time"
+            },
+            {
+              "type": "uint32",
+              "name": "resonate_lev"
+            }
+          ]
+        },
+        {
+          "type": "uint32",
+          "name": "gid"
+        },
+        {
+          "type": "string",
+          "name": "gsrv_id"
+        },
+        {
+          "type": "uint32",
+          "name": "avatar_bid"
+        },
+        {
+          "type": "uint8",
+          "name": "sex"
+        },
+        {
+          "type": "uint32",
+          "name": "city"
+        },
+        {
+          "type": "uint32",
+          "name": "vip_lev"
+        },
+        {
+          "type": "uint8",
+          "name": "is_show_vip"
+        },
+        {
+          "name": "honor_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "type"
+            },
+            {
+              "type": "uint32",
+              "name": "val"
+            },
+            {
+              "type": "uint8",
+              "name": "rank"
+            }
+          ]
+        },
+        {
+          "type": "uint8",
+          "name": "is_friend"
+        },
+        {
+          "type": "uint8",
+          "name": "is_fanse"
+        },
+        {
+          "type": "uint8",
+          "name": "is_be_fanse"
+        },
+        {
+          "type": "uint32",
+          "name": "fans_num"
+        },
+        {
+          "type": "uint32",
+          "name": "fans_rank"
+        },
+        {
+          "type": "uint32",
+          "name": "city_id"
+        },
+        {
+          "type": "uint32",
+          "name": "honor"
+        },
+        {
+          "name": "use_badges",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "pos"
+            },
+            {
+              "type": "uint32",
+              "name": "id"
+            },
+            {
+              "type": "uint32",
+              "name": "time"
+            }
+          ]
+        },
+        {
+          "type": "uint8",
+          "name": "room_bbs_set"
+        },
+        {
+          "type": "uint32",
+          "name": "backdrop_id"
+        },
+        {
+          "type": "uint8",
+          "name": "is_open_home"
+        },
+        {
+          "type": "uint16",
+          "name": "sprite_lev"
+        },
+        {
+          "name": "sprites",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "pos"
+            },
+            {
+              "type": "uint32",
+              "name": "item_bid"
+            }
+          ]
+        },
+        {
+          "type": "string",
+          "name": "face_file"
+        },
+        {
+          "type": "uint32",
+          "name": "face_update_time"
+        }
+      ],
+      "11061": [
+        {
+          "type": "uint32",
+          "name": "partner_id"
+        },
+        {
+          "type": "uint32",
+          "name": "bid"
+        },
+        {
+          "type": "uint16",
+          "name": "lev"
+        },
+        {
+          "type": "uint8",
+          "name": "star"
+        },
+        {
+          "name": "skills",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "pos"
+            },
+            {
+              "type": "uint32",
+              "name": "skill_bid"
+            }
+          ]
+        },
+        {
+          "type": "uint16",
+          "name": "break_lev"
+        },
+        {
+          "type": "uint32",
+          "name": "power"
+        },
+        {
+          "name": "is_lock",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "lock_type"
+            },
+            {
+              "type": "uint8",
+              "name": "is_lock"
+            }
+          ]
+        },
+        {
+          "type": "uint32",
+          "name": "use_skin"
+        },
+        {
+          "type": "uint32",
+          "name": "end_time"
+        },
+        {
+          "type": "uint32",
+          "name": "resonate_lev"
+        },
+        {
+          "type": "uint32",
+          "name": "resonate_break_lev"
+        },
+        {
+          "type": "uint32",
+          "name": "sp_bind"
+        },
+        {
+          "type": "uint32",
+          "name": "atk"
+        },
+        {
+          "type": "uint32",
+          "name": "def_p"
+        },
+        {
+          "type": "uint32",
+          "name": "def_s"
+        },
+        {
+          "type": "uint32",
+          "name": "hp"
+        },
+        {
+          "type": "uint32",
+          "name": "speed"
+        },
+        {
+          "type": "uint32",
+          "name": "hit_rate"
+        },
+        {
+          "type": "uint32",
+          "name": "dodge_rate"
+        },
+        {
+          "type": "uint32",
+          "name": "crit_rate"
+        },
+        {
+          "type": "uint32",
+          "name": "crit_ratio"
+        },
+        {
+          "type": "uint32",
+          "name": "hit_magic"
+        },
+        {
+          "type": "uint32",
+          "name": "dodge_magic"
+        },
+        {
+          "type": "uint32",
+          "name": "dam"
+        },
+        {
+          "type": "uint32",
+          "name": "res"
+        },
+        {
+          "type": "uint32",
+          "name": "cure"
+        },
+        {
+          "type": "uint32",
+          "name": "be_cure"
+        },
+        {
+          "type": "uint32",
+          "name": "tenacity"
+        },
+        {
+          "type": "uint32",
+          "name": "def"
+        },
+        {
+          "type": "uint32",
+          "name": "dam_p"
+        },
+        {
+          "type": "uint32",
+          "name": "dam_s"
+        },
+        {
+          "type": "uint32",
+          "name": "res_p"
+        },
+        {
+          "type": "uint32",
+          "name": "res_s"
+        },
+        {
+          "type": "uint32",
+          "name": "atk2"
+        },
+        {
+          "type": "uint32",
+          "name": "hp2"
+        },
+        {
+          "type": "uint32",
+          "name": "def2"
+        },
+        {
+          "type": "uint32",
+          "name": "speed2"
+        },
+        {
+          "name": "eqms",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "id"
+            },
+            {
+              "type": "uint32",
+              "name": "base_id"
+            },
+            {
+              "type": "uint32",
+              "name": "type"
+            }
+          ]
+        },
+        {
+          "name": "artifacts",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "artifact_pos"
+            },
+            {
+              "type": "uint32",
+              "name": "id"
+            },
+            {
+              "type": "uint32",
+              "name": "base_id"
+            },
+            {
+              "type": "uint32",
+              "name": "enchant"
+            },
+            {
+              "name": "attr",
+              "type": "array",
+              "fields": [
+                {
+                  "type": "uint32",
+                  "name": "attr_id"
+                },
+                {
+                  "type": "uint32",
+                  "name": "attr_val"
+                }
+              ]
+            },
+            {
+              "name": "extra_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "type": "uint32",
+                  "name": "attr_id"
+                },
+                {
+                  "type": "uint32",
+                  "name": "attr_val"
+                }
+              ]
+            },
+            {
+              "name": "extra",
+              "type": "array",
+              "fields": [
+                {
+                  "type": "uint32",
+                  "name": "extra_k"
+                },
+                {
+                  "type": "uint32",
+                  "name": "extra_v"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "dower_skill",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "pos"
+            },
+            {
+              "type": "uint32",
+              "name": "skill_id"
+            }
+          ]
+        },
+        {
+          "name": "ext_data",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "id"
+            },
+            {
+              "type": "uint32",
+              "name": "val"
+            }
+          ]
+        },
+        {
+          "name": "holy_eqm",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "id"
+            },
+            {
+              "type": "uint32",
+              "name": "base_id"
+            },
+            {
+              "name": "main_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "type": "uint32",
+                  "name": "attr_id"
+                },
+                {
+                  "type": "uint32",
+                  "name": "attr_val"
+                }
+              ]
+            },
+            {
+              "name": "holy_eqm_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "type": "uint8",
+                  "name": "pos"
+                },
+                {
+                  "type": "uint32",
+                  "name": "attr_id"
+                },
+                {
+                  "type": "uint32",
+                  "name": "attr_val"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "uint32",
+          "name": "r_rid"
+        },
+        {
+          "type": "string",
+          "name": "r_srvid"
+        },
+        {
+          "type": "uint16",
+          "name": "ew_bid"
+        },
+        {
+          "type": "uint8",
+          "name": "ew_lev"
+        }
+      ],
+      "31626": [
+        {
+          "type": "uint32",
+          "name": "rid"
+        },
+        {
+          "type": "string",
+          "name": "srv_id"
+        },
+        {
+          "type": "uint32",
+          "name": "partner_id"
+        },
+        {
+          "name": "fishing_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "slot_id"
+            },
+            {
+              "type": "uint8",
+              "name": "fish_id"
+            },
+            {
+              "type": "uint8",
+              "name": "star"
+            }
+          ]
+        },
+        {
+          "name": "fishing_ext_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "slot_id"
+            },
+            {
+              "type": "uint8",
+              "name": "fish_id"
+            },
+            {
+              "type": "uint8",
+              "name": "star"
+            }
+          ]
+        }
+      ],
+      "31500": [
+        {
+          "name": "army_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "army_id"
+            },
+            {
+              "type": "uint32",
+              "name": "star"
+            }
+          ]
+        },
+        {
+          "name": "resonate_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "camp_left"
+            },
+            {
+              "type": "uint32",
+              "name": "camp_right"
+            },
+            {
+              "type": "uint32",
+              "name": "resonate_level"
+            }
+          ]
+        },
+        {
+          "name": "army_deployment_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "army_id"
+            },
+            {
+              "type": "uint32",
+              "name": "pos"
+            }
+          ]
+        },
+        {
+          "type": "uint32",
+          "name": "level"
+        },
+        {
+          "name": "army_level_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "hole_pos"
+            },
+            {
+              "type": "uint32",
+              "name": "item_id"
+            }
+          ]
+        }
+      ],
+      "13314": [
+        {
+          "name": "role_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "rid"
+            },
+            {
+              "type": "string",
+              "name": "srv_id"
+            },
+            {
+              "type": "string",
+              "name": "name"
+            },
+            {
+              "type": "uint8",
+              "name": "sex"
+            },
+            {
+              "type": "uint8",
+              "name": "career"
+            },
+            {
+              "type": "uint16",
+              "name": "lev"
+            },
+            {
+              "type": "uint32",
+              "name": "power"
+            },
+            {
+              "type": "uint32",
+              "name": "face_id"
+            },
+            {
+              "type": "uint32",
+              "name": "face_update_time"
+            },
+            {
+              "type": "string",
+              "name": "face_file"
+            }
+          ]
+        }
+      ],
+      "13300": [
+        {
+          "type": "uint16",
+          "name": "present_count"
+        },
+        {
+          "type": "uint16",
+          "name": "draw_count"
+        },
+        {
+          "type": "uint16",
+          "name": "draw_all"
+        },
+        {
+          "name": "friend_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "rid"
+            },
+            {
+              "type": "string",
+              "name": "srv_id"
+            },
+            {
+              "type": "string",
+              "name": "name"
+            },
+            {
+              "type": "uint16",
+              "name": "lev"
+            },
+            {
+              "type": "uint8",
+              "name": "sex"
+            },
+            {
+              "type": "uint8",
+              "name": "career"
+            },
+            {
+              "type": "uint32",
+              "name": "face_id"
+            },
+            {
+              "type": "uint32",
+              "name": "power"
+            },
+            {
+              "type": "uint32",
+              "name": "intimacy"
+            },
+            {
+              "type": "uint32",
+              "name": "login_time"
+            },
+            {
+              "type": "uint32",
+              "name": "login_out_time"
+            },
+            {
+              "type": "uint8",
+              "name": "is_online"
+            },
+            {
+              "type": "uint8",
+              "name": "is_cross"
+            },
+            {
+              "type": "uint32",
+              "name": "gid"
+            },
+            {
+              "type": "string",
+              "name": "gsrv_id"
+            },
+            {
+              "type": "string",
+              "name": "gname"
+            },
+            {
+              "type": "uint32",
+              "name": "main_partner_id"
+            },
+            {
+              "type": "uint32",
+              "name": "partner_bid"
+            },
+            {
+              "type": "uint16",
+              "name": "partner_lev"
+            },
+            {
+              "type": "uint8",
+              "name": "partner_star"
+            },
+            {
+              "type": "uint8",
+              "name": "is_awake"
+            },
+            {
+              "type": "uint8",
+              "name": "is_used"
+            },
+            {
+              "type": "uint8",
+              "name": "is_present"
+            },
+            {
+              "type": "uint8",
+              "name": "is_draw"
+            },
+            {
+              "type": "uint32",
+              "name": "avatar_bid"
+            },
+            {
+              "type": "uint32",
+              "name": "dun_id"
+            },
+            {
+              "type": "uint8",
+              "name": "is_home"
+            },
+            {
+              "type": "uint32",
+              "name": "soft"
+            },
+            {
+              "type": "uint32",
+              "name": "face_update_time"
+            },
+            {
+              "type": "string",
+              "name": "face_file"
+            }
+          ]
+        }
+      ],
+      "24309": [
+        {
+          "type": "uint16",
+          "name": "rank"
+        },
+        {
+          "type": "uint16",
+          "name": "best_rank"
+        },
+        {
+          "name": "rank_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "rid"
+            },
+            {
+              "type": "string",
+              "name": "srv_id"
+            },
+            {
+              "type": "string",
+              "name": "name"
+            },
+            {
+              "type": "string",
+              "name": "gname"
+            },
+            {
+              "type": "uint16",
+              "name": "lev"
+            },
+            {
+              "type": "uint32",
+              "name": "face"
+            },
+            {
+              "type": "uint8",
+              "name": "sex"
+            },
+            {
+              "type": "uint16",
+              "name": "rank"
+            },
+            {
+              "type": "uint32",
+              "name": "power"
+            },
+            {
+              "type": "uint32",
+              "name": "avatar_id"
+            },
+            {
+              "type": "uint32",
+              "name": "face_update_time"
+            },
+            {
+              "type": "string",
+              "name": "face_file"
+            }
+          ]
+        }
+      ],
+      "20201": [
+        {
+          "name": "f_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "idx"
+            },
+            {
+              "type": "uint32",
+              "name": "rid"
+            },
+            {
+              "type": "string",
+              "name": "srv_id"
+            },
+            {
+              "type": "string",
+              "name": "name"
+            },
+            {
+              "type": "uint16",
+              "name": "lev"
+            },
+            {
+              "type": "uint8",
+              "name": "sex"
+            },
+            {
+              "type": "uint32",
+              "name": "face"
+            },
+            {
+              "type": "uint32",
+              "name": "power"
+            },
+            {
+              "type": "uint32",
+              "name": "score"
+            },
+            {
+              "type": "uint8",
+              "name": "get_score"
+            },
+            {
+              "type": "uint8",
+              "name": "status"
+            },
+            {
+              "name": "p_list",
+              "type": "array",
+              "fields": [
+                {
+                  "type": "uint8",
+                  "name": "pos"
+                },
+                {
+                  "type": "uint32",
+                  "name": "bid"
+                },
+                {
+                  "type": "uint16",
+                  "name": "lev"
+                },
+                {
+                  "type": "uint8",
+                  "name": "star"
+                },
+                {
+                  "type": "uint16",
+                  "name": "break_lev"
+                },
+                {
+                  "type": "uint32",
+                  "name": "use_skin"
+                },
+                {
+                  "type": "uint32",
+                  "name": "resonate_lev"
+                }
+              ]
+            },
+            {
+              "type": "uint32",
+              "name": "face_update_time"
+            },
+            {
+              "type": "string",
+              "name": "face_file"
+            },
+            {
+              "type": "uint32",
+              "name": "gid"
+            },
+            {
+              "type": "string",
+              "name": "gsrv_id"
+            },
+            {
+              "type": "string",
+              "name": "gname"
+            }
+          ]
+        },
+        {
+          "type": "uint8",
+          "name": "type"
+        }
+      ],
+      "25601": [
+        {
+          "name": "f_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "idx"
+            },
+            {
+              "type": "uint32",
+              "name": "rid"
+            },
+            {
+              "type": "string",
+              "name": "srv_id"
+            },
+            {
+              "type": "string",
+              "name": "name"
+            },
+            {
+              "type": "uint16",
+              "name": "lev"
+            },
+            {
+              "type": "uint8",
+              "name": "sex"
+            },
+            {
+              "type": "uint32",
+              "name": "face"
+            },
+            {
+              "type": "uint32",
+              "name": "look"
+            },
+            {
+              "type": "uint32",
+              "name": "power"
+            },
+            {
+              "type": "uint32",
+              "name": "score"
+            },
+            {
+              "type": "uint32",
+              "name": "face_update_time"
+            },
+            {
+              "type": "string",
+              "name": "face_file"
+            }
+          ]
+        },
+        {
+          "type": "uint8",
+          "name": "type"
+        }
+      ],
+      "12900": [
+        {
+          "type": "uint8",
+          "name": "is_cluster"
+        },
+        {
+          "type": "uint16",
+          "name": "type"
+        },
+        {
+          "type": "uint8",
+          "name": "start"
+        },
+        {
+          "type": "uint8",
+          "name": "num"
+        },
+        {
+          "type": "uint8",
+          "name": "len"
+        },
+        {
+          "type": "uint32",
+          "name": "time"
+        },
+        {
+          "type": "uint16",
+          "name": "my_idx"
+        },
+        {
+          "type": "uint16",
+          "name": "lev"
+        },
+        {
+          "type": "uint16",
+          "name": "face_id"
+        },
+        {
+          "type": "uint16",
+          "name": "avatar_bid"
+        },
+        {
+          "type": "string",
+          "name": "name"
+        },
+        {
+          "type": "string",
+          "name": "my_val1"
+        },
+        {
+          "type": "string",
+          "name": "my_val2"
+        },
+        {
+          "type": "string",
+          "name": "my_val3"
+        },
+        {
+          "name": "rank_list",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "rid"
+            },
+            {
+              "type": "string",
+              "name": "srv_id"
+            },
+            {
+              "type": "string",
+              "name": "name"
+            },
+            {
+              "type": "string",
+              "name": "guild_name"
+            },
+            {
+              "type": "uint16",
+              "name": "lev"
+            },
+            {
+              "type": "uint32",
+              "name": "face_id"
+            },
+            {
+              "type": "uint32",
+              "name": "avatar_bid"
+            },
+            {
+              "type": "string",
+              "name": "val1"
+            },
+            {
+              "type": "string",
+              "name": "val2"
+            },
+            {
+              "type": "string",
+              "name": "val3"
+            },
+            {
+              "type": "uint8",
+              "name": "idx"
+            },
+            {
+              "type": "string",
+              "name": "desc"
+            },
+            {
+              "type": "uint32",
+              "name": "look_id"
+            },
+            {
+              "type": "uint32",
+              "name": "face_update_time"
+            },
+            {
+              "type": "string",
+              "name": "face_file"
+            }
+          ]
+        },
+        {
+          "type": "uint32",
+          "name": "face_update_time"
+        },
+        {
+          "type": "string",
+          "name": "face_file"
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "atk": {
+      "name": "攻擊",
+      "percent": false
+    },
+    "def_p": {
+      "name": "物防",
+      "percent": false
+    },
+    "def_s": {
+      "name": "法防",
+      "percent": false
+    },
+    "hp_max": {
+      "name": "生命",
+      "percent": false
+    },
+    "hp": {
+      "name": "生命",
+      "percent": false
+    },
+    "speed": {
+      "name": "速度",
+      "percent": false
+    },
+    "def": {
+      "name": "防禦",
+      "percent": false
+    },
+    "hit_rate": {
+      "name": "命中",
+      "percent": true
+    },
+    "dodge_rate": {
+      "name": "閃躲",
+      "percent": true
+    },
+    "crit_rate": {
+      "name": "暴擊率",
+      "percent": true
+    },
+    "crit_ratio": {
+      "name": "暴傷",
+      "percent": true
+    },
+    "hit_magic": {
+      "name": "控制",
+      "percent": true
+    },
+    "dodge_magic": {
+      "name": "抗控",
+      "percent": true
+    },
+    "tenacity": {
+      "name": "抗暴",
+      "percent": true
+    },
+    "atk_per": {
+      "name": "攻擊",
+      "percent": true
+    },
+    "def_per": {
+      "name": "防禦",
+      "percent": true
+    },
+    "hp_max_per": {
+      "name": "生命",
+      "percent": true
+    },
+    "dam": {
+      "name": "傷害加成",
+      "percent": true
+    },
+    "res": {
+      "name": "免傷",
+      "percent": true
+    },
+    "cure": {
+      "name": "治療",
+      "percent": true
+    },
+    "be_cure": {
+      "name": "受療",
+      "percent": true
+    },
+    "dam_p": {
+      "name": "物傷",
+      "percent": true
+    },
+    "dam_s": {
+      "name": "法傷",
+      "percent": true
+    },
+    "res_p": {
+      "name": "物免",
+      "percent": true
+    },
+    "res_s": {
+      "name": "法免",
+      "percent": true
+    },
+    "speed_per": {
+      "name": "速度",
+      "percent": true
+    },
+    "def_p_per": {
+      "name": "物防",
+      "percent": true
+    },
+    "def_s_per": {
+      "name": "法防",
+      "percent": true
+    },
+    "toughness": {
+      "name": "韌性",
+      "percent": true
+    },
+    "max_teammate_act": {
+      "name": "触发上限",
+      "percent": false
+    }
+  },
+  "totems": {
+    "1": {
+      "name": "追獵圖騰",
+      "quality": "紫"
+    },
+    "2": {
+      "name": "潛噬圖騰",
+      "quality": "紫"
+    },
+    "3": {
+      "name": "鋒銳圖騰",
+      "quality": "橙"
+    },
+    "4": {
+      "name": "重錨圖騰",
+      "quality": "橙"
+    },
+    "5": {
+      "name": "星辰圖騰",
+      "quality": "紅"
+    },
+    "6": {
+      "name": "余燼圖騰",
+      "quality": "紅"
+    }
+  },
+  "powerRank": {
+    "type": 6,
+    "start": 1,
+    "num": 100
+  },
+  "sources": {
+    "reports\\proto-mate-local-evidence-20261026.lua": "dadaccb6ff42bf4ae6940d2eec38b6ce608b00c488432db589d00020cecb2c68",
+    "src_lua\\config\\attr_data.lua": "806f8c173eb467c1758039fb751c30f03e967f09178f085b92773a2eac743240",
+    "src_lua\\config\\army_camp_data.lua": "ba0f94b52f15ca68f2d9a12edac64bcc2c8bbfc68ca19ef53077c31d18864340"
+  }
+}

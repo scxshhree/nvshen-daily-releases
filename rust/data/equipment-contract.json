@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "kind": "equipment-single-root-pure-proposal",
+  "revision": "26eb575cd4f92f1885e6598bcca681d78886fd5377928761291d74d95673a519",
+  "sourceEconomicRulesSha256": "E34ECE9491F87FDC83186669ED868B67453C9B9D70D572F7114A6041F9F81AC7",
+  "sourceProtocolSha256": "B52C146051A71223A7D6C0E1AF17D9C2FF4C09019838ED4D88FE4F9D09A0EE36",
+  "equipment": {
+    "recipeCount": 64,
+    "rootSelection": "chain-roots-only-ordered-by-configured-coin-then-id",
+    "higherTierFallback": false,
+    "maximumItems": 1,
+    "composeCommand": 11080,
+    "previewCommand": 11079,
+    "prohibitedCommands": [11081, 10406],
+    "previewCost": "available-batch-total-not-single-item-price",
+    "coinAssetId": 1,
+    "coinLabel": "coin",
+    "forgeLevel": 5,
+    "roots": [
+      {
+        "id": 40102,
+        "group": 1,
+        "type": 1,
+        "material": 40101,
+        "quantity": 3,
+        "coin": 1056,
+        "next": 40103,
+        "name": "\u2160\u578b\u624b\u81c2\u7fa9\u80a2",
+        "materialName": "\u2160\u578b\u624b\u81c2\u7fa9\u80a2"
+      },
+      {
+        "id": 40202,
+        "group": 2,
+        "type": 3,
+        "material": 40201,
+        "quantity": 3,
+        "coin": 1056,
+        "next": 40203,
+        "name": "\u2160\u578b\u8ec0\u5e79\u7fa9\u80a2",
+        "materialName": "\u2160\u578b\u8ec0\u5e79\u7fa9\u80a2"
+      },
+      {
+        "id": 40302,
+        "group": 3,
+        "type": 4,
+        "material": 40301,
+        "quantity": 3,
+        "coin": 1056,
+        "next": 40303,
+        "name": "\u2160\u578b\u7aef\u8166\u7fa9\u80a2",
+        "materialName": "\u2160\u578b\u7aef\u8166\u7fa9\u80a2"
+      },
+      {
+        "id": 40402,
+        "group": 4,
+        "type": 2,
+        "material": 40401,
+        "quantity": 3,
+        "coin": 1056,
+        "next": 40403,
+        "name": "\u2160\u578b\u8173\u90e8\u7fa9\u80a2",
+        "materialName": "\u2160\u578b\u8173\u90e8\u7fa9\u80a2"
+      }
+    ]
+  },
+  "daily": {
+    "id": 90024,
+    "level": 30,
+    "name": "\u88dd\u5099\u5408\u6210",
+    "event": "evt_equipment_compound",
+    "rawTarget": 0,
+    "targetVal": 1,
+    "submitQuest": false
+  },
+  "protocols": {
+    "send": {
+      "11079": [{"name": "base_id", "type": "uint32"}, {"name": "num", "type": "uint32"}],
+      "11080": [{"name": "base_id", "type": "uint32"}, {"name": "num", "type": "uint32"}],
+      "11081": [{"name": "base_id", "type": "uint32"}, {"name": "num", "type": "uint32"}]
+    },
+    "recv": {
+      "1199": [{"name": "time", "type": "uint32"}],
+      "11079": [
+        {"name": "type", "type": "uint8"},
+        {"name": "coin", "type": "uint32"},
+        {"name": "list", "type": "array", "fields": [{"name": "bid", "type": "uint32"}, {"name": "num", "type": "uint16"}]}
+      ],
+      "11080": [{"name": "result", "type": "uint8"}, {"name": "msg", "type": "string"}],
+      "11081": [{"name": "result", "type": "uint8"}, {"name": "msg", "type": "string"}]
+    }
+  },
+  "sources": {
+    "bot/equipment_runtime.py": {"bytes": 10496, "sha256": "24071DE1CC694F1F9187BE8F8382C1628E471B2EF9E15803A712B3230969A184"},
+    "bot/daily_fixes.py": {"bytes": 58192, "sha256": "AC872A0B41DA8D7830EA208D1E3B7F4ABB34F2455D5F9089EF800A2D3599B4A7"},
+    "bot/fast_runner.py": {"bytes": 25541, "sha256": "7FAE6024FEE5ACC34CD087EB8D2413379FF512CAA27A067ECEEBA9359594B152"},
+    "bot/task_config.py": {"bytes": 90139, "sha256": "4B1F3CC0F06D3B0AC51FA041D7F8F5712B04B7A3445FCC007802678868E271B5"},
+    "src_lua/config/partner_eqm_data.lua": {"bytes": 51411, "sha256": "928E531373F4312D724D128E5AFDF49984194B5D10EA3EBBACC21FACB317D585"},
+    "src_lua/config/item_data2.lua": {"bytes": 16916, "sha256": "5A503120C0FBFC4CC56B2D02E30C60AAD4674AF46EC6DF8755E604E0684E82DD"},
+    "src_lua/game/forgehouse/forgehouse_controller.lua": {"bytes": 3811, "sha256": "58E12D4CF564026C9629456C36300817C62305160B40846B5BA60457009C9590"},
+    "tauri-client/data/protos.json": {"bytes": 542985, "sha256": "B52C146051A71223A7D6C0E1AF17D9C2FF4C09019838ED4D88FE4F9D09A0EE36"}
+  },
+  "proposal": {
+    "mutationAuthorized": false,
+    "settlementAuthorized": false,
+    "inventoryCompleteness": "quiet-window-only",
+    "actualPythonCoinPostcheck": false,
+    "independentCoinPostcheckRequired": true,
+    "missingAuthority": [
+      "originalSettingsRevision",
+      "actorOwnedContiguousHistory",
+      "freshNativeRunScope",
+      "completeEquipmentInventory",
+      "nativeInstanceEligibility",
+      "originalActorHandoff",
+      "grossCoinLedgerWindow",
+      "equipmentJournalTerminalProof"
+    ]
+  }
+}

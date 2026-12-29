@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "sourceHashes": {
+    "hotfix_lua/config/hallows_data.lua": "9ec06c031da9f679ef11f6614e956eeaf0194ef633a54e882049050dfbcebb7b",
+    "src_lua/game/hallows/hallows_model.lua": "bfb445457dd03d9009e60c213403ebe5d1c868d13f1cc4fddf39b3e812d50933",
+    "src_lua/game/hallows/view/hallows_task_window.lua": "890944481fa98256e62f75aa00bf5cda801e54a436dba004809e2f9f9ebdee31"
+  },
+  "allIds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "normalIds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "names": {
+    "1": "泰坦",
+    "2": "星座",
+    "3": "黑冥",
+    "4": "晝淵",
+    "5": "寰宇",
+    "6": "諾亞方舟",
+    "7": "蓋亞",
+    "8": "伊西斯"
+  }
+}

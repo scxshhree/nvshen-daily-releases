@@ -1,0 +1,3 @@
+-keep class com.nvshen.keystore.KeystorePlugin { *; }
+-keep class com.nvshen.keystore.KeystoreCipher { public byte[] encrypt(byte[], byte[]); public byte[] decrypt(byte[], byte[]); }
+-keep class com.nvshen.keystore.DocumentIo { public int openReadContent(java.lang.String); public android.os.ParcelFileDescriptor openNewContent(java.lang.String); public java.lang.String displayName(java.lang.String); }

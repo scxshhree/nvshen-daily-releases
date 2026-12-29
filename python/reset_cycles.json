@@ -1,0 +1,900 @@
+{
+  "_probed_at": "2026-10-12 15:58:58 ~ 15:59:13 (周一)",
+  "_server_timezone": "UTC+8",
+  "_weekday_semantics": "1=周一 … 7=周日（util/time_tool.lua:540-573；并由 25000 服务端回包独立验证）",
+  "_transport_ok": true,
+  "_encode_ok": true,
+  "_transport_note": "轮次1/2 transport_ok=True 且无错误；轮次3/4 的第二次采样发生 ConnectionAbortedError（~100s 空闲断线），故只采信第一次采样。encode_ok 全程 True。",
+  "daily": [
+    {
+      "system": "通天塔·挑战次数",
+      "module": "startower",
+      "reset_at": "00:00",
+      "evidence": "config/star_tower_data.lua data_tower_const.reset={val=5,desc='5點重置次數'}  ★【已纠正】配置文本声称 5 点，但实测/用户确认是 00:00",
+      "evidence_level": "Observed",
+      "cmds": [
+        11320
+      ]
+    },
+    {
+      "system": "通天塔·免费扫荡次数",
+      "module": "startower",
+      "reset_at": "00:00",
+      "evidence": "config/star_tower_data.lua data_tower_const.rule_desc '免費掃蕩次數每天00:00刷新'",
+      "evidence_level": "Observed",
+      "cmds": [
+        11320
+      ],
+      "note": "与挑战次数重置时刻不同，同一系统两种惯例"
+    },
+    {
+      "system": "许愿·次数",
+      "module": "convert",
+      "reset_at": "00:00",
+      "evidence": "config/convert_data.lua:78 data_trade_cost.pray_rules '許願次數在5點刷新'  ★【已纠正】配置文本声称 5 点，但实测/用户确认是 00:00",
+      "evidence_level": "Observed",
+      "cmds": [],
+      "note": "未找到客户端模块读取该配置，命令号未定位"
+    },
+    {
+      "system": "剧情挂机收益·次数",
+      "module": "dungeon",
+      "reset_at": "00:00",
+      "evidence": "config/dungeon_data.lua:1446 data_drama_quick_desc[4] '每天5點重置收益次數'  ★【已纠正】配置文本声称 5 点，但实测/用户确认是 00:00",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "快速作战·次数",
+      "module": "dungeon",
+      "reset_at": "00:00",
+      "evidence": "config/dungeon_data.lua:1399 data_const.game_rule '0點重置快速作戰次數'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "天梯·挑战次数",
+      "module": "ladder",
+      "reset_at": "00:00",
+      "evidence": "config/sky_ladder_data.lua:104 data_explain[1] '挑戰次數將在每日00:00刷新'；实测 24300.can_combat_num=10",
+      "evidence_level": "Observed",
+      "cmds": [
+        24300
+      ]
+    },
+    {
+      "system": "精英赛·每日匹配次数",
+      "module": "elitematch",
+      "reset_at": "00:00",
+      "evidence": "config/arena_elite_data.lua:196 '均在0點重置'；实测 24900.day_combat_count=6",
+      "evidence_level": "Observed",
+      "cmds": [
+        24900
+      ]
+    },
+    {
+      "system": "竞技场·免费挑战次数",
+      "module": "arena",
+      "reset_at": "00:00",
+      "evidence": "config/arena_data.lua:119 data_explain[1] '每天有3次免費挑戰機會'；实测 20200.can_combat_num=3",
+      "evidence_level": "Observed",
+      "cmds": [
+        20200
+      ]
+    },
+    {
+      "system": "无尽挑战·起点关/日常奖励",
+      "module": "endless_trail",
+      "reset_at": "00:00",
+      "evidence": "config/endless_data.lua:3595 '每天00:00...刷新起點關卡數'",
+      "evidence_level": "Observed",
+      "cmds": [
+        23900
+      ]
+    },
+    {
+      "system": "公会副本·挑战次数",
+      "module": "guildboss",
+      "reset_at": "00:00",
+      "evidence": "config/guild_dun_data.lua:39 game_rule '次數在每日0點重置'",
+      "evidence_level": "Observed",
+      "cmds": [
+        21300
+      ]
+    },
+    {
+      "system": "公会捐献",
+      "module": "guild",
+      "reset_at": "00:00",
+      "evidence": "config/guild_data.lua:166 game_rule1 '每天只可捐獻1次（0點重置）'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "公会红包",
+      "module": "guild",
+      "reset_at": "00:00",
+      "evidence": "config/guild_data.lua:165 game_rule '每日的00:00重置次數'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "天界·挑战次数",
+      "module": "heaven",
+      "reset_at": "00:00",
+      "evidence": "config/dungeon_heaven_data.lua:17 dunheaven_rule '挑戰次數將在每日0點重置'",
+      "evidence_level": "Observed",
+      "cmds": [
+        25200
+      ]
+    },
+    {
+      "system": "远征",
+      "module": "heroexpedit",
+      "reset_at": "00:00",
+      "evidence": "config/expedition_data.lua:16 game_rule '每天凌晨0點重置'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "幸运探宝·转盘奖励",
+      "module": "dial_action",
+      "reset_at": "00:00",
+      "evidence": "config/dial_data.lua:18 game_rule1 '每天0點會重置轉盤獎勵'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "见闻录/秘典·每日任务",
+      "module": "taskdaily",
+      "reset_at": "00:00",
+      "evidence": "config/day_goals_new_data.lua:12 tips '每日任務進行每日輪換，0點刷新'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "狂暴魂兽·次数",
+      "module": "daily",
+      "reset_at": "02:00",
+      "evidence": "config/daily_data.lua:12 [111].desc_time='全天開啟，2點刷新次數'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "五大秘境·挑战次数",
+      "module": "element",
+      "reset_at": "每3小时(滚动)",
+      "evidence": "config/element_temple_data.lua:13 data_const.refresh_time={val=10800}(秒) '挑戰次數刷新時間'，上限 refresh_number=10",
+      "evidence_level": "Observed",
+      "cmds": [
+        25000
+      ],
+      "note": "每3小时回满1次，非固定时刻重置"
+    }
+  ],
+  "weekly": [
+    {
+      "system": "天梯（跨服天梯）",
+      "module": "ladder",
+      "weekday_open": 6,
+      "open_at": "00:00",
+      "close_at": "周日23:00",
+      "evidence": "config/sky_ladder_data.lua:28 close_text={val=1,desc='週六00:00開啟'} + :104 '每週六00:00-周日23:00'；实测 24300.combat_time=1792335600=2026-10-18 23:00:00 周日；24312={code:0}(周一未开启)",
+      "evidence_level": "Observed",
+      "cmds": [
+        24300,
+        24312
+      ]
+    },
+    {
+      "system": "跨服竞技场",
+      "module": "crossarena",
+      "weekday": [
+        2,
+        4,
+        6
+      ],
+      "open_at": "周二00:00",
+      "close_at": "周六23:00",
+      "evidence": "config/arena_cluster_data.lua:12 season_time={val={2,4,6}} + :13 season_time_end={val={7,0,0,0}} + :93 '每週二、週四、週六開啟...每週六23:00賽季結算'；实测 25600 start_time=2026-10-13 00:00 周二 / end_time=2026-10-17 23:00 周六",
+      "evidence_level": "Observed",
+      "cmds": [
+        25600
+      ]
+    },
+    {
+      "system": "公会战",
+      "module": "guildwar",
+      "weekday": [
+        1,
+        3,
+        5
+      ],
+      "open_at": "12:00",
+      "close_at": "20:00",
+      "evidence": "config/guild_war_data.lua:39 matching_time={val={{1,4,0},{3,4,0},{5,4,0}}} + :43 '每週一、週三、週五12:00-20:00'；实测 24204 status=4 start_time=2026-10-12 12:00 周一 end_time=2026-10-12 20:00",
+      "evidence_level": "Observed",
+      "cmds": [
+        24204
+      ]
+    },
+    {
+      "system": "竞技场（本服）·赛季",
+      "module": "arena",
+      "weekday": 4,
+      "period_days": 7,
+      "open_at": "周四00:00",
+      "settle_at": "第7天21:00",
+      "evidence": "config/arena_data.lua:119 '每7天為一個賽季...第7天21:00結算' + :136 season_time={val={6,23,59,59}} + :151 reward_time={val={6,20,59,59}}；实测 20200 start_time=2026-10-08 00:00 周四 end_time=2026-10-14 23:59:59 周三 (跨度 7.000 天)",
+      "evidence_level": "Observed",
+      "cmds": [
+        20200
+      ]
+    },
+    {
+      "system": "每周大赛",
+      "module": "arena_champion",
+      "weekday": "赛季第3/6天",
+      "open_at": "21:05",
+      "close_at": "22:00",
+      "evidence": "config/arena_champion_data.lua:73 '每個競技場賽季的第三和第六天' + config/dailyplay_data.lua:17 '第三、六天21:05-22:00'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "五大秘境（阵营秘境）·周轮换",
+      "module": "element",
+      "weekday_reset": 1,
+      "reset_at": "00:00",
+      "evidence": "config/element_temple_data.lua:31-35 open_day={1,6,7}/{3,6,7}/{5,6,7}/{2,6,7}/{4,6,7} + :420 '每週一0點副本將重置'；★实测 25000(周一) 仅 type=1 的 endtime=1791820800(2026-10-13 00:00)≠0，其余=0",
+      "evidence_level": "Observed",
+      "cmds": [
+        25000
+      ],
+      "note": "★ 本条同时服务端验证了 1=周一"
+    },
+    {
+      "system": "公会副本·周期",
+      "module": "guildboss",
+      "weekday_reset": 1,
+      "reset_at": "05:00",
+      "settle_at": "周一00:00",
+      "evidence": "config/guild_dun_data.lua:34 reward_desc02 '每週一00:00...結算獎勵'；★实测 21300.ref_time 倒计时(565257@15:59:02) → 归零 2026-10-19 04:59:59 周一",
+      "evidence_level": "Observed",
+      "cmds": [
+        21300
+      ],
+      "note": "结算(00:00)与周期归零(05:00)可能并存，同通天塔型"
+    },
+    {
+      "system": "宝石秘境",
+      "module": "adventure(gemstone)",
+      "weekday": 1,
+      "open_at": "周一08:00",
+      "close_at": "周日23:00",
+      "evidence": "config/gemstone_secret_realm_data.lua:138 '每週一8：00~週日23：00'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "攻城战",
+      "module": "worldmap/attack_city",
+      "weekday": 7,
+      "open_at": "19:05",
+      "close_at": "19:50",
+      "evidence": "config/attack_city_data.lua:32 open_week_days={val={7}} + :39 '攻城戰每週日19:05-19:50開啟'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "元宝争霸",
+      "module": "diamond_war",
+      "weekday": 6,
+      "open_at": "19:00",
+      "close_at": "20:00",
+      "evidence": "config/diamond_war_data.lua:13 week_days={val={6}} + :19 unopen_tips='每週週六19:00-20:00開啟'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "首席争霸",
+      "module": "chief_war",
+      "weekday": 7,
+      "open_at": "20:00",
+      "close_at": "20:30",
+      "evidence": "config/agenda_data.lua:32 open_day={7} open_time={{{20,0,0},{20,30,0}}} '每週週日20:00正式開啟'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "众神战场",
+      "module": "zs_war",
+      "weekday": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "open_at": "20:00",
+      "close_at": "20:20",
+      "evidence": "config/agenda_data.lua:31 open_day={1..7} desc '週一至週六20:00-20:20開放'；config/zs_war_data.lua:98 week_days={val={1,2,3,4,5,6,7}}",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "组队竞技场",
+      "module": "arenateam",
+      "weekday_open": 5,
+      "open_at": "周五12:00",
+      "close_at": "周日23:00",
+      "evidence": "config/cross_ground_data.lua:15 '每週五12點-週日23點開啟' + config/arena_team_data.lua:16 end_time={val={7,23,0}}",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "周冠军赛",
+      "module": "crosschampion",
+      "weekday": 7,
+      "open_at": "12:00",
+      "close_at": "13:00",
+      "evidence": "config/cross_ground_data.lua:12 '每週日12點-13點開啟'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "试炼之境",
+      "module": "holiday_boss_new",
+      "period": "每周重置",
+      "evidence": "config/holiday_boss_new_data.lua:1045 '試煉之境每週重置都會進行一次更新'",
+      "evidence_level": "Observed",
+      "cmds": []
+    },
+    {
+      "system": "人气王头像框",
+      "module": "avatar",
+      "weekday": 1,
+      "reset_at": "00:00",
+      "evidence": "config/avatar_data.lua:20 expire_time=10080(分=7天) desc '每週一00:00通過郵件發放'",
+      "evidence_level": "Observed",
+      "cmds": []
+    }
+  ],
+  "biweekly": [
+    {
+      "system": "阎浮战令",
+      "module": "fruit_treasure",
+      "period_days": 14,
+      "period_field": "period_duration",
+      "evidence": "★config/blastia_activity_order_data.lua:12 data_constant.period_duration={label='period_duration', val=14, desc='循环周期的天数'}；★实测 29620.end_time 为倒计时：201658@15:59:00 → 归零 2026-10-14 23:59:58 周三 ⇒ 本周期 = 2026-09-30 23:59:58 ~ 2026-10-14 23:59:58",
+      "evidence_level": "Observed",
+      "cmds": [
+        29620
+      ],
+      "is_user_referenced_14d": true
+    },
+    {
+      "system": "跨服重组（次元链接）",
+      "module": "crossshow",
+      "period_days": 14,
+      "weekday": 1,
+      "reset_at": "00:00",
+      "evidence": "★config/cross_show_data.lua:12 game_rule '跨服組根據區服世界等級分組，每2周的週一0:00進行跨服重組'",
+      "evidence_level": "Observed",
+      "cmds": [],
+      "note": "★ 全配置唯一「双周/隔週」概念"
+    },
+    {
+      "system": "强强对决（巅峰冠军赛）·赛季",
+      "module": "arenapeakchampion",
+      "period_days": 14,
+      "interval_days": 28,
+      "start": "周日06:00",
+      "evidence": "config/arena_peak_champion_data.lua:85 '賽季於週日早上6點開啟，整個賽季共持續兩周，每間隔四周開啟新賽季'；:12 season_start={val={7,6,0}}；:47 cd_score_start={val=2332800}",
+      "evidence_level": "Inferred",
+      "cmds": [],
+      "verify": "cd_score_start=2332800秒=27.0天 ≠ 28天，差1天；需实测确认间隔究竟是27还是28天"
+    },
+    {
+      "system": "回归特权",
+      "module": "returnaction",
+      "period_days": 14,
+      "evidence": "config/holiday_return_data.lua:12 privilege_rule '回歸特權共持續14天'",
+      "evidence_level": "Observed",
+      "cmds": [],
+      "note": "属有效期，非刷新周期"
+    },
+    {
+      "system": "星空领主头像框",
+      "module": "avatar",
+      "period_days": 14,
+      "evidence": "config/avatar_data.lua:18 expire_time=20160(分=14天) '有效期為當前半個賽季'；config/item_data1.lua:1238 [50010] '持續14天'",
+      "evidence_level": "Observed",
+      "cmds": [],
+      "note": "属有效期，非刷新周期。★ 印证精英赛半赛季≈14天"
+    },
+    {
+      "system": "其他14天头像框",
+      "module": "avatar",
+      "period_days": 14,
+      "evidence": "config/avatar_data.lua:33-36 expire_time=20160 ×4",
+      "evidence_level": "Observed",
+      "cmds": [],
+      "note": "属有效期，非刷新周期"
+    },
+    {
+      "system": "回归活动商店",
+      "module": "returnaction",
+      "extra_days": 2,
+      "evidence": "config/holiday_return_data.lua:12 '活動結束後商店會額外開啟2日'",
+      "evidence_level": "Observed",
+      "cmds": []
+    }
+  ],
+  "season": [
+    {
+      "system": "精英赛（序列段位）",
+      "module": "elitematch",
+      "period_days": 21,
+      "breakdown": {
+        "upper_routine_days": 9,
+        "lower_routine_days": 9,
+        "king_days": 3
+      },
+      "period_field": "period",
+      "evidence": "config/arena_elite_data.lua:16-18 first_routine=9/second_routine=9/second_king=3 + :195 '一個完整賽季週期為3周（21天）'；★实测 24900 start_time=2026-09-30 00:00 周三 end_time=2026-10-21 00:00 周三 period=19 state_time 倒计时 → 2026-10-17 23:59:59 周六(=下半常规赛结束/王者赛开启)",
+      "evidence_level": "Observed",
+      "cmds": [
+        24900
+      ]
+    },
+    {
+      "system": "段位赛战令",
+      "module": "elitematch",
+      "period_days": 30,
+      "period_field": "period",
+      "cur_day_field": "cur_day",
+      "evidence": "★实测 24952 period=2 cur_day=3 end_time=1794153599=2026-11-08 23:59:59 周日 ⇒ period2 起于 2026-10-10 00:00 (end-30天+1s)，cur_day=3 ↔ 今天 2026-10-12 ✓",
+      "evidence_level": "Observed",
+      "cmds": [
+        24952
+      ]
+    },
+    {
+      "system": "战令（活动类，参考）",
+      "module": "holiday_war_order",
+      "period_days": 30,
+      "segments": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          16,
+          22
+        ],
+        [
+          23,
+          30
+        ]
+      ],
+      "evidence": "config/holiday_war_order_data.lua data_constant action_time='8月1日-30日' 等；任务 min_day/max_day 仅4组 1-7/8-15/16-22/23-30 (各65条)",
+      "evidence_level": "Observed",
+      "cmds": [],
+      "note": "属活动，列此仅作周期形态参考"
+    },
+    {
+      "system": "英雄崛起战令",
+      "module": "holiday_new_war_order",
+      "period_days": 30,
+      "evidence": "config/holiday_new_war_order_data.lua:12 action_rule '活動週期持續30天，過期將重新循環'",
+      "evidence_level": "Observed",
+      "cmds": [],
+      "note": "属活动"
+    }
+  ],
+  "two_day": [
+    {
+      "system": "陨落迷宫",
+      "module": "adventure",
+      "period_days": 2,
+      "reset_at": "Assumed 00:00~05:00",
+      "evidence": "config/adventure_data.lua:2083 '隕落迷宮每2天開啟一輪' + config/dailyplay_data.lua:37 '隕落迷宮每2天重置1次' + config/cross_ground_data.lua:23 item_desc '神界冒險每2天重置1次'；实测 20600 {pass_id:86,pass_num:13,is_all_finish:1,start_time:0,end_time:0}",
+      "evidence_level": "Inferred",
+      "cmds": [
+        20600
+      ],
+      "verify": "config 无重置小时字段；借用同族2天系统推断。可在轮次边界采样 20600 的 start_time/end_time 确认"
+    },
+    {
+      "system": "星际开拓（planesafk）",
+      "module": "planesafk",
+      "period_days": 2,
+      "reset_at": "00:00",
+      "evidence": "config/drama_data.lua:124 '星際開拓每2天的0點會自動重置'",
+      "evidence_level": "Observed",
+      "cmds": [
+        28602
+      ]
+    }
+  ],
+  "three_day": [
+    {
+      "system": "无尽挑战·新模式轮替",
+      "module": "endless_trail",
+      "period_days": 3,
+      "reset_at": "00:00",
+      "evidence": "config/endless_data.lua:3595 '每三天進行一次輪替，輪換順序為冰海軍—熔岩團—暴風隊—神魔'；★实测 23900 next_time 倒计时(115255@15:59:05) → 归零 2026-10-14 00:00:00 周三，select_type=2(熔岩團) → next_type=3(暴風隊) ✓ 顺序吻合",
+      "evidence_level": "Observed",
+      "cmds": [
+        23900
+      ]
+    }
+  ],
+  "permanent": [
+    {
+      "system": "星神",
+      "module": "stargod",
+      "evidence": "无周期字段；实测 30900 = {star_god_level:166, star_zf_level:1, unget_item_cnt:0}",
+      "evidence_level": "Observed",
+      "cmds": [
+        30900
+      ]
+    },
+    {
+      "system": "星命（晶石）",
+      "module": "star",
+      "evidence": "无周期字段；实测 26400 = {lev:28, list:[...], max_partner_lev:63}",
+      "evidence_level": "Observed",
+      "cmds": [
+        26400
+      ]
+    },
+    {
+      "system": "通天塔·层数进度",
+      "module": "startower",
+      "evidence": "进度常驻(实测 max_tower=890)，仅次数每日重置",
+      "evidence_level": "Observed",
+      "cmds": [
+        11320
+      ]
+    }
+  ],
+  "framework_guidance": {
+    "_principle": "优先用服务端回包字段判断，其次查配置表，最后才用本地时钟推算",
+    "layer1_server_reply": [
+      {
+        "goal": "天梯是否开启",
+        "field": "24312.code",
+        "rule": "code==1 即开启",
+        "note": "★ 不要自己算周几；周一实测 code=0"
+      },
+      {
+        "goal": "天梯本周期窗口",
+        "field": "24300.combat_time",
+        "rule": "绝对戳=结算时刻；now>combat_time-2d 且 now<combat_time 则在窗口内"
+      },
+      {
+        "goal": "精英赛阶段",
+        "field": "24900.state_time",
+        "rule": "倒计时；归零即进入王者赛/新阶段；period=赛季号"
+      },
+      {
+        "goal": "精英赛剩余",
+        "field": "24900.end_time",
+        "rule": "end_time - now"
+      },
+      {
+        "goal": "跨服竞技是否开放",
+        "field": "25600.start_time / end_time",
+        "rule": "now ∈ [start,end]",
+        "note": "不要用 season_time={2,4,6} 自己算"
+      },
+      {
+        "goal": "公会战是否开战中",
+        "field": "24204.status",
+        "rule": "status==4 开战中；start_time/end_time 给窗口"
+      },
+      {
+        "goal": "竞技场赛季剩余",
+        "field": "20200.end_time",
+        "rule": "end_time - now"
+      },
+      {
+        "goal": "段位战令第几天",
+        "field": "24952.cur_day / period",
+        "rule": "直接读"
+      },
+      {
+        "goal": "阎浮战令剩余(14天)",
+        "field": "29620.end_time",
+        "rule": "倒计时秒；now+end_time=归零时刻"
+      },
+      {
+        "goal": "公会副本周期剩余",
+        "field": "21300.ref_time",
+        "rule": "倒计时秒；归零=下周一05:00"
+      },
+      {
+        "goal": "无尽挑战换段剩余",
+        "field": "23900.next_time",
+        "rule": "倒计时秒；归零=换段时刻"
+      },
+      {
+        "goal": "五大秘境今天开哪个",
+        "field": "25000.list[].endtime",
+        "rule": "★ 哪个 !=0 就是今天开的，比查周几更稳"
+      },
+      {
+        "goal": "通天塔剩余次数",
+        "field": "11320.count",
+        "rule": "05:00 归零"
+      }
+    ],
+    "layer2_config": "回包无周期字段时查 reset_cycles.json 的 daily/weekly/biweekly/season 表；周几一律 1=周一…7=周日",
+    "layer3_clock": "仅兜底。必须按服务器时区 UTC+8 计算",
+    "schedule_rules": [
+      "每日 00:00 后：天梯次数/精英赛次数/竞技场/无尽/公会副本次数/天界/远征/探宝/每日任务",
+      "每日 05:00 后：通天塔挑战次数/许愿次数/剧情挂机收益次数  ← 别在 00:00 就跑",
+      "每周六 00:00：天梯开启（至周日 23:00）",
+      "每周六 23:00：跨服竞技赛季结算（周二/四/六开放）",
+      "每周一 00:00：五大秘境轮换重置 / 公会副本奖励结算",
+      "每周一 05:00：公会副本周期重置",
+      "每周一/三/五 12:00：公会战（至 20:00）",
+      "每 7 天（周四 00:00 起）：竞技场赛季",
+      "每 14 天：阎浮战令周期  ← 用户说的「14 天」",
+      "每 21 天：精英赛赛季（9+9+3）",
+      "每 30 天：段位赛战令 period",
+      "每 2 天：陨落迷宫 / 位面副本 / 星际开拓",
+      "每 3 天：无尽挑战新模式轮替（00:00）",
+      "每 2 周（周一 00:00）：跨服重组"
+    ],
+    "mandatory": [
+      "★ 保活：实测连接约 100 秒空闲即断（两轮独立复现）。巡检循环要么间隔<60s，要么插 keepalive，否则会静默掉线并被误判为「服务端无回包」",
+      "★ 读倒计时字段要除零保护：state_time/ref_time/next_time/end_time 在跨过归零点的瞬间可能返回 0 或跳变"
+    ]
+  },
+  "weekday_field_families": {
+    "_semantics": "1=周一 … 7=周日（util/time_tool.lua:540-573；由 25000 服务端回包独立验证）",
+    "open_day": [
+      {
+        "file": "config/element_temple_data.lua",
+        "lines": "31-35",
+        "values": [
+          "{1,6,7}",
+          "{3,6,7}",
+          "{5,6,7}",
+          "{2,6,7}",
+          "{4,6,7}"
+        ],
+        "meaning": "五大秘境周几开启（唯一活着的纯周轮换表）"
+      },
+      {
+        "file": "config/agenda_data.lua",
+        "lines": "30-41",
+        "values": [
+          "{1..7}",
+          "{7}",
+          "{6}"
+        ],
+        "meaning": "日程（天梯/众神/首席/元宝/攻城/答题）"
+      }
+    ],
+    "week_days": [
+      {
+        "file": "config/zs_war_data.lua",
+        "line": 98,
+        "value": "{1,2,3,4,5,6,7}",
+        "meaning": "众神战场"
+      },
+      {
+        "file": "config/diamond_war_data.lua",
+        "line": 13,
+        "value": "{6}",
+        "meaning": "元宝争霸"
+      }
+    ],
+    "open_week_days": [
+      {
+        "file": "config/attack_city_data.lua",
+        "line": 32,
+        "value": "{7}",
+        "meaning": "攻城战"
+      }
+    ],
+    "season_time": [
+      {
+        "file": "config/arena_data.lua",
+        "line": 136,
+        "value": "{6,23,59,59}",
+        "meaning": "竞技场赛季时长（周几,时,分,秒）"
+      },
+      {
+        "file": "config/arena_cluster_data.lua",
+        "line": 12,
+        "value": "{2,4,6}",
+        "meaning": "跨服竞技开启周几"
+      },
+      {
+        "file": "config/arena_cluster_data.lua",
+        "line": 13,
+        "value": "{7,0,0,0}",
+        "meaning": "跨服竞技赛季结算（season_time_end）"
+      }
+    ],
+    "matching_time": [
+      {
+        "file": "config/guild_war_data.lua",
+        "line": 39,
+        "value": "{{1,4,0},{3,4,0},{5,4,0}}",
+        "meaning": "公会战匹配（周几,时,分）"
+      }
+    ],
+    "season_start": [
+      {
+        "file": "config/arena_peak_champion_data.lua",
+        "line": 12,
+        "value": "{7,6,0}",
+        "meaning": "强强对决赛季开启（周几,时,分）"
+      }
+    ],
+    "end_time": [
+      {
+        "file": "config/arena_team_data.lua",
+        "line": 16,
+        "value": "{7,23,0}",
+        "meaning": "组队竞技场赛季结束"
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "id": 1,
+      "topic": "位面副本 2 天重置时刻",
+      "conflict": "start_unixtime 推导=05:00 vs planes_rule 文本=00:00",
+      "verify": "2026-10-13 05:00 前后采样 23100"
+    },
+    {
+      "id": 2,
+      "topic": "23100 位面副本实测无回包",
+      "cause": "客户端从不主动发（game/planes 内无 sender23100 调用点），非服务端下线",
+      "verify": "改从 28600+ (planesafk) 取位面数据"
+    },
+    {
+      "id": 3,
+      "topic": "11330 占卜实测无回包",
+      "cause": "sender11330 在 augury_controller.lua:60 有调用但服务端不回 ⇒ 门槛或退役",
+      "verify": "换更高等级号复测（本号 lev=169 仍无回包，倾向退役）"
+    },
+    {
+      "id": 4,
+      "topic": "25600.ref_time 语义",
+      "observed": "两次实测差 16 天（1789486203 / 1790869650），非常数非倒计时",
+      "verify": "不要依赖该字段；用 start_time/end_time"
+    },
+    {
+      "id": 5,
+      "topic": "24300.ref_time 语义",
+      "observed": "≈采样时刻-15天，两次值不同（+449/968s），非倒计时非静态",
+      "verify": "天梯窗口用 24312.code + combat_time"
+    },
+    {
+      "id": 6,
+      "topic": "arena_peak_champion cd_score_start",
+      "conflict": "2332800秒=27.0天 vs 文本「每間隔四周」=28天",
+      "verify": "实测间隔究竟 27 还是 28 天"
+    },
+    {
+      "id": 7,
+      "topic": "陨落迷宫 2 天锚点小时",
+      "observed": "config 无重置小时字段，仅 3 处文本说「每2天」",
+      "verify": "轮次边界采样 20600 的 start_time/end_time"
+    },
+    {
+      "id": 8,
+      "topic": "许愿协议命令号",
+      "observed": "convert_data.lua:78 有「許願次數在5點刷新」，但 Config.ConvertData 仅出现在自身文件，无客户端模块读取",
+      "verify": "该配置可能仅服务端使用；从资产/红点侧间接判断"
+    },
+    {
+      "id": 9,
+      "topic": "26800.end_time 公会秘境",
+      "observed": "=2026-10-13 07:05:11 周二，不对齐整点",
+      "verify": "属公会自身开启时刻+2天(boss_reset_interval=172800)，非全局周期，框架不应硬编"
+    },
+    {
+      "id": 10,
+      "topic": "公会副本周周期时刻",
+      "conflict": "实测 ref_time 归零=周一04:59:59(05:00) vs 配置 reward_desc02 写「每週一00:00結算獎勵」",
+      "verify": "二者可能并存（00:00结算发奖 / 05:00周期归零），同通天塔型"
+    }
+  ],
+  "command_number_corrections": [
+    {
+      "cmd": 25100,
+      "wrong_claim": "任务书示例 JSON 把「星命塔」写成 cmds:[25100]",
+      "actual": "25100 = game/recruithero/（招募英雄）；通天塔/星命塔(startower) 的命令是 11320",
+      "evidence": "recruithero_controller.lua:45 RegisterProtocal(25100,...) ；COVERAGE.md:267 | `game/recruithero/` | 招募英雄 | 25100/25101 |"
+    }
+  ],
+  "_correction_2026_10_12": {
+    "by": "用户实测纠正 + 父 agent 复核",
+    "user_quote": "不是，都是0点刷新，然后每周活动是到周4的0点，除了招募的免费次数是5点刷，其他没有5点刷新的东西了，基本上都是0点的",
+    "conclusion": "每日重置一律 00:00；只有「招募免费次数」是 5 点。",
+    "decisive_evidence": {
+      "config": "config/guild_dun_data.lua:17 resetting_time={val={0,0,0}, desc='每天幾點重置副本'} —— 全配置**唯一**一处「每天几点重置」定义，值是 {0,0,0}=0点",
+      "no_5am_global": "全配置**没有**任何 resetting_time={5,0,0} 之类定义"
+    },
+    "falsified_5am_claims": [
+      {
+        "claim": "通天塔挑战次数 5 点重置",
+        "src": "config/star_tower_data.lua:15 reset={val=5,desc='5點重置次數'}",
+        "why_wrong": "★ **死配置** —— startower_controller.lua 只读 free_times / open_floor，**从不读 reset**；同文件 rule_desc 明写「免費掃蕩次數每天00:00刷新」",
+        "verdict": "通天塔 = 00:00"
+      },
+      {
+        "claim": "占卜/运势 5 点刷新免费单抽",
+        "src": "game/augury/view/augury_alert_window.lua:104 「每日05:00刷新免費單抽次數」",
+        "why_wrong": "★ **死模块** —— 11330/11331/11332 实测全 no_reply（module_include.lua:285 标「已弃用」）",
+        "verdict": "不影响任何东西"
+      },
+      {
+        "claim": "剧情挂机收益次数 5 点重置",
+        "src": "config/dungeon_data.lua:1446 data_drama_quick_desc[4]「每天5點重置收益次數」",
+        "why_wrong": "只有配置文本，服务端不回倒计时字段，**无法实证**",
+        "verdict": "按用户实测归入 00:00（Assumed）"
+      }
+    ],
+    "my_empirical_measurements": {
+      "_method": "now + 倒计时字段，反算归零时刻，归一化采样延迟",
+      "无尽挑战": {
+        "cmd": 23900,
+        "field": "next_time",
+        "reset": "00:00 周三"
+      },
+      "精英赛": {
+        "cmd": 24900,
+        "field": "end_time",
+        "reset": "00:00"
+      },
+      "阎浮战令": {
+        "cmd": 29620,
+        "field": "end_time",
+        "reset": "00:00 周四"
+      },
+      "段位战令": {
+        "cmd": 24952,
+        "field": "end_time",
+        "reset": "00:00 周一"
+      },
+      "花火": {
+        "cmd": 27000,
+        "field": "end_time",
+        "reset": "00:00"
+      },
+      "公会副本": {
+        "cmd": 21300,
+        "field": "ref_time",
+        "reset": "05:00 周一",
+        "note": "★ 唯一实证的 5 点（周结算）"
+      },
+      "公会战": {
+        "cmd": 24204,
+        "field": "end_time",
+        "reset": "20:00",
+        "note": "战斗时段，不是重置"
+      }
+    },
+    "weekly_activity_anchor": {
+      "confirmed": "每周活动结束/轮换于**周四 00:00**",
+      "evidence": "16605 主批 26 个 end_time=1791993599 = 2026-10-14 23:59:59 周三 ≡ 2026-10-15 00:00 周四",
+      "user_agrees": "用户原话「每周活动是到周4的0点」⇒ 完全一致",
+      "tier": "Observed（用户确认 + 16605 实测）"
+    }
+  }
+}

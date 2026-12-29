@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "task": "recruit",
+  "order": [300, 100, 200],
+  "singleTimes": 1,
+  "options": {
+    "high_times": 1,
+    "normal_times": 2,
+    "friend_times": 0,
+    "allow_gold": false,
+    "dry_run": false
+  },
+  "wireTypes": {"free": 1, "owned": 4, "diamonds": 3, "special": 5},
+  "kv": {"freeRemaining": 4, "nextFreeAt": 5},
+  "daily": {"id": 90003, "target": 0, "targetValue": 3},
+  "pools": [
+    {"id": 100, "name": "基礎招募", "owned": {"domain": "inventory", "id": 10401, "quantity": 1}, "special": null, "diamonds": null, "exchangeOnceGain": [[22, 1000]], "recruitScoreGain": [[23, 1]], "unlockDungeon": null, "supportsFree": true},
+    {"id": 200, "name": "友情招募", "owned": {"domain": "wallet", "id": 14, "quantity": 100}, "special": null, "diamonds": null, "exchangeOnceGain": [[22, 2000]], "recruitScoreGain": [[23, 2]], "unlockDungeon": null, "supportsFree": false},
+    {"id": 300, "name": "高級招募", "owned": {"domain": "inventory", "id": 10403, "quantity": 1}, "special": {"domain": "inventory", "id": 10409, "quantity": 1}, "diamonds": {"domain": "wallet", "id": 3, "quantity": 220}, "exchangeOnceGain": [[22, 5000]], "recruitScoreGain": [[23, 20]], "unlockDungeon": 10020, "supportsFree": true}
+  ],
+  "sourceAnchors": {
+    "src_lua/config/recruit_data.lua:12-14": "AD4D1EE1BBB9F01F91DE802DA662FEB7D351E7C070C5320269882D1551DCC6DB",
+    "src_lua/game/newpartnersummon/view/newpartnersummon_window.lua:637-648,723-781": "7592A2B2F0BC80EE98660AB8C4F31578583F0B777BD6AEB4E9F223949AEF0078",
+    "src_lua/game/newpartnersummon/newpartnersummon_model.lua:33-63": "CEEC41ACC96A2C85AEFA9111896E00F7CE104B236465D267F5DAC9273496BF22",
+    "src_lua/sys/net/proto_mate.lua:2106-2118,5207-5223,13044-13101": "CA25D5BB088AC03F7A5C01F6DFAA976E114FC74161CEFB4E93FF8D6A52BDA139",
+    "src_lua/config/quest_data.lua:14": "754E94ED348809D141368F04BA654FEA47B4FB80C330224CAF89F6681886D3F9"
+  }
+}

@@ -1,0 +1,2843 @@
+[
+  {
+    "name": "normal",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 0,
+      "draw_count": 0,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 0,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            }
+          ]
+        }
+      }
+    ],
+    "ok": true,
+    "done": 2
+  },
+  {
+    "name": "bounded",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 12,
+      "draw_count": 12,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 3,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 4,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 5,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 6,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 7,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 8,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 9,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 10,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 11,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 12,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 0,
+      "draw_count": 0,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 3,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 4,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 5,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 6,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 7,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 8,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 9,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 10,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 11,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 12,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 12,
+          "draw_count": 12,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 12,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 11,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 0,
+          "list": [
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 12,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 1,
+          "list": [
+            {
+              "rid": 11,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 1,
+          "list": [
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 0,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            }
+          ]
+        }
+      }
+    ],
+    "ok": true,
+    "done": 4
+  },
+  {
+    "name": "empty",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 0,
+      "draw_count": 0,
+      "draw_all": 20,
+      "friend_list": []
+    },
+    "after": {
+      "present_count": 0,
+      "draw_count": 0,
+      "draw_all": 20,
+      "friend_list": []
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 0,
+          "draw_all": 20,
+          "friend_list": []
+        }
+      }
+    ],
+    "ok": true,
+    "done": 0
+  },
+  {
+    "name": "preview",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": true
+    },
+    "before": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      }
+    ],
+    "ok": true,
+    "done": 0
+  },
+  {
+    "name": "disabled",
+    "options": {
+      "onekey": false,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      }
+    ],
+    "ok": true,
+    "done": 0
+  },
+  {
+    "name": "reject",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 0,
+          "type": 0,
+          "list": []
+        }
+      }
+    ],
+    "ok": false,
+    "done": 0
+  },
+  {
+    "name": "no-progress",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      }
+    ],
+    "ok": false,
+    "done": 0
+  },
+  {
+    "name": "partial",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 12,
+      "draw_count": 12,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 3,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 4,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 5,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 6,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 7,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 8,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 9,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 10,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 11,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 12,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 11,
+      "draw_count": 12,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 3,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 4,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 5,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 6,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 7,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 8,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 9,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 10,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 11,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 12,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 12,
+          "draw_count": 12,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 11,
+          "draw_count": 12,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      }
+    ],
+    "ok": false,
+    "done": 1
+  },
+  {
+    "name": "server-selected",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 12,
+      "draw_count": 12,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 3,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 4,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 5,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 6,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 7,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 8,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 9,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 10,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 11,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 12,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 10,
+      "draw_count": 12,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 3,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 4,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 5,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 6,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 7,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 8,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 9,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 10,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 11,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 1
+        },
+        {
+          "rid": 12,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 1
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 12,
+          "draw_count": 12,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 0,
+          "list": [
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 10,
+          "draw_count": 12,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 4,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 5,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 6,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 7,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 8,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 9,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 10,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 11,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 12,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      }
+    ],
+    "ok": false,
+    "done": 1
+  },
+  {
+    "name": "incoming-selected",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 0
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        }
+      ]
+    },
+    "after": {
+      "present_count": 0,
+      "draw_count": 0,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 0
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 0
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 0,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            }
+          ]
+        }
+      }
+    ],
+    "ok": true,
+    "done": 2
+  },
+  {
+    "name": "incoming-unselected",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 2,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 3,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 0
+        }
+      ]
+    },
+    "after": {
+      "present_count": 0,
+      "draw_count": 0,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 2
+        },
+        {
+          "rid": 3,
+          "srv_id": "fixture",
+          "is_present": 1,
+          "is_draw": 1
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 2,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 0
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 0,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 0,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 2
+            },
+            {
+              "rid": 3,
+              "srv_id": "fixture",
+              "is_present": 1,
+              "is_draw": 1
+            }
+          ]
+        }
+      }
+    ],
+    "ok": true,
+    "done": 2
+  },
+  {
+    "name": "incoming-during-draw",
+    "options": {
+      "onekey": true,
+      "agree": false,
+      "dry_run": false
+    },
+    "before": {
+      "present_count": 0,
+      "draw_count": 2,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 1
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 0
+        }
+      ]
+    },
+    "after": {
+      "present_count": 0,
+      "draw_count": 0,
+      "draw_all": 20,
+      "friend_list": [
+        {
+          "rid": 1,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 2
+        },
+        {
+          "rid": 2,
+          "srv_id": "fixture",
+          "is_present": 0,
+          "is_draw": 2
+        }
+      ]
+    },
+    "transcript": [
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 2,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 0
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 1,
+          "list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 2
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 1,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 1
+            }
+          ]
+        }
+      },
+      {
+        "command": 13317,
+        "values": {
+          "code": 1,
+          "list": [
+            {
+              "rid": 2,
+              "srv_id": "fixture"
+            }
+          ]
+        },
+        "reply": {
+          "code": 1,
+          "type": 1,
+          "list": [
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 2
+            }
+          ]
+        }
+      },
+      {
+        "command": 13300,
+        "values": {},
+        "reply": {
+          "present_count": 0,
+          "draw_count": 0,
+          "draw_all": 20,
+          "friend_list": [
+            {
+              "rid": 1,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 2
+            },
+            {
+              "rid": 2,
+              "srv_id": "fixture",
+              "is_present": 0,
+              "is_draw": 2
+            }
+          ]
+        }
+      }
+    ],
+    "ok": true,
+    "done": 2
+  }
+]

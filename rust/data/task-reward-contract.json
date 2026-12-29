@@ -1,0 +1,579 @@
+{
+  "dailyIds": [
+    90000,
+    90001,
+    90003,
+    90005,
+    90007,
+    90012,
+    90013,
+    90014,
+    90018,
+    90020,
+    90023,
+    90024,
+    90025
+  ],
+  "dailyNames": {
+    "90000": "日常登錄",
+    "90001": "好友贈送",
+    "90003": "招募",
+    "90005": "競技場",
+    "90007": "快速作戰",
+    "90012": "通天塔挑戰",
+    "90013": "公會Boss",
+    "90014": "公會捐獻",
+    "90018": "無盡試煉",
+    "90020": "派遣任務",
+    "90023": "日常副本",
+    "90024": "裝備合成",
+    "90025": "酒店約會"
+  },
+  "dailyPoints": {
+    "90000": 5,
+    "90001": 5,
+    "90003": 10,
+    "90005": 15,
+    "90007": 15,
+    "90012": 10,
+    "90013": 15,
+    "90014": 10,
+    "90018": 10,
+    "90020": 10,
+    "90023": 10,
+    "90024": 15,
+    "90025": 5
+  },
+  "dailySource": "hotfix_lua/config/quest_data.lua",
+  "dailySourceSha256": "754e94ed348809d141368f04ba654fea47b4fb80c330224caf89f6681886d3f9",
+  "fixtures": [
+    {
+      "achievements": false,
+      "value": {},
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": []
+      },
+      "accepted": true
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": [],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": [],
+            "accept_time": 10
+          },
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": [],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": null
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 0,
+            "finish": 1,
+            "progress": [],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": true,
+            "finish": 1,
+            "progress": [],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": true,
+            "progress": [],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 3,
+            "progress": [],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 4,
+            "progress": [],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": null,
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": [
+              {
+                "id": 1,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1,
+                "ext_data": []
+              },
+              {
+                "id": 1,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1,
+                "ext_data": []
+              }
+            ],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": [
+              {
+                "id": -1,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1,
+                "ext_data": []
+              }
+            ],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": [
+              {
+                "id": 32768,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1,
+                "ext_data": []
+              }
+            ],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": [
+              {
+                "id": 1,
+                "finish": 2,
+                "target": 0,
+                "target_val": 1,
+                "value": 1,
+                "ext_data": []
+              }
+            ],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": false,
+      "value": {
+        "quest_list": [
+          {
+            "id": 90000,
+            "finish": 1,
+            "progress": [
+              {
+                "id": 1,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": true,
+                "ext_data": []
+              }
+            ],
+            "accept_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {},
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": []
+      },
+      "accepted": true
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": [],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": [],
+            "end_time": 0,
+            "finish_time": 10
+          },
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": [],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": null
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 0,
+            "finish": 1,
+            "progress": [],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": true,
+            "finish": 1,
+            "progress": [],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": true,
+            "progress": [],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 3,
+            "progress": [],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 4,
+            "progress": [],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": null,
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": [
+              {
+                "id": 1,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1
+              },
+              {
+                "id": 1,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1
+              }
+            ],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": [
+              {
+                "id": -1,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1
+              }
+            ],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": [
+              {
+                "id": 32768,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": 1
+              }
+            ],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": [
+              {
+                "id": 1,
+                "finish": 2,
+                "target": 0,
+                "target_val": 1,
+                "value": 1
+              }
+            ],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "achievements": true,
+      "value": {
+        "feat_list": [
+          {
+            "id": 10010,
+            "finish": 1,
+            "progress": [
+              {
+                "id": 1,
+                "finish": 1,
+                "target": 0,
+                "target_val": 1,
+                "value": true
+              }
+            ],
+            "end_time": 0,
+            "finish_time": 10
+          }
+        ]
+      },
+      "accepted": false
+    }
+  ]
+}

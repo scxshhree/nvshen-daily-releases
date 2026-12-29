@@ -1,0 +1,9 @@
+//! Parent group custody brackets every child send on the same original Actor.
+use super::*;use crate::login::service::actchain_binding::Binding;
+pub(in crate::transport) struct Input{pub(in crate::transport) binding:Option<Binding>,pub(in crate::transport) reply:oneshot::Sender<Result<(),Error>>}
+impl Session{pub(crate) async fn actchain_scope(&self,binding:Option<Binding>)->Result<(),Error>{if binding.as_ref().is_some_and(|binding|binding.nonce()!=self.scope_nonce()||binding.current().is_err()){return Err(Error::before(Cause::ScopeChanged));}let(reply,receive)=oneshot::channel();self.messages.send(Message::ActchainScope(Box::new(Input{binding,reply}))).await.map_err(|_|Error::before(Cause::Disconnected))?;receive.await.unwrap_or_else(|_|Err(Error::before(Cause::Disconnected)))}}
+impl Actor{pub(in crate::transport) fn actchain_scope_message(&mut self,input:Input){let Input{binding,reply}=input;let result=if binding.is_some()&&self.actchain_scope.is_some(){Err(Error::before(Cause::ScopeChanged))}else{self.actchain_scope=binding;Ok(())};let _=reply.send(result);}pub(in crate::transport) fn actchain_before_send(&self)->Result<(),Failure>{if let Some(binding)=&self.actchain_scope{binding.check_actor(self.session_nonce,self.latest_role.as_ref(),self.native_clock.as_ref()).map_err(Failure::from)?;}Ok(())}}
+
+pub(crate) struct Checkpoint{nonce:crate::assets::SessionNonce,origin:std::sync::Arc<super::CloseState>,epoch:u64}
+impl Checkpoint{pub(crate) fn unchanged(&self,session:&Session)->bool{self.nonce==session.scope_nonce()&&std::sync::Arc::ptr_eq(&self.origin,&session.diagnostic)&&self.origin.actchain_mutation_epoch()==Some(self.epoch)}}
+impl Session{pub(crate) fn actchain_checkpoint(&self)->Result<Checkpoint,String>{Ok(Checkpoint{nonce:self.scope_nonce(),origin:self.diagnostic.clone(),epoch:self.diagnostic.actchain_mutation_epoch().ok_or("原连接发包计数已超限，不能判断只读失败")?})}}

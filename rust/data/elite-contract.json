@@ -1,0 +1,6282 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "name": "normal",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 2
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "remaining": 0
+    },
+    {
+      "name": "preview",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": true
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 2
+    },
+    {
+      "name": "disabled",
+      "options": {
+        "claim": false,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 2
+    },
+    {
+      "name": "zero",
+      "options": {
+        "claim": true,
+        "max_claim": 0,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 2
+    },
+    {
+      "name": "bounded",
+      "options": {
+        "claim": true,
+        "max_claim": 1,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "remaining": 1
+    },
+    {
+      "name": "invalid-maximum",
+      "options": {
+        "claim": true,
+        "max_claim": 51,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "already",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 2
+          },
+          {
+            "lev": 4,
+            "flag": 2
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 2
+          },
+          {
+            "lev": 4,
+            "flag": 2
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 2
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "not-ready",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 0
+          },
+          {
+            "lev": 3,
+            "flag": 0
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 0
+          },
+          {
+            "lev": 3,
+            "flag": 0
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 0
+              },
+              {
+                "lev": 3,
+                "flag": 0
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "empty",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "inactive",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 0,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 0,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 0,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 0,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 0,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "demoted",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 1,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 1,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 2
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 1,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 1,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 1,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "remaining": 0
+    },
+    {
+      "name": "unsorted",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 4,
+            "flag": 0
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 2,
+            "flag": 1
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 4,
+            "flag": 0
+          },
+          {
+            "lev": 3,
+            "flag": 2
+          },
+          {
+            "lev": 2,
+            "flag": 2
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 4,
+                "flag": 0
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 2,
+                "flag": 1
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 4,
+                "flag": 0
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 2,
+                "flag": 2
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 4,
+                "flag": 0
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 2,
+                "flag": 2
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 4,
+                "flag": 0
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 2,
+                "flag": 2
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 4,
+                "flag": 0
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 2,
+                "flag": 2
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "remaining": 0
+    },
+    {
+      "name": "unknown-level",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 999,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 999,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 999,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "unknown-tier",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 99,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 99,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 99,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "duplicate-tier",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          },
+          {
+            "lev": 2,
+            "flag": 1
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          },
+          {
+            "lev": 2,
+            "flag": 1
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              },
+              {
+                "lev": 2,
+                "flag": 1
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "no-award",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 1,
+            "flag": 1
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 1,
+            "flag": 1
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 1,
+                "flag": 1
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "invalid-flag",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 3
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 3
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 3
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "zero-period",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 0,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 0,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 0,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "invalid-king",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 2,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 2,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 2,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "invalid-privilege",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 2
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 2
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 2
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "no-progress",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "reject",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 0,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "wrong-target-ack",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "partial-reject",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 2
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 3
+          },
+          "reply": {
+            "code": 0,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 1,
+      "remaining": 0
+    },
+    {
+      "name": "partial-progress",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 1,
+      "remaining": 0
+    },
+    {
+      "name": "missing-tier",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "bulk-claimed",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 2
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "countdown",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 100,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 98,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 2
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 100,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 99,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 98,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 2
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 300
+          }
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 0
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 0,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          }
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "remaining": 0
+    },
+    {
+      "name": "changed-period",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 6,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 6,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "changed-start_time",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 101,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 101,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "changed-end_time",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 201,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 201,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "changed-lev",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 4,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 4,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "changed-score",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -19,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -19,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "changed-day_combat_count",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 1,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 1,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "changed-day_buy_count",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 1,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 1,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "changed-zone_id",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 1,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 1,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "changed-rmb_status",
+      "options": {
+        "claim": true,
+        "max_claim": 50,
+        "dry_run": false
+      },
+      "before": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 1
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 0
+      },
+      "after": {
+        "lev": 3,
+        "score": -20,
+        "day_combat_count": 0,
+        "day_buy_count": 0,
+        "match_cd_time": 0,
+        "rank": 0,
+        "is_king": 0,
+        "promoted_info": [],
+        "state": 0,
+        "period": 5,
+        "start_time": 100,
+        "end_time": 200,
+        "state_time": 0,
+        "lev_reward": [
+          {
+            "lev": 2,
+            "flag": 2
+          },
+          {
+            "lev": 3,
+            "flag": 1
+          },
+          {
+            "lev": 4,
+            "flag": 0
+          }
+        ],
+        "zone_id": 0,
+        "day_max_buy_count": 0,
+        "is_skip": 0,
+        "rmb_status": 1
+      },
+      "transcript": [
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 1
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 0
+          }
+        },
+        {
+          "command": 24915,
+          "values": {
+            "lev": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ]
+          }
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 3,
+            "score": -20,
+            "day_combat_count": 0,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 5,
+            "start_time": 100,
+            "end_time": 200,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 2,
+                "flag": 2
+              },
+              {
+                "lev": 3,
+                "flag": 1
+              },
+              {
+                "lev": 4,
+                "flag": 0
+              }
+            ],
+            "zone_id": 0,
+            "day_max_buy_count": 0,
+            "is_skip": 0,
+            "rmb_status": 1
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    }
+  ]
+}

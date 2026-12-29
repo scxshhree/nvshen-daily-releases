@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "arena": {
+    "personalLevel": 8
+  },
+  "elite": {
+    "personalLevel": 90,
+    "worldLevel": 90
+  },
+  "ladder": {
+    "personalLevel": 40
+  },
+  "guildwar": {
+    "guildLevel": 3,
+    "openDayExclusive": 3
+  },
+  "sources": {
+    "hotfix_lua/config/city_data.lua": "6d426aa11013c42634da17cba3a5923d5abf8a5de6f9af098ec917f0358b6c83",
+    "src_lua/config/arena_data.lua": "14285c0e2f491c2108cd3e294d96418e2870a5c7fcc16baf1decf90c4c1917cd",
+    "src_lua/config/arena_elite_data.lua": "8199a7250c31b5ace3f0fe705767f5240a1679507b19fe5a281854a275ec8b91",
+    "src_lua/config/sky_ladder_data.lua": "2412bb7a9624e25eefb642ce84d9ebd43a618492de07cbffaec99d470cbd2682",
+    "src_lua/config/guild_war_data.lua": "bbd230124fef7edd283bf81a5b4db0d1d052ea89558571d88af3199f6d2bab88",
+    "src_lua/config/cross_ground_data.lua": "e0cecca6a36572697b4d42af246a7b55c0b28fd61db425a70fd0343f0d6ddabe"
+  }
+}

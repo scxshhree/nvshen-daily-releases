@@ -1,0 +1,190 @@
+[
+  {
+    "kind": "catalog",
+    "value": {},
+    "accepted": false
+  },
+  {
+    "kind": "catalog",
+    "value": {
+      "ids": []
+    },
+    "accepted": true
+  },
+  {
+    "kind": "catalog",
+    "value": {
+      "ids": [
+        {
+          "id": 101,
+          "status": 1,
+          "show": 1
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "kind": "catalog",
+    "value": {
+      "ids": [
+        {
+          "id": 0,
+          "status": 1,
+          "show": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 101,
+      "current_day": 6,
+      "group_id": 3,
+      "endtime": 1793800000,
+      "status": 1
+    },
+    "accepted": true
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 102,
+      "current_day": 6,
+      "group_id": 3,
+      "endtime": 1793800000,
+      "status": 1
+    },
+    "accepted": false
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 101,
+      "current_day": 0,
+      "group_id": 3,
+      "endtime": 1793800000,
+      "status": 1
+    },
+    "accepted": false
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 101,
+      "current_day": true,
+      "group_id": 3,
+      "endtime": 1793800000,
+      "status": 1
+    },
+    "accepted": false
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 101,
+      "current_day": 6,
+      "group_id": 0,
+      "endtime": 1793800000,
+      "status": 1
+    },
+    "accepted": false
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 101,
+      "current_day": 6,
+      "group_id": 3,
+      "endtime": 0,
+      "status": 1
+    },
+    "accepted": false
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 101,
+      "current_day": 6,
+      "group_id": 3,
+      "endtime": 1793800000,
+      "status": 0
+    },
+    "accepted": true
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 101,
+      "current_day": 6,
+      "group_id": 3,
+      "endtime": 1793800000,
+      "status": 3
+    },
+    "accepted": true
+  },
+  {
+    "kind": "detail",
+    "value": {
+      "id": 101,
+      "current_day": 6,
+      "group_id": 3,
+      "endtime": 1793800000,
+      "status": 4
+    },
+    "accepted": false
+  },
+  {
+    "kind": "market",
+    "value": {},
+    "accepted": false
+  },
+  {
+    "kind": "market",
+    "value": {
+      "list": []
+    },
+    "accepted": true
+  },
+  {
+    "kind": "market",
+    "value": {
+      "list": [
+        {
+          "id": 1,
+          "status": 0,
+          "expire_time": 0
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "kind": "market",
+    "value": {
+      "list": [
+        {
+          "id": 1,
+          "status": 2,
+          "expire_time": 0
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "kind": "market",
+    "value": {
+      "list": [
+        {
+          "id": 1,
+          "status": true,
+          "expire_time": 0
+        }
+      ]
+    },
+    "accepted": false
+  }
+]

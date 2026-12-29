@@ -1,0 +1,127 @@
+{
+  "identities": [
+    {
+      "account": "fixture-account",
+      "identity": "ee82c6ab8a8f304f49ce4ddca27135fecdc5ceeca9629db5dbf999db0f31d1d8"
+    },
+    {
+      "account": "fixture-账号\"\\",
+      "identity": "05a07fe711d5e2045e7de7e2081c31d16d567e6c4663798a7137f4b88dd62891"
+    },
+    {
+      "account": "fixture-🌟",
+      "identity": "17e4543d06b1a628764e5def9a79b0dc6b8566591730316eb50323786b5b6f4d"
+    },
+    {
+      "account": "fixture-",
+      "identity": "b050acca3ab98bfcd8ff854c09c4456bbe973a16c2546dd91dffb6b685602675"
+    }
+  ],
+  "cases": [
+    {
+      "state": "pending",
+      "rows": [
+        [
+          "5263efb891664decac8fc742275de923",
+          "ee82c6ab8a8f304f49ce4ddca27135fecdc5ceeca9629db5dbf999db0f31d1d8",
+          20759,
+          "dispatch",
+          100,
+          null,
+          0,
+          "pending",
+          1793624361,
+          1793624361
+        ]
+      ],
+      "summary": {
+        "day": 20759,
+        "spent": 0,
+        "accounted": 0,
+        "income": 0,
+        "pending": 100,
+        "categories": {
+          "dispatch": 0,
+          "tower": 0,
+          "guildboss": 0,
+          "labyrinth": 0,
+          "pass": 0,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 0,
+          "quickbattle": 0
+        }
+      }
+    },
+    {
+      "state": "confirmed",
+      "rows": [
+        [
+          "c12519383a2c41ddb07061467391a355",
+          "ee82c6ab8a8f304f49ce4ddca27135fecdc5ceeca9629db5dbf999db0f31d1d8",
+          20759,
+          "dispatch",
+          100,
+          45,
+          100,
+          "confirmed",
+          1793624361,
+          1793624361
+        ]
+      ],
+      "summary": {
+        "day": 20759,
+        "spent": 45,
+        "accounted": 0,
+        "income": 100,
+        "pending": 0,
+        "categories": {
+          "dispatch": 45,
+          "tower": 0,
+          "guildboss": 0,
+          "labyrinth": 0,
+          "pass": 0,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 0,
+          "quickbattle": 0
+        }
+      }
+    },
+    {
+      "state": "accounted",
+      "rows": [
+        [
+          "a58bdf9de75842a288632cf3232cac00",
+          "ee82c6ab8a8f304f49ce4ddca27135fecdc5ceeca9629db5dbf999db0f31d1d8",
+          20759,
+          "dispatch",
+          50,
+          50,
+          0,
+          "accounted",
+          1793624361,
+          1793624361
+        ]
+      ],
+      "summary": {
+        "day": 20759,
+        "spent": 50,
+        "accounted": 50,
+        "income": 0,
+        "pending": 0,
+        "categories": {
+          "dispatch": 50,
+          "tower": 0,
+          "guildboss": 0,
+          "labyrinth": 0,
+          "pass": 0,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 0,
+          "quickbattle": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1071 @@
+{
+ "_note": "panel_type → 视图类 → 模块 → 命令段（refresh_map 自动生成）",
+ "panel_types": {
+  "1": {
+   "view": "ActionInvestPanel",
+   "cn": "投資計劃",
+   "file": "game/action/view/action_invest_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "2": {
+   "view": "ActionGiftPanel",
+   "cn": "超值禮包",
+   "file": "game/action/view/action_gift_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "3": {
+   "view": "ActionAccChargePanel",
+   "cn": "首沖+累充",
+   "file": "game/action/view/action_acc_charge_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "4": {
+   "view": "ActionAccCostPanel",
+   "cn": "累計消費",
+   "file": "game/action/view/action_acc_cost_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "5": {
+   "view": "ActionLimitBuyPanel",
+   "cn": "每日搶購",
+   "file": "game/action/view/action_limit_buy_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "6": {
+   "view": "ActionLimitBossPanel",
+   "cn": "限時BOSS",
+   "file": "game/action/view/action_limit_boss_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "7": {
+   "view": "ActionGrowFundPanel",
+   "cn": "成長基金",
+   "file": "game/action/view/action_grow_fund_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "15": {
+   "view": "ActionAccLevelUpGiftPanel",
+   "cn": "升級有禮",
+   "file": "game/action/view/action_acc_level_up_gift_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "16": {
+   "view": "ActionCommonPanel",
+   "cn": "點金活動、剿匪奪寶、速戰達人、遠征精英(改位面排行)、冒險排行、積天豪禮、累計充值、累計消費、升星有禮",
+   "file": "game/action/view/action_common_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "17": {
+   "view": "ActionLimitChangePanel",
+   "cn": "限時兌換活動",
+   "file": "game/action/view/action_limit_change_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "18": {
+   "view": "ActivityExpeditRankPanel",
+   "cn": "限時兌換活動",
+   "file": "game/activity_new/view/activity_expeditrank_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "20": {
+   "view": "ActionLimitGroupbuyPanel",
+   "cn": "限時團購",
+   "file": "game/action/view/action_limit_groupbuy_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "30": {
+   "view": "StartWorkPanel",
+   "cn": "開工福利"
+  },
+  "100": {
+   "view": "AnimateActionFestvalPanel",
+   "cn": "元宵燈會",
+   "file": "game/animate_action/view/animate_action_festval_panel.lua",
+   "module": "animate_action",
+   "cmds": [
+    [
+     24801,
+     24809
+    ]
+   ],
+   "cmd_count": 9
+  },
+  "101": {
+   "view": "AnimateYuanzhenKitchenPanel",
+   "cn": "元宵廚房",
+   "file": "game/animate_action/view/animate_yuanzhen_kitchen_panel.lua",
+   "module": "animate_action",
+   "cmds": [
+    [
+     24801,
+     24809
+    ]
+   ],
+   "cmd_count": 9
+  },
+  "102": {
+   "view": "ActionLimitYuanZhenPanel",
+   "cn": "元宵冒險、逐浪之夏、試煉有禮、松果大作戰、合服任務",
+   "file": "game/action/view/action_limit_yuanzhen_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "103": {
+   "view": "ActionTimeSummonPanel",
+   "cn": "限時召喚",
+   "file": "game/timesummon/view/action_time_summon_panel.lua",
+   "module": "timesummon",
+   "cmds": [
+    [
+     23216,
+     26525
+    ]
+   ],
+   "cmd_count": 8
+  },
+  "104": {
+   "view": "ActionTimeShopPanel",
+   "cn": "限時商城",
+   "file": "game/action/view/action_time_shop_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "105": {
+   "view": "ActionLimitFullExchangePanel",
+   "cn": "滿減商城",
+   "file": "game/action/view/action_limit_full_exchange_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "106": {
+   "view": "DialActionMainPanel",
+   "cn": "轉盤",
+   "file": "game/dial_action/view/dial_action_main_panel.lua",
+   "module": "dial_action",
+   "cmds": [
+    [
+     16645,
+     16676
+    ]
+   ],
+   "cmd_count": 13
+  },
+  "107": {
+   "view": "QingMingPanel",
+   "cn": "踏青 (節日活動範圍)",
+   "file": "game/festivalaction/view/qing_ming_panel.lua",
+   "module": "festivalaction",
+   "cmds": [
+    [
+     25700,
+     26301
+    ]
+   ],
+   "cmd_count": 7
+  },
+  "109": {
+   "view": "ActionSmasheggPanel",
+   "cn": "砸金蛋",
+   "file": "game/smashegg/view/action_smashegg_panel.lua",
+   "module": "smashegg",
+   "cmds": [
+    [
+     16680,
+     16685
+    ]
+   ],
+   "cmd_count": 6
+  },
+  "110": {
+   "view": "ActionHeroConvertPanel",
+   "cn": "武將10置換活動",
+   "file": "game/action/view/action_hero_convert_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "111": {
+   "view": "ActionHighValueGiftPanel",
+   "cn": "超值禮包活動",
+   "file": "game/action/view/action_high_value_gift_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "112": {
+   "view": "ActionSandybeachBossFightPanel",
+   "cn": "沙灘爭奪戰",
+   "file": "game/action/view/sandybeach_boss_fight/action_sandybeach_boss_fight_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "113": {
+   "view": "ActionMysteriousStorePanel",
+   "cn": "神秘雜貨鋪",
+   "file": "game/action/view/action_mysterious_store_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "114": {
+   "view": "ActionHeroClothesPanel",
+   "cn": "神裝道具商店",
+   "file": "game/action/view/action_hero_clothes_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "115": {
+   "view": "ActionBuySkinPanel",
+   "cn": "皮膚購買",
+   "file": "game/action/view/action_buy_skin_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "116": {
+   "view": "TreasurePanel",
+   "cn": "一元奪寶 (節日活動範圍)",
+   "file": "game/festivalaction/view/treasure_panel.lua",
+   "module": "festivalaction",
+   "cmds": [
+    [
+     25700,
+     26301
+    ]
+   ],
+   "cmd_count": 7
+  },
+  "117": {
+   "view": "ActionSevenChargePanel",
+   "cn": "7天連充",
+   "file": "game/action/view/action_seven_charge_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "118": {
+   "view": "LimitExercisePanel",
+   "cn": "限時試煉之境",
+   "file": "game/limitexercise/view/limitexercise_panel.lua",
+   "module": "limitexercise",
+   "cmds": [
+    [
+     25410,
+     25414
+    ]
+   ],
+   "cmd_count": 5
+  },
+  "119": {
+   "view": "ActionHeroResetPanel",
+   "cn": "武將重生",
+   "file": "game/action/view/action_hero_reset_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "120": {
+   "view": "EliteSummonPanel",
+   "cn": "精英限時招募",
+   "file": "game/elitesummon/view/elitesummon_panel.lua",
+   "module": "elitesummon",
+   "cmds": [
+    [
+     16690,
+     30302
+    ]
+   ],
+   "cmd_count": 15
+  },
+  "121": {
+   "view": "PresageSummonPanel",
+   "cn": "預言召喚",
+   "file": "game/elitesummon/view/presage_summon_panel.lua",
+   "module": "elitesummon",
+   "cmds": [
+    [
+     16690,
+     30302
+    ]
+   ],
+   "cmd_count": 15
+  },
+  "122": {
+   "view": "ActionSkinLotteryPanel",
+   "cn": "皮膚抽獎",
+   "file": "game/action/view/action_skin_lottery_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "123": {
+   "view": "ActiontermbeginsPanel",
+   "cn": "開學季boss活動",
+   "file": "game/actiontermbegins/view/action_term_begins_panel.lua",
+   "module": "actiontermbegins",
+   "cmds": [
+    [
+     26700,
+     26712
+    ]
+   ],
+   "cmd_count": 13
+  },
+  "124": {
+   "view": "PetardActionMainPanel",
+   "cn": "花火大會",
+   "file": "game/petard_action/view/petard_action_main_panel.lua",
+   "module": "petard_action",
+   "cmds": [
+    [
+     27000,
+     27008
+    ]
+   ],
+   "cmd_count": 9
+  },
+  "125": {
+   "view": "ActionActivityNoticePanel",
+   "cn": "活動預告 (節日活動範圍)",
+   "file": "game/action/view/action_activity_notice_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "126": {
+   "view": "ActionCarnivalReportPanel",
+   "cn": "嘉年華報告活動",
+   "file": "game/action/view/action_carnival_report_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "127": {
+   "view": "MergeTimeShopPanel",
+   "cn": "合服商城",
+   "file": "game/action/view/merge_action/merge_time_shop_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "128": {
+   "view": "MergeSignPanel",
+   "cn": "合服簽到",
+   "file": "game/action/view/merge_action/merge_sign_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "129": {
+   "view": "MergeFirstChargePanel",
+   "cn": "合服首充",
+   "file": "game/action/view/merge_action/merge_first_charge_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "130": {
+   "view": "MergeAimPanel",
+   "cn": "合服目標",
+   "file": "game/action/view/merge_action/merge_aim_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "131": {
+   "view": "ActionTimeElfinSummonPanel",
+   "cn": "龍珠召喚",
+   "file": "game/timesummon/view/action_time_elfin_summon_panel.lua",
+   "module": "timesummon",
+   "cmds": [
+    [
+     23216,
+     26525
+    ]
+   ],
+   "cmd_count": 8
+  },
+  "132": {
+   "view": "ActionSmallAmountGiftPanel",
+   "cn": "小額禮包",
+   "file": "game/action/view/action_small_amount_gift_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "134": {
+   "view": "ActionSkinDirectPurchasePanel",
+   "cn": "皮膚直購界面",
+   "file": "game/action/view/action_skin_direct_purchase_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "141": {
+   "view": "ReturnActionShopPanel",
+   "cn": "回歸兌換",
+   "file": "game/returnaction/view/returnaction_shop_panel.lua",
+   "module": "returnaction",
+   "cmds": [
+    [
+     27900,
+     27916
+    ]
+   ],
+   "cmd_count": 17
+  },
+  "142": {
+   "view": "ActionRechargeRebatePanel",
+   "cn": "充值返利",
+   "file": "game/action/view/action_recharge_rebate_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "143": {
+   "view": "ActionSpriteResetWindow",
+   "cn": "限時龍珠重生",
+   "file": "game/action/view/action_sprite_reset_window.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "144": {
+   "view": "ActionFortuneBagDrawPanel",
+   "cn": "不放回抽獎",
+   "file": "game/action/view/action_fortune_bag_draw_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "145": {
+   "view": "ActionLuckyDogPanel",
+   "cn": "幸運錦鯉",
+   "file": "game/action/view/action_lucky_dog_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "147": {
+   "view": "ActionGrowGiftPanel",
+   "cn": "成長自選",
+   "file": "game/action/view/action_grow_gift_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "148": {
+   "view": "ActionSweetPanel",
+   "cn": "甜蜜大作戰（情人節活動）",
+   "file": "game/action/view/action_sweet/action_sweet_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "149": {
+   "view": "SelectEliteSummonPanel",
+   "cn": "自選精英召喚",
+   "file": "game/elitesummon/view/select_elitesummon_panel.lua",
+   "module": "elitesummon",
+   "cmds": [
+    [
+     16690,
+     30302
+    ]
+   ],
+   "cmd_count": 15
+  },
+  "150": {
+   "view": "ActionWhiteDayPanel",
+   "cn": "白色情人節(打女神)活動",
+   "file": "game/action/view/action_white_day_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "151": {
+   "view": "ActionSuperValueWeeklyCardPanel",
+   "cn": "超值周卡",
+   "file": "game/action/view/action_super_value_weekly_card_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "152": {
+   "view": "ActionNoviceGiftPanel",
+   "cn": "新手禮包",
+   "file": "game/action/view/action_novice_gift_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "153": {
+   "view": "ActionPractiseTowerPanel",
+   "cn": "新人練武場",
+   "file": "game/action/view/action_practise_tower_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "154": {
+   "view": "BigDialActionMainPanel",
+   "cn": "大轉盤",
+   "file": "game/dial_action/view/big_dial_action_main_panel.lua",
+   "module": "dial_action",
+   "cmds": [
+    [
+     16645,
+     16676
+    ]
+   ],
+   "cmd_count": 13
+  },
+  "155": {
+   "view": "StarupActionWindow",
+   "cn": "升星",
+   "file": "game/actionstarup/view/starupaction_window.lua",
+   "module": "actionstarup",
+   "cmds": [
+    [
+     29200,
+     29211
+    ]
+   ],
+   "cmd_count": 6
+  },
+  "156": {
+   "view": "ActionBuySkinPanel",
+   "cn": "皮膚購買",
+   "file": "game/action/view/action_buy_skin_panel.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "158": {
+   "view": "ActionEightLoginFestWindow",
+   "cn": "聖誕登8天登陸",
+   "file": "game/action/view/action_festval_eight_login_window.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "159": {
+   "view": "StarupActionWindowNew",
+   "cn": "新英雄升星",
+   "file": "game/actionstarup/view/starupaction_window_new.lua",
+   "module": "actionstarup",
+   "cmds": [
+    [
+     29200,
+     29211
+    ]
+   ],
+   "cmd_count": 6
+  },
+  "160": {
+   "view": "ActionHighValueGiftPanelNew",
+   "cn": "新版超值礼包(7天不同奖励)",
+   "file": "game/action/view/action_high_value_gift_panel_new.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "161": {
+   "view": "ActionSelfSelectPanel",
+   "cn": "三件三折",
+   "file": "game/actionselfselect/view/action_self_select_panel.lua",
+   "module": "actionselfselect"
+  },
+  "162": {
+   "view": "ActivityRechargeRankingPanel",
+   "cn": "充值排行",
+   "file": "game/activity/view/activity_recharge_ranking_panel.lua",
+   "module": "activity",
+   "cmds": [
+    [
+     10980,
+     29322
+    ]
+   ],
+   "cmd_count": 5
+  },
+  "163": {
+   "view": "TimeLimitPray",
+   "cn": "限时祈愿",
+   "file": "game/activity_new/view/time_limit_pray.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "164": {
+   "view": "HeroThemeSummon",
+   "cn": "英雄主题卡池",
+   "file": "game/activity_new/view/hero_theme_summon.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "165": {
+   "view": "LimitItemDrop",
+   "cn": "限时掉落（没有兑换商城）",
+   "file": "game/activity_new/view/limit_item_drop.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "166": {
+   "view": "ActivityFruitTreasurePanel",
+   "cn": "阎浮宝物抽卡",
+   "file": "game/activity/view/activity_fruittreasure_panel.lua",
+   "module": "activity",
+   "cmds": [
+    [
+     10980,
+     29322
+    ]
+   ],
+   "cmd_count": 5
+  },
+  "167": {
+   "view": "TJPPanel",
+   "cn": "铁匠铺兑换",
+   "file": "game/welfare/view/tjp_panel.lua",
+   "module": "welfare",
+   "cmds": [
+    [
+     10946,
+     24703
+    ]
+   ],
+   "cmd_count": 26
+  },
+  "168": {
+   "view": "DiyChargeView",
+   "cn": "自定义礼包领取",
+   "file": "game/activity_new/view/diy_charge_view.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "169": {
+   "view": "AccumlateOrderPanel",
+   "cn": "连冲战令",
+   "file": "game/activity_new/view/accumulate_order_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "201": {
+   "view": "NewActionStartWindow",
+   "cn": "斗神启程",
+   "file": "game/action/view/newaction_start_window.lua",
+   "module": "action",
+   "cmds": [
+    [
+     10922,
+     30212
+    ]
+   ],
+   "cmd_count": 122
+  },
+  "202": {
+   "view": "NewChargePanel",
+   "cn": "新充值一折",
+   "file": "game/activity_new/view/new_charge_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "203": {
+   "view": "NewBattleChargePanel",
+   "cn": "战服充值3折",
+   "file": "game/activity_new/view/new_battle_charge_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "204": {
+   "view": "BattleZfSkinPanel",
+   "cn": "战服皮肤",
+   "file": "game/activity_new/view/battle_zf_skin_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "205": {
+   "view": "BattleZfMonthPanel",
+   "cn": "战服月卡",
+   "file": "game/activity_new/view/battle_zf_month_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "206": {
+   "view": "DailySignTaskPanel",
+   "cn": "战服月卡",
+   "file": "game/taskdaily/view/dailysign_task_panel.lua",
+   "module": "taskdaily",
+   "cmds": [
+    [
+     10403,
+     30104
+    ]
+   ],
+   "cmd_count": 6
+  },
+  "207": {
+   "view": "ActionJZTPanel",
+   "cn": "金字塔活动",
+   "file": "game/activity_new/view/action_jzt_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "208": {
+   "view": "ActionJZTTaskPanel",
+   "cn": "金字塔任务",
+   "file": "game/activity_new/view/action_jzt_task_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "209": {
+   "view": "ActionJZTNewPanel",
+   "cn": "開服金字塔活动",
+   "file": "game/activity_new/view/action_jzt_new_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  },
+  "210": {
+   "view": "ActionDrawCardPanel",
+   "cn": "翻牌抽奖活动",
+   "file": "game/activity_new/view/action_draw_card_panel.lua",
+   "module": "activity_new",
+   "cmds": [
+    [
+     16677,
+     30121
+    ]
+   ],
+   "cmd_count": 29
+  }
+ },
+ "unresolved": [
+  30
+ ]
+}

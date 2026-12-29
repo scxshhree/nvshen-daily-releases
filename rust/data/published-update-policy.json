@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "product": "nvshen-daily",
+  "revision": 1793616468447095600,
+  "minimum_sequence": 202611021602,
+  "allow_rollback": false,
+  "release": {
+    "schema": 1,
+    "product": "nvshen-daily",
+    "version": "1.2.2",
+    "build": "20261102-native-core-protection",
+    "sequence": 202611021602,
+    "size": 42140160,
+    "sha256": "3ce195dff144354280232086afd56ca6e95e3a1b3a2d8075900b268a6c05e97c",
+    "url": "https://github.com/scxshhree/nvshen-daily-releases/releases/download/v1.2.2-202611021602/NvshenDaily-202611021602-3ce195dff144.exe",
+    "notes": "GitHub 签名自动更新发布",
+    "published_at": 1793616468,
+    "signature": "CAKY4u0Z8YQNBr61kkFE01QWTbmfbksausgRMScbFSi9l82CErjR5tUiwZDHgOxlFlnw7qTHz8HaGaGfZ8HtCw=="
+  },
+  "signature": "1KEm0BER26fl6RyD5DWtyAYMER40qcAU1s+B95vZmqHfLi3rLUAMBAMGe4aCcFtk2MyrXtUxUka/Sx3klxMABA=="
+}

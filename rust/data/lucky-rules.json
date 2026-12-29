@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "sourceHashes": {
+    "src_lua/config/dial_data.lua": "c8d59be4d8c7670c2d64c8826cefccd6b143011c8fb7bea7f31d9098629c1801"
+  },
+  "pages": {
+    "1": {
+      "1": {
+        "id": 1,
+        "threshold": 100,
+        "awards": [
+          [
+            10103,
+            2
+          ]
+        ]
+      },
+      "2": {
+        "id": 2,
+        "threshold": 300,
+        "awards": [
+          [
+            10002,
+            3
+          ]
+        ]
+      },
+      "3": {
+        "id": 3,
+        "threshold": 500,
+        "awards": [
+          [
+            10403,
+            1
+          ]
+        ]
+      },
+      "4": {
+        "id": 4,
+        "threshold": 700,
+        "awards": [
+          [
+            37002,
+            1
+          ]
+        ]
+      },
+      "5": {
+        "id": 5,
+        "threshold": 1000,
+        "awards": [
+          [
+            38041,
+            1
+          ]
+        ]
+      }
+    },
+    "2": {
+      "6": {
+        "id": 6,
+        "threshold": 100,
+        "awards": [
+          [
+            37001,
+            10
+          ]
+        ]
+      },
+      "7": {
+        "id": 7,
+        "threshold": 300,
+        "awards": [
+          [
+            14001,
+            1
+          ]
+        ]
+      },
+      "8": {
+        "id": 8,
+        "threshold": 500,
+        "awards": [
+          [
+            14001,
+            2
+          ]
+        ]
+      },
+      "9": {
+        "id": 9,
+        "threshold": 700,
+        "awards": [
+          [
+            14001,
+            3
+          ]
+        ]
+      },
+      "10": {
+        "id": 10,
+        "threshold": 1000,
+        "awards": [
+          [
+            38042,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

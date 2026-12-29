@@ -1,0 +1,178 @@
+[
+  {
+    "key": "gold",
+    "label": "鑽石"
+  },
+  {
+    "key": "gold_acc",
+    "label": "累計鑽石"
+  },
+  {
+    "key": "red_gold",
+    "label": "紅鑽"
+  },
+  {
+    "key": "coin",
+    "label": "金幣"
+  },
+  {
+    "key": "silver_coin",
+    "label": "銀幣"
+  },
+  {
+    "key": "energy",
+    "label": "派遣情報"
+  },
+  {
+    "key": "energy_max",
+    "label": "派遣情報上限"
+  },
+  {
+    "key": "guild",
+    "label": "公會貢獻"
+  },
+  {
+    "key": "hero_soul",
+    "label": "夥伴精魄"
+  },
+  {
+    "key": "hero_exp",
+    "label": "夥伴經驗"
+  },
+  {
+    "key": "star_point",
+    "label": "星命點"
+  },
+  {
+    "key": "star_hun",
+    "label": "星魂"
+  },
+  {
+    "key": "arena_cent",
+    "label": "競技幣"
+  },
+  {
+    "key": "arena_guesscent",
+    "label": "競猜幣"
+  },
+  {
+    "key": "cluster_guess_cent",
+    "label": "跨服競猜"
+  },
+  {
+    "key": "peak_guess_cent",
+    "label": "巔峰競猜"
+  },
+  {
+    "key": "sky_coin",
+    "label": "天界幣"
+  },
+  {
+    "key": "elite_coin",
+    "label": "精英幣"
+  },
+  {
+    "key": "holy_eqm_coin",
+    "label": "神器幣"
+  },
+  {
+    "key": "expedition_medal",
+    "label": "遠征勳章"
+  },
+  {
+    "key": "cluster_coin",
+    "label": "跨服幣"
+  },
+  {
+    "key": "secret_coin",
+    "label": "秘境幣"
+  },
+  {
+    "key": "home_coin",
+    "label": "家園幣"
+  },
+  {
+    "key": "skin_debris",
+    "label": "皮膚碎片"
+  },
+  {
+    "key": "hallow_refine",
+    "label": "聖物精煉"
+  },
+  {
+    "key": "feather_exchange",
+    "label": "羽毛"
+  },
+  {
+    "key": "brave_symbol",
+    "label": "勇者徽記"
+  },
+  {
+    "key": "friend_point",
+    "label": "友情點"
+  },
+  {
+    "key": "boss_point",
+    "label": "BOSS點"
+  },
+  {
+    "key": "activity",
+    "label": "活躍度"
+  },
+  {
+    "key": "recruit_hero",
+    "label": "普通招募券"
+  },
+  {
+    "key": "recruithigh_hero",
+    "label": "高級招募券"
+  },
+  {
+    "key": "acc_recruit_hero",
+    "label": "累計招募券"
+  },
+  {
+    "key": "favor_tool",
+    "label": "好感道具"
+  },
+  {
+    "key": "favor_times_tool",
+    "label": "好感次數"
+  },
+  {
+    "key": "play_video_tool",
+    "label": "看片次數"
+  },
+  {
+    "key": "play_point",
+    "label": "遊玩點"
+  },
+  {
+    "key": "max_play_point",
+    "label": "遊玩點上限"
+  },
+  {
+    "key": "predict_point",
+    "label": "預測點"
+  },
+  {
+    "key": "lev",
+    "label": "等級"
+  },
+  {
+    "key": "exp",
+    "label": "經驗"
+  },
+  {
+    "key": "fj_activity",
+    "label": "鳳姬活躍"
+  },
+  {
+    "key": "fish_coin",
+    "label": "星幣"
+  },
+  {
+    "key": "sea_coin",
+    "label": "火種結晶"
+  }
+]

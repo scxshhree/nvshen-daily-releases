@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "shop": 4,
+  "slots": 6,
+  "maxFree": 5,
+  "recoverySeconds": 7200,
+  "maxRefresh": 100,
+  "refreshCost": [
+    [
+      3,
+      20
+    ]
+  ],
+  "maxPurchasesPerInvocation": 100,
+  "maxConfiguredRefreshes": 30,
+  "sourceHashes": {
+    "bot/blackshop_runtime.py": "0A414808401B803CF6425DFFF797D9911E74711EDA6B24E67E5415A671038B91",
+    "src_lua/config/exchange_data.lua": "E2656F6FAFB1AB523E37232369F19A557AFBED4A859BB49E00939790ACE6A758"
+  }
+}

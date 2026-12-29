@@ -1,0 +1,4967 @@
+{
+  "schema": 1,
+  "provenance": {
+    "kind": "original-python-synthetic",
+    "nativeAvailabilityAdded": false,
+    "note": "Transcripts begin at26100 and retain original Python results, including its failure remaining count and final pet check. Rust native availability and stronger per-write scope checks must be tested as separate adaptations, not rewritten originals.",
+    "sourceHashes": {
+      "bot/test_homepet_rewards.py": "17a1afa1c4bcef011b304b1646061966f781f134551ab5e8447a04b3fb323bd7",
+      "bot/daily_rewards_runtime.py": "c19dcfac6bae95b68ef148ee3da7f9beec963c15b26f443c8e00667dbf76b91e",
+      "bot/protos.json": "8b4ce6bb20e76c304ea2056c3cdfc449dd0f8fb8a1d92efd52c1eb02b89059d8"
+    }
+  },
+  "cases": [
+    {
+      "name": "normal",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 102
+          },
+          "reply": {
+            "evt_id": 102,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              },
+              {
+                "id": 1,
+                "num": 120000
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 3,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 2
+      }
+    },
+    {
+      "name": "preview",
+      "sourceParams": {
+        "dry_run": true
+      },
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": true
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": false,
+        "skipped": true,
+        "remaining": 3,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "claim-off",
+      "sourceParams": {
+        "claim": false
+      },
+      "options": {
+        "claim": false,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": false,
+        "skipped": true,
+        "remaining": 3,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "zero-limit",
+      "sourceParams": {
+        "max_events": 0
+      },
+      "options": {
+        "claim": true,
+        "max_events": 0,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": false,
+        "skipped": true,
+        "remaining": 3,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "limit-one",
+      "sourceParams": {
+        "max_events": 1
+      },
+      "options": {
+        "claim": true,
+        "max_events": 1,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "remaining": 2,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "limit-fifty",
+      "sourceParams": {
+        "max_events": 50
+      },
+      "options": {
+        "claim": true,
+        "max_events": 50,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 102
+          },
+          "reply": {
+            "evt_id": 102,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              },
+              {
+                "id": 1,
+                "num": 120000
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 3,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 2
+      }
+    },
+    {
+      "name": "empty",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": []
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "unactivated-empty",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 0,
+        "name": "Fixture",
+        "state": 0,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 0,
+            "name": "Fixture",
+            "state": 0,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": []
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "inactive-notices",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 0,
+        "name": "Fixture",
+        "state": 0,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 0,
+            "name": "Fixture",
+            "state": 0,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 102
+          },
+          "reply": {
+            "evt_id": 102,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              },
+              {
+                "id": 1,
+                "num": 120000
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 0,
+            "name": "Fixture",
+            "state": 0,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 3,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 2
+      }
+    },
+    {
+      "name": "travelling-notices",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 2,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 2,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 102
+          },
+          "reply": {
+            "evt_id": 102,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              },
+              {
+                "id": 1,
+                "num": 120000
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 2,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 3,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 2
+      }
+    },
+    {
+      "name": "new-event",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              },
+              {
+                "evt_id": 200,
+                "time": 1002,
+                "evt_sid": 1070101,
+                "award": [
+                  {
+                    "id": 100501,
+                    "num": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              },
+              {
+                "evt_id": 200,
+                "time": 1002,
+                "evt_sid": 1070101,
+                "award": [
+                  {
+                    "id": 100501,
+                    "num": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 102
+          },
+          "reply": {
+            "evt_id": 102,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              },
+              {
+                "id": 1,
+                "num": 120000
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              },
+              {
+                "evt_id": 200,
+                "time": 1002,
+                "evt_sid": 1070101,
+                "award": [
+                  {
+                    "id": 100501,
+                    "num": 1
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 3,
+        "idle": false,
+        "skipped": false,
+        "remaining": 1,
+        "rewardEvents": 2
+      }
+    },
+    {
+      "name": "repeated-award",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            },
+            {
+              "id": 100401,
+              "num": 2
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  },
+                  {
+                    "id": 100401,
+                    "num": 2
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  },
+                  {
+                    "id": 100401,
+                    "num": 2
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              },
+              {
+                "id": 100401,
+                "num": 2
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 102
+          },
+          "reply": {
+            "evt_id": 102,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              },
+              {
+                "id": 1,
+                "num": 120000
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 3,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 2
+      }
+    },
+    {
+      "name": "flag-255",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 255,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 255,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 102
+          },
+          "reply": {
+            "evt_id": 102,
+            "code": 1,
+            "msg": "",
+            "flag": 255,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              },
+              {
+                "id": 1,
+                "num": 120000
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 3,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 2
+      }
+    },
+    {
+      "name": "reject",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "code": 0,
+            "msg": "",
+            "flag": 0,
+            "award": [],
+            "evt_id": 100
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "wrong-id",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 99,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "unknown-code",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 255,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "no-progress",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "award-mismatch",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "lost-old",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "changed-old",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1002,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    },
+    {
+      "name": "resurrected",
+      "sourceParams": null,
+      "options": {
+        "claim": true,
+        "max_events": 6,
+        "dry_run": false
+      },
+      "base": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "events": [
+        {
+          "evt_id": 100,
+          "time": 1000,
+          "evt_sid": 1,
+          "award": []
+        },
+        {
+          "evt_id": 101,
+          "time": 1000,
+          "evt_sid": 1060101,
+          "award": [
+            {
+              "id": 100401,
+              "num": 1
+            }
+          ]
+        },
+        {
+          "evt_id": 102,
+          "time": 1001,
+          "evt_sid": 2,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            },
+            {
+              "id": 1,
+              "num": 120000
+            }
+          ]
+        },
+        {
+          "evt_id": 103,
+          "time": 1000,
+          "evt_sid": 1020101,
+          "award": [
+            {
+              "id": 3,
+              "num": 20
+            }
+          ]
+        }
+      ],
+      "transcript": [
+        {
+          "command": 26100,
+          "values": {},
+          "reply": {
+            "pet_id": 1,
+            "name": "Fixture",
+            "state": 1,
+            "vigor": 20,
+            "vigor_time": 0,
+            "set_item": [],
+            "rename_count": 0,
+            "day_talk": 0,
+            "day_feed": 0
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              },
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 100
+          },
+          "reply": {
+            "evt_id": 100,
+            "code": 1,
+            "msg": "",
+            "flag": 0,
+            "award": []
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 101,
+                "time": 1000,
+                "evt_sid": 1060101,
+                "award": [
+                  {
+                    "id": 100401,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "command": 26106,
+          "values": {
+            "evt_id": 101
+          },
+          "reply": {
+            "evt_id": 101,
+            "code": 1,
+            "msg": "",
+            "flag": 1,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          }
+        },
+        {
+          "command": 26105,
+          "values": {},
+          "reply": {
+            "evt_list": [
+              {
+                "evt_id": 102,
+                "time": 1001,
+                "evt_sid": 2,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  },
+                  {
+                    "id": 1,
+                    "num": 120000
+                  }
+                ]
+              },
+              {
+                "evt_id": 103,
+                "time": 1000,
+                "evt_sid": 1020101,
+                "award": [
+                  {
+                    "id": 3,
+                    "num": 20
+                  }
+                ]
+              },
+              {
+                "evt_id": 100,
+                "time": 1000,
+                "evt_sid": 1,
+                "award": []
+              }
+            ]
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "remaining": 0,
+        "rewardEvents": 0
+      }
+    }
+  ],
+  "states": [
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "accepted": true
+    },
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 0,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "accepted": true
+    },
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 2,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "accepted": true
+    },
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [
+          {
+            "key": 1,
+            "id": 0
+          },
+          {
+            "key": 2,
+            "id": 0
+          },
+          {
+            "key": 3,
+            "id": 0
+          },
+          {
+            "key": 4,
+            "id": 0
+          }
+        ],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "accepted": true
+    },
+    {
+      "value": null,
+      "accepted": false
+    },
+    {
+      "value": {},
+      "accepted": false
+    },
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": true,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 3,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [
+          {
+            "key": 1,
+            "id": 1
+          },
+          {
+            "key": 1,
+            "id": 2
+          }
+        ],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [
+          {
+            "key": 5,
+            "id": 1
+          }
+        ],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "pet_id": 1,
+        "name": "Fixture",
+        "state": 1,
+        "vigor": 20,
+        "vigor_time": 0,
+        "set_item": [],
+        "rename_count": 0,
+        "day_talk": 0,
+        "day_feed": 0,
+        "_trailing": 1
+      },
+      "accepted": false
+    }
+  ],
+  "eventLists": [
+    {
+      "value": {
+        "evt_list": []
+      },
+      "accepted": true,
+      "ready": []
+    },
+    {
+      "value": {
+        "evt_list": [
+          {
+            "evt_id": 100,
+            "time": 1000,
+            "evt_sid": 1,
+            "award": []
+          },
+          {
+            "evt_id": 101,
+            "time": 1000,
+            "evt_sid": 1060101,
+            "award": [
+              {
+                "id": 100401,
+                "num": 1
+              }
+            ]
+          },
+          {
+            "evt_id": 102,
+            "time": 1001,
+            "evt_sid": 2,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              },
+              {
+                "id": 1,
+                "num": 120000
+              }
+            ]
+          },
+          {
+            "evt_id": 103,
+            "time": 1000,
+            "evt_sid": 1020101,
+            "award": [
+              {
+                "id": 3,
+                "num": 20
+              }
+            ]
+          }
+        ]
+      },
+      "accepted": true,
+      "ready": [
+        100,
+        101,
+        102
+      ]
+    },
+    {
+      "value": null,
+      "accepted": false
+    },
+    {
+      "value": {},
+      "accepted": false
+    },
+    {
+      "value": {
+        "evt_list": [
+          {
+            "evt_id": 1
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "evt_list": [
+          {
+            "evt_id": 0,
+            "time": 1000,
+            "evt_sid": 1,
+            "award": []
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "evt_list": [
+          {
+            "evt_id": true,
+            "time": 1000,
+            "evt_sid": 1,
+            "award": []
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "evt_list": [
+          {
+            "evt_id": 100,
+            "time": 1000,
+            "evt_sid": 999,
+            "award": []
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "evt_list": [
+          {
+            "evt_id": 100,
+            "time": 1000,
+            "evt_sid": 1,
+            "award": [
+              {
+                "id": 0,
+                "num": 1
+              }
+            ]
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "evt_list": [
+          {
+            "evt_id": 100,
+            "time": 1000,
+            "evt_sid": 1,
+            "award": [
+              {
+                "id": 3,
+                "num": 0
+              }
+            ]
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "evt_list": [
+          {
+            "evt_id": 100,
+            "time": 1000,
+            "evt_sid": 1,
+            "award": []
+          },
+          {
+            "evt_id": 100,
+            "time": 1000,
+            "evt_sid": 1,
+            "award": []
+          }
+        ]
+      },
+      "accepted": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+export interface ProfileCurrent{generation:number;rid:number;serverId:string}
+export interface ProfileTarget{rid:number;server:string}
+export interface PublicAttribute{key:string;name:string;raw:number;text:string}
+export interface PublicEquipment{category:string;position:number|null;id:number;bid:number;name:string}
+export interface PublicStar{slot:number;fish:number;star:number;name:string;extended:boolean}
+export interface PublicDetail{target:ProfileTarget;partnerId:number;bid:number;level:number;star:number;power:string;attributes:PublicAttribute[];equipment:PublicEquipment[];stars:PublicStar[]|null;starError:string}
+export interface PublicPartner{id:number;bid:number;name:string;level:number;star:number;quality:number;awake:number;displaySources:string[]}
+export interface PublicProfile{current:ProfileCurrent;target:ProfileTarget;name:string;guild:string;level:number;power:string;vip:number|null;partners:PublicPartner[];detail:PublicDetail|null;totems:{id:number;name:string;star:number;position:number|null}[]|null;totemLevel:number|null;totemStatus:string}
+export interface PublicCandidate{target:ProfileTarget;name:string;level:number;power:string;sources:string[]}
+export interface PublicSearch{current:ProfileCurrent;nickname:string;fuzzy:boolean;serverFilter:string|null;nativeReturnedCount:number;returnedCount:number;filteredOut:number;candidates:PublicCandidate[];sources:{name:string;ok:boolean;returned:number;error:string|null}[]}
+export interface PublicCatalog{current:ProfileCurrent;channel:string;servers:{id:string;name:string}[]}

@@ -1,0 +1,535 @@
+{
+  "onlineTiers": [
+    [
+      1,
+      120
+    ],
+    [
+      2,
+      240
+    ],
+    [
+      3,
+      360
+    ],
+    [
+      4,
+      480
+    ],
+    [
+      5,
+      960
+    ],
+    [
+      6,
+      1200
+    ],
+    [
+      7,
+      1500
+    ],
+    [
+      8,
+      1800
+    ],
+    [
+      9,
+      2400
+    ],
+    [
+      10,
+      3000
+    ],
+    [
+      11,
+      3600
+    ],
+    [
+      12,
+      5400
+    ]
+  ],
+  "fixtures": [
+    {
+      "kind": "online",
+      "value": {
+        "time": 960,
+        "list": [
+          {
+            "time": 120
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "kind": "online",
+      "value": {
+        "time": 0,
+        "list": [
+          {
+            "time": 120
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "online",
+      "value": {
+        "time": true,
+        "list": [
+          {
+            "time": 120
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "online",
+      "value": {
+        "time": -1,
+        "list": [
+          {
+            "time": 120
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "online",
+      "value": {
+        "time": 960,
+        "list": []
+      },
+      "accepted": true
+    },
+    {
+      "kind": "online",
+      "value": {
+        "time": 960,
+        "list": [
+          {
+            "time": 120
+          },
+          {
+            "time": 120
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "online",
+      "value": {
+        "time": 960,
+        "list": [
+          {
+            "time": 7
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "online",
+      "value": {
+        "time": 960,
+        "list": [
+          {
+            "time": 1200
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "online",
+      "value": {
+        "time": 960,
+        "list": [
+          {
+            "time": true
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 100,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 2,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 100,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": true,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 100,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": -1,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 100,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": []
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 100,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 1,
+            "gain": 100,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 100,
+            "num": 0,
+            "max": 4
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 0,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 100,
+            "num": 4,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 100,
+            "num": true,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 2,
+            "price": 0,
+            "gain": 100,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "kind": "point",
+      "value": {
+        "ref_time": 100,
+        "camp_type": 0,
+        "list": [
+          {
+            "id": 1,
+            "price": 0,
+            "gain": 4294967296,
+            "num": 0,
+            "max": 3
+          },
+          {
+            "id": 2,
+            "price": 20,
+            "gain": 200,
+            "num": 0,
+            "max": 10
+          },
+          {
+            "id": 3,
+            "price": 50,
+            "gain": 500,
+            "num": 0,
+            "max": 10
+          }
+        ]
+      },
+      "accepted": false
+    }
+  ]
+}

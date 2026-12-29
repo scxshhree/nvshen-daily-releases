@@ -1,0 +1,229 @@
+[
+  {
+    "value": null,
+    "accepted": false
+  },
+  {
+    "value": {},
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": null
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": []
+    },
+    "accepted": true
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 1
+        },
+        {
+          "id": 1,
+          "srv_id": "ns_301",
+          "status": 0,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 1
+        },
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 0,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": true,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 4294967296,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "",
+          "status": 0,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": 1,
+          "status": 0,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 1,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 2,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 3,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": true,
+          "has_items": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 0
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": 2
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "value": {
+      "mail": [
+        {
+          "id": 1,
+          "srv_id": "ns_300",
+          "status": 0,
+          "has_items": true
+        }
+      ]
+    },
+    "accepted": false
+  }
+]

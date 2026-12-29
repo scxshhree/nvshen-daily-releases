@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "sourceSha256": "0b5f9a6f397edb240343aa5f3e98e1d9060562dadf383e55985f60977b7cc2ff",
+  "questsSha256": "c768bb6f03510b427b5885ba67a0ad486dc429b106c0b048d042bb94f2de2c90",
+  "questCount": 5949,
+  "campCount": 163,
+  "declaredLiterals": 5953,
+  "duplicateKeysLastWins": [
+    "80209_9121",
+    "80209_9122",
+    "80209_9123",
+    "80209_9124"
+  ],
+  "sourceHashes": {
+    "reports/native-festival-current-20261029.lua": "0b5f9a6f397edb240343aa5f3e98e1d9060562dadf383e55985f60977b7cc2ff",
+    "tools/export_festival_data.py": "fad995a6dc25b21c70c0410f50e7888851736b52e8b8530008f9248565bf3977",
+    "bot/festival_quest_cfg.json": "9671a29fc36332e838f423cdac63eb17b8d9194b94e3622374a2df8d48ced6bb",
+    "src_lua/game/action/action_constants.lua": "acae270ee90e9f4a91608594c06522bf863a5debe0c1abc4d80ff31bd0d995be",
+    "src_lua/game/action/view/action_limit_yuanzhen_panel.lua": "e006d6582448bfe5029665e9668a1d2965e05ddc5ab5a13856553a0185304bdd",
+    "hotfix_lua/game/action/action_controller.lua": "0bedf23295c9439caeae047a36b1c80684275b3297234773c6df804411642a5b"
+  }
+}

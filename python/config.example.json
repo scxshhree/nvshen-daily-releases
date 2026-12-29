@@ -1,0 +1,15 @@
+{
+  "_说明": "首次运行会自动补全设备指纹。此文件不含任何账号信息。",
+  "channel": "gjx",
+  "platform": "demo",
+  "device_id": "",
+  "device_type": "android",
+  "idfa": "",
+  "gettui_cid": "",
+  "emulator": "false",
+  "php_ip": "",
+  "os_ver": "android_12",
+  "carrier_name": "无卡",
+  "server_list": "server_list.json",
+  "gateways": {}
+}

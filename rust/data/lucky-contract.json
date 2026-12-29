@@ -1,0 +1,6184 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "name": "normal",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 2
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 6
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 6
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 3,
+      "remaining": 0
+    },
+    {
+      "name": "preview",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": true
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 3
+    },
+    {
+      "name": "disabled",
+      "options": {
+        "claim": false,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 3
+    },
+    {
+      "name": "zero",
+      "options": {
+        "claim": true,
+        "max_claim": 0,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 3
+    },
+    {
+      "name": "bounded",
+      "options": {
+        "claim": true,
+        "max_claim": 1,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "remaining": 2
+    },
+    {
+      "name": "empty",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": []
+      },
+      "after": {
+        "dial_data": []
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": []
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "advanced-only",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 6
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 6
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "remaining": 0
+    },
+    {
+      "name": "already",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 2
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 99,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 2
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 99,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 99,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "multiple-rounds",
+      "options": {
+        "claim": true,
+        "max_claim": 11,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 2100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 2100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 2100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 2100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 2100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  },
+                  {
+                    "lucky": 3
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 4
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 2100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  },
+                  {
+                    "lucky": 3
+                  },
+                  {
+                    "lucky": 4
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  },
+                  {
+                    "lucky": 3
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 4
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  },
+                  {
+                    "lucky": 3
+                  },
+                  {
+                    "lucky": 4
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 11,
+      "remaining": 0
+    },
+    {
+      "name": "advanced-round",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 1100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 6
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 6
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 7
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  },
+                  {
+                    "lucky": 7
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 8
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  },
+                  {
+                    "lucky": 7
+                  },
+                  {
+                    "lucky": 8
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 9
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 1100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  },
+                  {
+                    "lucky": 7
+                  },
+                  {
+                    "lucky": 8
+                  },
+                  {
+                    "lucky": 9
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 10
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 6
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 6,
+      "remaining": 0
+    },
+    {
+      "name": "final-ready",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 1000,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 2
+              },
+              {
+                "lucky": 3
+              },
+              {
+                "lucky": 4
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 0,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1000,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  },
+                  {
+                    "lucky": 3
+                  },
+                  {
+                    "lucky": 4
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 0,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "remaining": 0
+    },
+    {
+      "name": "final-partial-round",
+      "options": {
+        "claim": true,
+        "max_claim": 5,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 1500,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 500,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1500,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1500,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1500,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1500,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  },
+                  {
+                    "lucky": 3
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 4
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1500,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  },
+                  {
+                    "lucky": 3
+                  },
+                  {
+                    "lucky": 4
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 500,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 5,
+      "remaining": 4
+    },
+    {
+      "name": "unknown-page",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 3,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 3,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 3,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "duplicate-page",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "wrong-tier",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 6
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 6
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "claimed-twice",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "pool-position",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              },
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              },
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "no-progress",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "reject",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 0,
+            "msg": "",
+            "type": 1
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "wrong-page",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "partial",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 1,
+      "remaining": 0
+    },
+    {
+      "name": "luck-changed",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 310,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 310,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "count-changed",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 21,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 21,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "pool-changed",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 1
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 1
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "other-page-changed",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 6
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "other-tier-changed",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 2
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "removed-page",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "epoch-changed",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              }
+            ],
+            "end_time": 1793200001,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200001,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "public-logs",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 2
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": [
+              {
+                "role_name": "Other",
+                "bid": 1,
+                "num": 1
+              },
+              {
+                "role_name": "Other",
+                "bid": 1,
+                "num": 1
+              },
+              {
+                "role_name": "Other",
+                "bid": 1,
+                "num": 1
+              }
+            ]
+          },
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 6
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": [
+                  {
+                    "role_name": "Other",
+                    "bid": 1,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": [
+                  {
+                    "role_name": "Other",
+                    "bid": 1,
+                    "num": 1
+                  },
+                  {
+                    "role_name": "Other",
+                    "bid": 1,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 6
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": [
+                  {
+                    "role_name": "Other",
+                    "bid": 1,
+                    "num": 1
+                  },
+                  {
+                    "role_name": "Other",
+                    "bid": 1,
+                    "num": 1
+                  },
+                  {
+                    "role_name": "Other",
+                    "bid": 1,
+                    "num": 1
+                  }
+                ]
+              },
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 3,
+      "remaining": 0
+    },
+    {
+      "name": "bad-final-loss",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 1000,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 2
+              },
+              {
+                "lucky": 3
+              },
+              {
+                "lucky": 4
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 10,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 1000,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  },
+                  {
+                    "lucky": 3
+                  },
+                  {
+                    "lucky": 4
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 10,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "remaining": 0
+    },
+    {
+      "name": "unsorted",
+      "options": {
+        "claim": true,
+        "max_claim": 10,
+        "dry_run": false
+      },
+      "before": {
+        "dial_data": [
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 2,
+                "id": 102,
+                "status": 0
+              },
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 2,
+                "id": 102,
+                "status": 0
+              },
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "after": {
+        "dial_data": [
+          {
+            "type": 2,
+            "count": 20,
+            "lucky": 100,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 6
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 2,
+                "id": 102,
+                "status": 0
+              },
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          },
+          {
+            "type": 1,
+            "count": 20,
+            "lucky": 300,
+            "frist_type": 0,
+            "lucky_award": [
+              {
+                "lucky": 1
+              },
+              {
+                "lucky": 2
+              }
+            ],
+            "end_time": 1793200000,
+            "rand_lists": [
+              {
+                "pos": 2,
+                "id": 102,
+                "status": 0
+              },
+              {
+                "pos": 1,
+                "id": 101,
+                "status": 0
+              }
+            ],
+            "log_list": []
+          }
+        ]
+      },
+      "transcript": [
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 2,
+                    "id": 102,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 2,
+                    "id": 102,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 1
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 2,
+                    "id": 102,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 2,
+                    "id": 102,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 1,
+            "id": 2
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 1
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 2,
+                    "id": 102,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 2,
+                    "id": 102,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        },
+        {
+          "command": 16640,
+          "values": {
+            "type": 2,
+            "id": 6
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "type": 2
+          }
+        },
+        {
+          "command": 16637,
+          "values": {},
+          "reply": {
+            "dial_data": [
+              {
+                "type": 2,
+                "count": 20,
+                "lucky": 100,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 6
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 2,
+                    "id": 102,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              },
+              {
+                "type": 1,
+                "count": 20,
+                "lucky": 300,
+                "frist_type": 0,
+                "lucky_award": [
+                  {
+                    "lucky": 1
+                  },
+                  {
+                    "lucky": 2
+                  }
+                ],
+                "end_time": 1793200000,
+                "rand_lists": [
+                  {
+                    "pos": 2,
+                    "id": 102,
+                    "status": 0
+                  },
+                  {
+                    "pos": 1,
+                    "id": 101,
+                    "status": 0
+                  }
+                ],
+                "log_list": []
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "done": 3,
+      "remaining": 0
+    }
+  ]
+}

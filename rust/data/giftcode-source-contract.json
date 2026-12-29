@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "syntheticOnly": true,
+  "cases": [
+    {
+      "input": [
+        " fixture_a ",
+        "FIXTURE_A",
+        "'fixture-b'"
+      ],
+      "valid": true,
+      "normalized": [
+        "FIXTURE_A",
+        "FIXTURE-B"
+      ]
+    },
+    {
+      "input": [
+        "\u001cfixture\u001f"
+      ],
+      "valid": true,
+      "normalized": [
+        "FIXTURE"
+      ]
+    },
+    {
+      "input": [
+        "ßfixture",
+        "ſixture",
+        "ıfixture"
+      ],
+      "valid": true,
+      "normalized": [
+        "SSFIXTURE",
+        "SIXTURE",
+        "IFIXTURE"
+      ]
+    },
+    {
+      "input": [
+        "ﬀfixture",
+        "ﬃfixture"
+      ],
+      "valid": true,
+      "normalized": [
+        "FFFIXTURE",
+        "FFIFIXTURE"
+      ]
+    },
+    {
+      "input": [
+        "\" inner-space \""
+      ],
+      "valid": false
+    },
+    {
+      "input": [
+        "'fixture' "
+      ],
+      "valid": true,
+      "normalized": [
+        "FIXTURE"
+      ]
+    },
+    {
+      "input": [
+        "_FIXTURE"
+      ],
+      "valid": false
+    },
+    {
+      "input": [
+        "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      ],
+      "valid": true,
+      "normalized": [
+        "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      ]
+    },
+    {
+      "input": [
+        "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      ],
+      "valid": false
+    },
+    {
+      "input": [
+        "FIXTURE/#"
+      ],
+      "valid": false
+    },
+    {
+      "input": [
+        ""
+      ],
+      "valid": false
+    },
+    {
+      "input": [
+        "​FIXTURE"
+      ],
+      "valid": false
+    }
+  ]
+}

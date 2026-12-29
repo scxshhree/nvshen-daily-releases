@@ -1,0 +1,9 @@
+{
+  "sendProtocols": 1536,
+  "receiveProtocols": 1662,
+  "tasks": 86,
+  "syntheticCodecCases": 6396,
+  "protocolSha256": "8b4ce6bb20e76c304ea2056c3cdfc449dd0f8fb8a1d92efd52c1eb02b89059d8",
+  "accountDataIncluded": false,
+  "fixtureSource": "Python Codec, synthetic boundaries only"
+}

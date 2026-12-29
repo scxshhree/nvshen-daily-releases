@@ -1,0 +1,1296 @@
+{
+  "schema": 1,
+  "defaults": {
+    "claim_war": true,
+    "claim_voyage": true,
+    "add_buff": false,
+    "buy_count": false,
+    "dry_run": false
+  },
+  "nativeAsset15": "red_gold_or_gold",
+  "buff": {
+    "item": 10020,
+    "quantity": 1,
+    "diamondCost": 20,
+    "maximumLevel": 10,
+    "diamondKinds": [
+      "gold",
+      "red_gold"
+    ]
+  },
+  "buy": {
+    "1": {
+      "asset": 15,
+      "cost": 20,
+      "vip": 0
+    },
+    "2": {
+      "asset": 15,
+      "cost": 30,
+      "vip": 0
+    },
+    "3": {
+      "asset": 15,
+      "cost": 40,
+      "vip": 0
+    },
+    "4": {
+      "asset": 15,
+      "cost": 60,
+      "vip": 0
+    }
+  },
+  "commands": {
+    "war": 24221,
+    "buff": 21305,
+    "buy": 21312,
+    "voyage": 23806
+  },
+  "buyType": 0,
+  "schemaFields": {
+    "send": {
+      "1199": [],
+      "10300": [],
+      "10301": null,
+      "10302": null,
+      "10305": null,
+      "10500": [],
+      "10504": [],
+      "10510": null,
+      "10511": null,
+      "10512": null,
+      "21300": [],
+      "21305": [],
+      "21312": [
+        {
+          "name": "type",
+          "type": "uint8"
+        }
+      ],
+      "24220": [],
+      "24221": [
+        {
+          "name": "order",
+          "type": "uint16"
+        }
+      ],
+      "24223": [],
+      "23800": [],
+      "23801": [],
+      "23806": []
+    },
+    "recv": {
+      "1199": [
+        {
+          "name": "time",
+          "type": "uint32"
+        }
+      ],
+      "10300": [],
+      "10301": [
+        {
+          "type": "uint32",
+          "name": "rid"
+        },
+        {
+          "type": "string",
+          "name": "srv_id"
+        },
+        {
+          "type": "string",
+          "name": "name"
+        },
+        {
+          "type": "uint16",
+          "name": "lev"
+        },
+        {
+          "type": "uint8",
+          "name": "is_vip"
+        },
+        {
+          "type": "uint16",
+          "name": "vip_lev"
+        },
+        {
+          "type": "uint32",
+          "name": "vip_exp"
+        },
+        {
+          "type": "uint8",
+          "name": "is_show_vip"
+        },
+        {
+          "type": "uint8",
+          "name": "sex"
+        },
+        {
+          "type": "uint16",
+          "name": "career"
+        },
+        {
+          "type": "uint32",
+          "name": "face_id"
+        },
+        {
+          "type": "uint8",
+          "name": "event"
+        },
+        {
+          "type": "uint32",
+          "name": "gid"
+        },
+        {
+          "type": "string",
+          "name": "gsrv_id"
+        },
+        {
+          "type": "uint8",
+          "name": "position"
+        },
+        {
+          "type": "string",
+          "name": "gname"
+        },
+        {
+          "type": "string",
+          "name": "signature"
+        },
+        {
+          "type": "uint32",
+          "name": "exp_max"
+        },
+        {
+          "type": "uint32",
+          "name": "exp_total_nextlev"
+        },
+        {
+          "name": "buffs",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint32",
+              "name": "bid"
+            },
+            {
+              "type": "uint32",
+              "name": "duration"
+            },
+            {
+              "type": "uint8",
+              "name": "count"
+            },
+            {
+              "name": "effect",
+              "type": "array",
+              "fields": [
+                {
+                  "type": "uint8",
+                  "name": "key"
+                },
+                {
+                  "type": "uint32",
+                  "name": "val"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "uint32",
+          "name": "reg_time"
+        },
+        {
+          "type": "uint16",
+          "name": "guild_lev"
+        },
+        {
+          "type": "uint32",
+          "name": "power"
+        },
+        {
+          "type": "uint8",
+          "name": "is_first_rename"
+        },
+        {
+          "type": "uint32",
+          "name": "avatar_base_id"
+        },
+        {
+          "type": "uint32",
+          "name": "guild_quit_time"
+        },
+        {
+          "type": "uint32",
+          "name": "look_id"
+        },
+        {
+          "type": "uint32",
+          "name": "max_power"
+        },
+        {
+          "type": "uint8",
+          "name": "auto_pk"
+        },
+        {
+          "type": "uint32",
+          "name": "fans_num"
+        },
+        {
+          "type": "uint32",
+          "name": "arena_elite_lev"
+        },
+        {
+          "type": "uint32",
+          "name": "city_id"
+        },
+        {
+          "type": "uint8",
+          "name": "room_bbs_set"
+        },
+        {
+          "type": "uint32",
+          "name": "backdrop_id"
+        },
+        {
+          "type": "uint8",
+          "name": "is_open_home"
+        },
+        {
+          "type": "uint16",
+          "name": "sprite_lev"
+        },
+        {
+          "name": "sprites",
+          "type": "array",
+          "fields": [
+            {
+              "type": "uint8",
+              "name": "pos"
+            },
+            {
+              "type": "uint32",
+              "name": "item_bid"
+            }
+          ]
+        },
+        {
+          "type": "string",
+          "name": "face_file"
+        },
+        {
+          "type": "uint32",
+          "name": "face_update_time"
+        },
+        {
+          "type": "uint32",
+          "name": "helper_base_id"
+        }
+      ],
+      "10302": [
+        {
+          "type": "uint16",
+          "name": "lev"
+        },
+        {
+          "type": "uint32",
+          "name": "exp"
+        },
+        {
+          "type": "uint32",
+          "name": "gold"
+        },
+        {
+          "type": "uint32",
+          "name": "gold_acc"
+        },
+        {
+          "type": "uint32",
+          "name": "coin"
+        },
+        {
+          "type": "uint32",
+          "name": "red_gold"
+        },
+        {
+          "type": "uint32",
+          "name": "energy"
+        },
+        {
+          "type": "uint32",
+          "name": "energy_max"
+        },
+        {
+          "type": "uint32",
+          "name": "arena_cent"
+        },
+        {
+          "type": "uint16",
+          "name": "activity"
+        },
+        {
+          "type": "uint32",
+          "name": "guild"
+        },
+        {
+          "type": "uint32",
+          "name": "hero_soul"
+        },
+        {
+          "type": "uint32",
+          "name": "friend_point"
+        },
+        {
+          "type": "uint32",
+          "name": "boss_point"
+        },
+        {
+          "type": "uint32",
+          "name": "silver_coin"
+        },
+        {
+          "type": "uint32",
+          "name": "star_hun"
+        },
+        {
+          "type": "uint32",
+          "name": "star_point"
+        },
+        {
+          "type": "uint32",
+          "name": "arena_guesscent"
+        },
+        {
+          "type": "uint32",
+          "name": "sky_coin"
+        },
+        {
+          "type": "uint32",
+          "name": "hero_exp"
+        },
+        {
+          "type": "uint32",
+          "name": "recruit_hero"
+        },
+        {
+          "type": "uint32",
+          "name": "recruithigh_hero"
+        },
+        {
+          "type": "uint32",
+          "name": "expedition_medal"
+        },
+        {
+          "type": "uint32",
+          "name": "elite_coin"
+        },
+        {
+          "type": "uint32",
+          "name": "holy_eqm_coin"
+        },
+        {
+          "type": "uint32",
+          "name": "skin_debris"
+        },
+        {
+          "type": "uint32",
+          "name": "cluster_coin"
+        },
+        {
+          "type": "uint32",
+          "name": "home_coin"
+        },
+        {
+          "type": "uint32",
+          "name": "hallow_refine"
+        },
+        {
+          "type": "uint32",
+          "name": "cluster_guess_cent"
+        },
+        {
+          "type": "uint32",
+          "name": "feather_exchange"
+        },
+        {
+          "type": "uint32",
+          "name": "brave_symbol"
+        },
+        {
+          "type": "uint32",
+          "name": "peak_guess_cent"
+        },
+        {
+          "type": "uint32",
+          "name": "acc_recruit_hero"
+        },
+        {
+          "type": "uint32",
+          "name": "predict_point"
+        },
+        {
+          "type": "uint32",
+          "name": "favor_tool"
+        },
+        {
+          "type": "uint32",
+          "name": "favor_times_tool"
+        },
+        {
+          "type": "uint32",
+          "name": "play_video_tool"
+        },
+        {
+          "type": "uint32",
+          "name": "play_point"
+        },
+        {
+          "type": "uint32",
+          "name": "max_play_point"
+        },
+        {
+          "type": "uint16",
+          "name": "fj_activity"
+        },
+        {
+          "type": "uint32",
+          "name": "secret_coin"
+        },
+        {
+          "type": "uint32",
+          "name": "fish_coin"
+        },
+        {
+          "type": "uint32",
+          "name": "sea_coin"
+        }
+      ],
+      "10305": [
+        {
+          "name": "assets",
+          "type": "array",
+          "fields": [
+            {
+              "name": "label",
+              "type": "uint8"
+            },
+            {
+              "name": "val",
+              "type": "uint32"
+            }
+          ]
+        }
+      ],
+      "10500": [
+        {
+          "name": "volume",
+          "type": "uint32"
+        },
+        {
+          "name": "open_times",
+          "type": "uint8"
+        },
+        {
+          "name": "item_list",
+          "type": "array",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint32"
+            },
+            {
+              "name": "base_id",
+              "type": "uint32"
+            },
+            {
+              "name": "bind",
+              "type": "uint8"
+            },
+            {
+              "name": "quantity",
+              "type": "uint32"
+            },
+            {
+              "name": "pos",
+              "type": "uint16"
+            },
+            {
+              "name": "expire_type",
+              "type": "uint8"
+            },
+            {
+              "name": "expire_time",
+              "type": "uint32"
+            },
+            {
+              "name": "main_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "enchant",
+              "type": "uint32"
+            },
+            {
+              "name": "attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "extra_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "score",
+              "type": "uint32"
+            },
+            {
+              "name": "all_score",
+              "type": "uint32"
+            },
+            {
+              "name": "extra",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "extra_k",
+                  "type": "uint32"
+                },
+                {
+                  "name": "extra_v",
+                  "type": "uint32"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "10504": [
+        {
+          "name": "item_list",
+          "type": "array",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint32"
+            },
+            {
+              "name": "base_id",
+              "type": "uint32"
+            },
+            {
+              "name": "bind",
+              "type": "uint8"
+            },
+            {
+              "name": "quantity",
+              "type": "uint32"
+            },
+            {
+              "name": "pos",
+              "type": "uint16"
+            },
+            {
+              "name": "expire_type",
+              "type": "uint8"
+            },
+            {
+              "name": "expire_time",
+              "type": "uint32"
+            },
+            {
+              "name": "main_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "enchant",
+              "type": "uint32"
+            },
+            {
+              "name": "attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "extra_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "score",
+              "type": "uint32"
+            },
+            {
+              "name": "all_score",
+              "type": "uint32"
+            },
+            {
+              "name": "extra",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "extra_k",
+                  "type": "uint32"
+                },
+                {
+                  "name": "extra_v",
+                  "type": "uint32"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "10510": [
+        {
+          "name": "item_list",
+          "type": "array",
+          "fields": [
+            {
+              "name": "storage",
+              "type": "uint8"
+            },
+            {
+              "name": "id",
+              "type": "uint32"
+            },
+            {
+              "name": "base_id",
+              "type": "uint32"
+            },
+            {
+              "name": "bind",
+              "type": "uint8"
+            },
+            {
+              "name": "quantity",
+              "type": "uint32"
+            },
+            {
+              "name": "pos",
+              "type": "uint16"
+            },
+            {
+              "name": "expire_type",
+              "type": "uint8"
+            },
+            {
+              "name": "expire_time",
+              "type": "uint32"
+            },
+            {
+              "name": "main_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "enchant",
+              "type": "uint32"
+            },
+            {
+              "name": "attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "extra_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "score",
+              "type": "uint32"
+            },
+            {
+              "name": "all_score",
+              "type": "uint32"
+            },
+            {
+              "name": "extra",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "extra_k",
+                  "type": "uint32"
+                },
+                {
+                  "name": "extra_v",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "gemstones",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "lev",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "holy_eqm_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "pos",
+                  "type": "uint8"
+                },
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "10511": [
+        {
+          "name": "item_list",
+          "type": "array",
+          "fields": [
+            {
+              "name": "storage",
+              "type": "uint8"
+            },
+            {
+              "name": "id",
+              "type": "uint32"
+            },
+            {
+              "name": "pos",
+              "type": "uint16"
+            }
+          ]
+        }
+      ],
+      "10512": [
+        {
+          "name": "item_list",
+          "type": "array",
+          "fields": [
+            {
+              "name": "storage",
+              "type": "uint8"
+            },
+            {
+              "name": "id",
+              "type": "uint32"
+            },
+            {
+              "name": "base_id",
+              "type": "uint32"
+            },
+            {
+              "name": "bind",
+              "type": "uint8"
+            },
+            {
+              "name": "quantity",
+              "type": "uint32"
+            },
+            {
+              "name": "pos",
+              "type": "uint16"
+            },
+            {
+              "name": "expire_type",
+              "type": "uint8"
+            },
+            {
+              "name": "expire_time",
+              "type": "uint32"
+            },
+            {
+              "name": "main_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "enchant",
+              "type": "uint32"
+            },
+            {
+              "name": "attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "extra_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "score",
+              "type": "uint32"
+            },
+            {
+              "name": "all_score",
+              "type": "uint32"
+            },
+            {
+              "name": "extra",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "extra_k",
+                  "type": "uint32"
+                },
+                {
+                  "name": "extra_v",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "gemstones",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "lev",
+                  "type": "uint32"
+                }
+              ]
+            },
+            {
+              "name": "holy_eqm_attr",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "pos",
+                  "type": "uint8"
+                },
+                {
+                  "name": "attr_id",
+                  "type": "uint32"
+                },
+                {
+                  "name": "attr_val",
+                  "type": "uint32"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "21300": [
+        {
+          "name": "fid",
+          "type": "uint32"
+        },
+        {
+          "name": "max_id",
+          "type": "uint32"
+        },
+        {
+          "name": "count",
+          "type": "uint32"
+        },
+        {
+          "name": "buy_count",
+          "type": "uint16"
+        },
+        {
+          "name": "info",
+          "type": "array",
+          "fields": [
+            {
+              "name": "boss_id",
+              "type": "uint32"
+            },
+            {
+              "name": "hp",
+              "type": "uint32"
+            }
+          ]
+        },
+        {
+          "name": "combat_info",
+          "type": "array",
+          "fields": [
+            {
+              "name": "boss_id",
+              "type": "uint32"
+            },
+            {
+              "name": "dps",
+              "type": "uint32"
+            }
+          ]
+        },
+        {
+          "name": "buff_lev",
+          "type": "uint16"
+        },
+        {
+          "name": "buff_end_time",
+          "type": "uint32"
+        },
+        {
+          "name": "ref_time",
+          "type": "uint32"
+        },
+        {
+          "name": "worship",
+          "type": "uint32"
+        },
+        {
+          "name": "coldtime",
+          "type": "uint32"
+        }
+      ],
+      "21305": [
+        {
+          "name": "code",
+          "type": "uint8"
+        },
+        {
+          "name": "msg",
+          "type": "string"
+        }
+      ],
+      "21312": [
+        {
+          "name": "code",
+          "type": "uint8"
+        },
+        {
+          "name": "msg",
+          "type": "string"
+        },
+        {
+          "name": "count",
+          "type": "uint16"
+        },
+        {
+          "name": "buy_count",
+          "type": "uint16"
+        },
+        {
+          "name": "type",
+          "type": "uint8"
+        }
+      ],
+      "24220": [
+        {
+          "name": "result",
+          "type": "uint8"
+        },
+        {
+          "name": "end_time",
+          "type": "uint32"
+        },
+        {
+          "name": "status",
+          "type": "uint8"
+        },
+        {
+          "name": "guild_war_box",
+          "type": "array",
+          "fields": [
+            {
+              "name": "order",
+              "type": "uint16"
+            },
+            {
+              "name": "rid",
+              "type": "uint32"
+            },
+            {
+              "name": "sid",
+              "type": "string"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "name": "item_id",
+              "type": "uint32"
+            },
+            {
+              "name": "item_num",
+              "type": "uint32"
+            }
+          ]
+        }
+      ],
+      "24221": [
+        {
+          "name": "result",
+          "type": "uint8"
+        },
+        {
+          "name": "msg",
+          "type": "string"
+        }
+      ],
+      "24223": [
+        {
+          "name": "order",
+          "type": "uint16"
+        },
+        {
+          "name": "rid",
+          "type": "uint32"
+        },
+        {
+          "name": "sid",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "item_id",
+          "type": "uint32"
+        },
+        {
+          "name": "item_num",
+          "type": "uint32"
+        }
+      ],
+      "23800": [
+        {
+          "name": "order_list",
+          "type": "array",
+          "fields": [
+            {
+              "name": "order_id",
+              "type": "uint32"
+            },
+            {
+              "name": "order_bid",
+              "type": "uint32"
+            },
+            {
+              "name": "status",
+              "type": "uint8"
+            },
+            {
+              "name": "end_time",
+              "type": "uint32"
+            },
+            {
+              "name": "assign_ids",
+              "type": "array",
+              "fields": [
+                {
+                  "name": "partner_id",
+                  "type": "uint32"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "free_times",
+          "type": "uint8"
+        },
+        {
+          "name": "coin_times",
+          "type": "uint32"
+        }
+      ],
+      "23801": [
+        {
+          "name": "order_id",
+          "type": "uint32"
+        },
+        {
+          "name": "order_bid",
+          "type": "uint32"
+        },
+        {
+          "name": "status",
+          "type": "uint8"
+        },
+        {
+          "name": "end_time",
+          "type": "uint32"
+        },
+        {
+          "name": "assign_ids",
+          "type": "array",
+          "fields": [
+            {
+              "name": "partner_id",
+              "type": "uint32"
+            }
+          ]
+        }
+      ],
+      "23806": [
+        {
+          "name": "flag",
+          "type": "uint8"
+        },
+        {
+          "name": "msg",
+          "type": "string"
+        },
+        {
+          "name": "order_list",
+          "type": "array",
+          "fields": [
+            {
+              "name": "order_id",
+              "type": "uint32"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "bot/task_runner.py": "9A8244C71A5A51073EFBFB989D420BEE6D66648A2A5C0D403A7497454A29D274",
+    "bot/task_feature.py": "38FFE4500BA3282BAC5BF934FFFD8F20AA0345082B9E71C704B2B9816FDD94BF",
+    "bot/task_config.py": "F788AFAB2FE248F4867B3B10049E1125B4003AC517EAFC283612F5F0C8835FA6",
+    "bot/task_params.json": "635F586680F9C82688799E64F807DC4A50D89615AA34624C1C32D4019ECA4601",
+    "bot/guildbox_runtime.py": "E0976C7EBD35C2087C747074F90316228453E099227E689310DDB58107CC87F4",
+    "bot/guildboss_runtime.py": "D4AE3AEF45F058D9A55E430F6C11D6DB98271522B9D1D369F31167EBBC59163A",
+    "bot/unattended_runtime.py": "71D937ED8F7E844ACF127B2497DC68D5FD14A44B0CA1E21F9A56391A9B9C2C88",
+    "bot/daily_runtime.py": "F9133FAECCFA61C9B4433ABA30DCE62FD2547C3009F0406DA3C4C1F21DA8CD36",
+    "bot/dispatch_cfg.json": "FAD7872B1871155E37D7383C94F8228131D763460D54C8D6E506ABE9D0DB234E",
+    "bot/guildwar_runtime.py": "41B12933541B37904340CD76DFA2550171A4B7408552034767434490CA4B47E0",
+    "bot/daily_rewards_runtime.py": "C19DCFAC6BAE95B68EF148EE3DA7F9BEEC963C15B26F443C8E00667DBF76B91E",
+    "bot/query_runtime.py": "715153410A81AC9DE5190D7BAC3A4425CB26DF18EE30B98ACF293C1991715FF8",
+    "bot/dispatch_runtime.py": "B01F17BC5BFB7135E14120ED50212F147882808DA6549CC2EBF84E7C16ED523C",
+    "bot/spending.py": "B8C8C9D5C2944D10D9B6277713E75B46B2D9B3887821AC4E035AB0A5F3E3FCCE",
+    "bot/protos.json": "8B4CE6BB20E76C304EA2056C3CDFC449DD0F8FB8A1D92EFD52C1EB02B89059D8",
+    "bot/parse_proto_mate.py": "D2504B6C44B89A56976500832415CAA84529F5BCE873D8BE45678D6219418155",
+    "src_lua/sys/net/proto_mate.lua": "CA25D5BB088AC03F7A5C01F6DFAA976E114FC74161CEFB4E93FF8D6A52BDA139",
+    "src_lua/config/guild_dun_data.lua": "5E7B17D27DE46490BC495C5C173C6A6642540274E97436F30D7FE9132CF79245",
+    "src_lua/config/guild_shipping_data.lua": "FE096088EB748C4C86D5813D5B246C64511649250B073B77FEE979CD11BAD8BA",
+    "src_lua/config/shipping_data.lua": "F575FE46AC0EC648EE2606409A12852FDC0FCFC29CA071B64FFCA673ED93F85E",
+    "src_lua/config/guild_war_data.lua": "BBD230124FEF7EDD283BF81A5B4DB0D1D052EA89558571D88AF3199F6D2BAB88",
+    "src_lua/config/item_data.lua": "C37A9ADD58366A9BCB72CB5DF6FA8FBBA258344C43519CD8BD629BC63EDCC870",
+    "hotfix_lua/config/item_data.lua": "C37A9ADD58366A9BCB72CB5DF6FA8FBBA258344C43519CD8BD629BC63EDCC870",
+    "src_lua/game/mall/mall_model.lua": "71FFAD1483B1DD79A6415314AE5451BE5CFB02A48F9FAC3EA36CB1875FA05AA5",
+    "src_lua/game/guildboss/guildboss_controller.lua": "26BC25D917B7EB6BD896931DBE29B7A676CC64CEAE24EE4ED5695CCE7BFE84DC",
+    "src_lua/game/guildboss/guildboss_model.lua": "EB79577A8605D21CAF8C9EC69D709DACC9988A97BDA671D38D0461CD5EB08412",
+    "src_lua/game/guildboss/view/guildboss_main_window.lua": "FA99213775CD0D737121BEBBCDF18057745500949BA35B01B711B17BF7D6B456",
+    "src_lua/game/guildwar/guildwar_controller.lua": "308A695D5DA2FD5252589C1562C0857C79C89AC8E5519AC3AF6543CEACA30ADE",
+    "src_lua/game/guildwar/guildwar_model.lua": "207EB49B7E2D14DB0217CD271EFABB538FE4D9DC515AD338C5931F8C94AD8C74",
+    "src_lua/game/guildwar/guildwar_box_vo.lua": "5E149A93E63B048A9B86D6EDB3E66A5DF1EDE2B3B8A3364BF9A0C20755CA97BB",
+    "src_lua/game/guildvoyage/guildvoyage_controller.lua": "574F5A3A2F10A238A98EF0F6ACDCCEF983F74C6BE1F115DE4CE820B03F8D06DE",
+    "src_lua/game/guildvoyage/guildvoyage_model.lua": "DBCB9A8AB85CB8B575BE40C70D5754B6087A9E2549703544E4B8CB4BE1BCAA11"
+  }
+}

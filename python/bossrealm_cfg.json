@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "joinLevel": 120,
+  "freeCount": 2,
+  "battleType": 111,
+  "realms": {
+    "1": {
+      "id": 1,
+      "name": "物理秘境",
+      "group": 1,
+      "openDays": [
+        1,
+        2
+      ],
+      "boss": 88801,
+      "power": 3000000,
+      "killReward": [
+        [
+          1,
+          1000000
+        ],
+        [
+          3,
+          500
+        ]
+      ]
+    },
+    "2": {
+      "id": 2,
+      "name": "異能秘境",
+      "group": 2,
+      "openDays": [
+        3,
+        4
+      ],
+      "boss": 88802,
+      "power": 4500000,
+      "killReward": [
+        [
+          1,
+          1000000
+        ],
+        [
+          3,
+          1000
+        ]
+      ]
+    },
+    "3": {
+      "id": 3,
+      "name": "均衡秘境",
+      "group": 3,
+      "openDays": [
+        5,
+        6,
+        7
+      ],
+      "boss": 88803,
+      "power": 6000000,
+      "killReward": [
+        [
+          1,
+          2000000
+        ],
+        [
+          3,
+          1000
+        ]
+      ]
+    }
+  },
+  "sourceHashes": {
+    "hotfix_lua/config/boss_secret_realm_data.lua": "64b48222e1ba310a62d2fea4ef61795cb69e24e744e75e390f7bcf9c4bdff5bc",
+    "decompiled/hot_proto_mate.lua": "7cf7f927ce1bdbb91fc788784e091f38c84cfd71dd645015bd4467813f6fd45e"
+  }
+}

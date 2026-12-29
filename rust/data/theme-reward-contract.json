@@ -1,0 +1,5524 @@
+{
+  "schema": 1,
+  "syntheticOnly": true,
+  "accountDataIncluded": false,
+  "nativeFixtures": {
+    "role": {
+      "rid": 7,
+      "srv_id": "ns_300",
+      "name": "Fixture",
+      "lev": 90,
+      "is_vip": 0,
+      "vip_lev": 0,
+      "vip_exp": 0,
+      "is_show_vip": 0,
+      "sex": 0,
+      "career": 0,
+      "face_id": 0,
+      "event": 0,
+      "gid": 0,
+      "gsrv_id": "",
+      "position": 0,
+      "gname": "",
+      "signature": "",
+      "exp_max": 0,
+      "exp_total_nextlev": 0,
+      "buffs": [],
+      "reg_time": 0,
+      "guild_lev": 0,
+      "power": 0,
+      "is_first_rename": 0,
+      "avatar_base_id": 0,
+      "guild_quit_time": 0,
+      "look_id": 0,
+      "max_power": 0,
+      "auto_pk": 0,
+      "fans_num": 0,
+      "arena_elite_lev": 0,
+      "city_id": 0,
+      "room_bbs_set": 0,
+      "backdrop_id": 0,
+      "is_open_home": 0,
+      "sprite_lev": 0,
+      "sprites": [],
+      "face_file": "",
+      "face_update_time": 0,
+      "helper_base_id": 0
+    },
+    "values": {
+      "16601": {
+        "holiday_list": [
+          {
+            "camp_id": 101,
+            "bid": 997013,
+            "title": "Fixture Theme",
+            "title2": "",
+            "ico": "",
+            "type_ico": 0,
+            "top_banner": "",
+            "rule_str": "",
+            "time_str": "",
+            "bottom_alert": "",
+            "aim_title": "",
+            "panel_type": 0,
+            "channel_ban": "",
+            "sort_val": 0,
+            "reward_title": "",
+            "remain_sec": 3600,
+            "cli_type": 630,
+            "cli_type_name": ""
+          }
+        ]
+      },
+      "30400": {
+        "end_time": 1793625477
+      },
+      "30401": {
+        "partner_star": 6,
+        "award_list": [
+          {
+            "star": 5,
+            "free_itemid": 1,
+            "free_num": 100,
+            "free_state": 1,
+            "own_award_list": [
+              {
+                "own_itemid": 3,
+                "own_num": 5
+              }
+            ],
+            "chagerid": 3,
+            "buy_state": 1,
+            "buy_times": 0,
+            "limit_buy": 1
+          },
+          {
+            "star": 6,
+            "free_itemid": 1,
+            "free_num": 100,
+            "free_state": 0,
+            "own_award_list": [
+              {
+                "own_itemid": 3,
+                "own_num": 5
+              }
+            ],
+            "chagerid": 3,
+            "buy_state": 1,
+            "buy_times": 0,
+            "limit_buy": 1
+          }
+        ]
+      },
+      "30416": {
+        "gift_list": [
+          {
+            "id": 0,
+            "limit": 1,
+            "cnt": 0,
+            "price": 0,
+            "rewards": [
+              {
+                "item_id": 1,
+                "num": 50
+              }
+            ],
+            "name": "Fixture Free Gift"
+          },
+          {
+            "id": 3,
+            "limit": 1,
+            "cnt": 0,
+            "price": 7,
+            "rewards": [
+              {
+                "item_id": 1,
+                "num": 50
+              }
+            ],
+            "name": "Fixture Paid Gift"
+          }
+        ]
+      },
+      "30402": {
+        "code": 1,
+        "msg": ""
+      },
+      "30417": {
+        "code": 1,
+        "msg": ""
+      }
+    },
+    "replies": {
+      "16601": {
+        "value": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "hex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+      },
+      "30400": {
+        "value": {
+          "end_time": 1793625477
+        },
+        "hex": "6ae88d85"
+      },
+      "30401": {
+        "value": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "hex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+      },
+      "30416": {
+        "value": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "hex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+      },
+      "30402": {
+        "value": {
+          "code": 1,
+          "msg": ""
+        },
+        "hex": "010000"
+      },
+      "30417": {
+        "value": {
+          "code": 1,
+          "msg": ""
+        },
+        "hex": "010000"
+      }
+    },
+    "adaptations": [
+      "Exact fresh native catalog group/campaign and expiry preflight before each permit.",
+      "30417 requires absent native charge configuration as well as explicit zero price.",
+      "Ambiguous multiple eligible free gifts are deferred; the wire has no gift id.",
+      "Full premium/star/gift after equality, persistent receipts and unknown restart fences."
+    ]
+  },
+  "originalPythonBaselines": [
+    {
+      "name": "star-and-gift",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "0305",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 1,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000101000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "claimRecords": 2
+    },
+    {
+      "name": "two-stars",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064010001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "0305",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064010001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 6
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "0306",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064020001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 1,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000101000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        }
+      ],
+      "ok": true,
+      "done": 3,
+      "claimRecords": 3
+    },
+    {
+      "name": "preview",
+      "options": {
+        "dry_run": true
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "claimRecords": 0
+    },
+    {
+      "name": "no-themes",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": []
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": []
+          },
+          "requestHex": "",
+          "replyHex": "0000"
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "claimRecords": 0
+    },
+    {
+      "name": "expired",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 0
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 0
+          },
+          "requestHex": "03",
+          "replyHex": "00000000"
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "claimRecords": 0
+    },
+    {
+      "name": "wrong-catalog",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 1,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 1,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "00010000006500000001000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "claimRecords": 0
+    },
+    {
+      "name": "paid-only",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0001000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "claimRecords": 0
+    },
+    {
+      "name": "gift-used",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 1,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 1,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000101000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        }
+      ],
+      "ok": true,
+      "done": 0,
+      "claimRecords": 0
+    },
+    {
+      "name": "positive-free-id",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 1,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 1,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000010100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 1,
+                "limit": 1,
+                "cnt": 1,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000010101000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "claimRecords": 1
+    },
+    {
+      "name": "known-charge-zero",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0001000000030100000000000001000000010000003200114669787475726520467265652047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 1,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0001000000030101000000000001000000010000003200114669787475726520467265652047696674"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "claimRecords": 1
+    },
+    {
+      "name": "multiple-free",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            },
+            {
+              "id": 1,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              },
+              {
+                "id": 1,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0003000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674000000010100000000000001000000010000003200114669787475726520467265652047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 1,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              },
+              {
+                "id": 1,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0003000000000101000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674000000010100000000000001000000010000003200114669787475726520467265652047696674"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        }
+      ],
+      "ok": true,
+      "done": 1,
+      "claimRecords": 1
+    },
+    {
+      "name": "star-rejected",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 5
+          },
+          "reply": {
+            "code": 0,
+            "msg": ""
+          },
+          "requestHex": "0305",
+          "replyHex": "000000"
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "claimRecords": 1
+    },
+    {
+      "name": "gift-rejected",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 0,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "000000"
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "claimRecords": 1
+    },
+    {
+      "name": "star-eof",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 5
+          },
+          "reply": null,
+          "requestHex": "0305"
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "claimRecords": 1
+    },
+    {
+      "name": "gift-eof",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": null,
+          "requestHex": "03"
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "claimRecords": 1
+    },
+    {
+      "name": "wrong-period",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "0305",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625577
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88de9"
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "claimRecords": 1
+    },
+    {
+      "name": "other-premium-change",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "0305",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 1,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010101000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 1,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000101000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        }
+      ],
+      "ok": true,
+      "done": 2,
+      "claimRecords": 2
+    },
+    {
+      "name": "gift-no-progress",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "claimRecords": 1
+    },
+    {
+      "name": "gift-two-increment",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 2,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 0,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 0,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064000001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 0,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000100000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        },
+        {
+          "command": 30417,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "03",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30416,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "gift_list": [
+              {
+                "id": 0,
+                "limit": 1,
+                "cnt": 2,
+                "price": 0,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Free Gift"
+              },
+              {
+                "id": 3,
+                "limit": 1,
+                "cnt": 0,
+                "price": 7,
+                "rewards": [
+                  {
+                    "item_id": 1,
+                    "num": 50
+                  }
+                ],
+                "name": "Fixture Paid Gift"
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "0002000000000102000000000001000000010000003200114669787475726520467265652047696674000000030100000000070001000000010000003200114669787475726520506169642047696674"
+        }
+      ],
+      "ok": false,
+      "done": 0,
+      "claimRecords": 1
+    },
+    {
+      "name": "partial-second-star",
+      "options": {
+        "dry_run": false
+      },
+      "before": {
+        "16601": {
+          "holiday_list": [
+            {
+              "camp_id": 101,
+              "bid": 997013,
+              "title": "Fixture Theme",
+              "title2": "",
+              "ico": "",
+              "type_ico": 0,
+              "top_banner": "",
+              "rule_str": "",
+              "time_str": "",
+              "bottom_alert": "",
+              "aim_title": "",
+              "panel_type": 0,
+              "channel_ban": "",
+              "sort_val": 0,
+              "reward_title": "",
+              "remain_sec": 3600,
+              "cli_type": 630,
+              "cli_type_name": ""
+            }
+          ]
+        },
+        "30400": {
+          "end_time": 1793625477
+        },
+        "30401": {
+          "partner_star": 6,
+          "award_list": [
+            {
+              "star": 5,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            },
+            {
+              "star": 6,
+              "free_itemid": 1,
+              "free_num": 100,
+              "free_state": 1,
+              "own_award_list": [
+                {
+                  "own_itemid": 3,
+                  "own_num": 5
+                }
+              ],
+              "chagerid": 3,
+              "buy_state": 1,
+              "buy_times": 0,
+              "limit_buy": 1
+            }
+          ]
+        },
+        "30416": {
+          "gift_list": [
+            {
+              "id": 0,
+              "limit": 1,
+              "cnt": 0,
+              "price": 0,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Free Gift"
+            },
+            {
+              "id": 3,
+              "limit": 1,
+              "cnt": 0,
+              "price": 7,
+              "rewards": [
+                {
+                  "item_id": 1,
+                  "num": 50
+                }
+              ],
+              "name": "Fixture Paid Gift"
+            }
+          ]
+        },
+        "30402": {
+          "code": 1,
+          "msg": ""
+        },
+        "30417": {
+          "code": 1,
+          "msg": ""
+        }
+      },
+      "transcript": [
+        {
+          "command": 16601,
+          "values": {},
+          "reply": {
+            "holiday_list": [
+              {
+                "camp_id": 101,
+                "bid": 997013,
+                "title": "Fixture Theme",
+                "title2": "",
+                "ico": "",
+                "type_ico": 0,
+                "top_banner": "",
+                "rule_str": "",
+                "time_str": "",
+                "bottom_alert": "",
+                "aim_title": "",
+                "panel_type": 0,
+                "channel_ban": "",
+                "sort_val": 0,
+                "reward_title": "",
+                "remain_sec": 3600,
+                "cli_type": 630,
+                "cli_type_name": ""
+              }
+            ]
+          },
+          "requestHex": "",
+          "replyHex": "000100000065000f3695000d46697874757265205468656d6500000000000000000000000000000000000000000000000e10000002760000"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064010001000000030000000500000003000000010001000000060000000100000064010001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 5
+          },
+          "reply": {
+            "code": 1,
+            "msg": ""
+          },
+          "requestHex": "0305",
+          "replyHex": "010000"
+        },
+        {
+          "command": 30401,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "partner_star": 6,
+            "award_list": [
+              {
+                "star": 5,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 2,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              },
+              {
+                "star": 6,
+                "free_itemid": 1,
+                "free_num": 100,
+                "free_state": 1,
+                "own_award_list": [
+                  {
+                    "own_itemid": 3,
+                    "own_num": 5
+                  }
+                ],
+                "chagerid": 3,
+                "buy_state": 1,
+                "buy_times": 0,
+                "limit_buy": 1
+              }
+            ]
+          },
+          "requestHex": "03",
+          "replyHex": "060002000000050000000100000064020001000000030000000500000003000000010001000000060000000100000064010001000000030000000500000003000000010001"
+        },
+        {
+          "command": 30400,
+          "values": {
+            "group_id": 3
+          },
+          "reply": {
+            "end_time": 1793625477
+          },
+          "requestHex": "03",
+          "replyHex": "6ae88d85"
+        },
+        {
+          "command": 30402,
+          "values": {
+            "group_id": 3,
+            "star": 6
+          },
+          "reply": null,
+          "requestHex": "0306"
+        }
+      ],
+      "ok": false,
+      "done": 1,
+      "claimRecords": 2
+    }
+  ],
+  "sources": {
+    "bot/activity_rewards.py": "6aec13629f0a9825c2b8bcf28480cd17b15ddba05338deb13304544ea9798728",
+    "bot/test_activity_rewards.py": "eac2ef410ff72fe8a06d13a57e5e3f766bba8760f451953df5af51bd214289ad",
+    "bot/task_runner.py": "0fc49ffd0051134684491572352bda96378928d0eba4de7c9155921341360cf0",
+    "bot/protos.json": "8b4ce6bb20e76c304ea2056c3cdfc449dd0f8fb8a1d92efd52c1eb02b89059d8",
+    "src_lua/game/actionthemesummon/action_ts_controller.lua": "558013302b82e5b1d6e67020169721def51a5be1235201a6b52bc12a938c2d15",
+    "src_lua/game/actionthemesummon/action_ts_model.lua": "905ca5ab081d67f65874e050d58d07d728eb3d945a7fe2ba0e7cd5e68b18d671",
+    "src_lua/game/actionthemesummon/view/action_ts_starup_window.lua": "6158bae046833c9b1bf66dc249733dcb48bef2cff9a2b24da55715f6ac9b8a72",
+    "src_lua/game/actionthemesummon/view/action_ts_gift_window.lua": "d3978b03e5ae9a262d9335bf44d176c6e415cc72675783ae461461b5013ff06f"
+  }
+}

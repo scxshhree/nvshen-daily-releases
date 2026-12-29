@@ -1,0 +1,6640 @@
+[
+  {
+    "name": "defaults",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": true,
+    "normalized": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    }
+  },
+  {
+    "name": "old-schema-in-memory-fill",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": true,
+    "normalized": {
+      "schema": 1,
+      "concurrency": 12,
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": true,
+        "unlimited": true
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0,
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true
+      },
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      }
+    }
+  },
+  {
+    "name": "monitor.adaptive-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": "invalid",
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "monitor.max_interval_min-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": "invalid"
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "daily.enabled-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": "invalid",
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "daily.time-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": 99,
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "daily.catch_up-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": "invalid",
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "daily.retry_min-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": "invalid",
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "daily.max_retries-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": "invalid"
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.enabled-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": "invalid",
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.interval_min-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": "invalid",
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.unlimited-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": "invalid",
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.cycle_gold-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": "invalid",
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.day_gold-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": "invalid",
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.max_orders-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": "invalid",
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.max_refresh-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": "invalid",
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.idle_headroom-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": "invalid",
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.diamond_refresh-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": "invalid",
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.idle_enabled-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": "invalid"
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "goldtouch.enabled-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": "invalid",
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "goldtouch.interval_min-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": "invalid"
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "exploration.enabled-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": "invalid",
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "exploration.time-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": 99,
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "exploration.interval_min-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": "invalid",
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "exploration.interstellar-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": "invalid",
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "exploration.labyrinth-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": "invalid",
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "exploration.max_rooms-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": "invalid"
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.enabled-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": "invalid",
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.interval_min-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": "invalid",
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.tiers-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": "invalid",
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.allow_players-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": "invalid",
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.empty_first-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": "invalid",
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.policy-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": 99,
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.sort_by-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": 99,
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.players_first-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": "invalid",
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.optimize_team-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": "invalid",
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.power_percent-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": "invalid",
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.max_power-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": "invalid",
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.min_left_min-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": "invalid",
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.max_left_min-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": "invalid",
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.white_names-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": "invalid",
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.white_rids-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": "invalid",
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.black_names-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": "invalid",
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.black_rids-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": "invalid",
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.assassinate-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": "invalid",
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.target_name-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": 99,
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.target_rid-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": "invalid",
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.cutoff_hours-wrong-type",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": "invalid"
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "concurrency-boundary-0",
+    "input": {
+      "schema": 1,
+      "concurrency": 0,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "concurrency-boundary-13",
+    "input": {
+      "schema": 1,
+      "concurrency": 13,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "schema-boundary-True",
+    "input": {
+      "schema": true,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.max_orders-boundary-101",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 101,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "dispatch.max_refresh-boundary-1001",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 1001,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "daily.time-boundary-24:00",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "24:00",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "daily.time-boundary-２３:５９",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "２３:５９",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "daily.max_retries-boundary-11",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 11
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "exploration.max_rooms-boundary-5001",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 5001
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.tiers-boundary-[1, 1]",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          1,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.tiers-boundary-[]",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.white_rids-boundary-[True]",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [
+          true
+        ],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.black_names-boundary-['same', 'same']",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [
+          "same",
+          "same"
+        ],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.assassinate-boundary-True",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": true,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.players_first-boundary-True",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": true,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.min_left_min-boundary-421",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 421,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.cutoff_hours-boundary-0",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "gem.cutoff_hours-boundary-24.1",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 24.1
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "spending.reserve-boundary-True",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": true,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": false
+  },
+  {
+    "name": "name-only-special-target",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": true,
+        "target_name": "Fixture",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": true,
+    "normalized": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": true,
+        "target_name": "Fixture",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    }
+  },
+  {
+    "name": "player-priority-compatible",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": false,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": true,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": true,
+    "normalized": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": false,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": true,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    }
+  },
+  {
+    "name": "role-specific-profile",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+          "schema": 1,
+          "concurrency": 12,
+          "monitor": {
+            "adaptive": true,
+            "max_interval_min": 30
+          },
+          "spending": {
+            "day_limit": 3000,
+            "reserve": 1000,
+            "categories": {
+              "dispatch": 600,
+              "tower": 20,
+              "guildboss": 20,
+              "labyrinth": 2000,
+              "pass": 400,
+              "merchant": 0,
+              "other": 0,
+              "stargod": 700,
+              "quickbattle": 50
+            }
+          },
+          "daily": {
+            "enabled": true,
+            "time": "00:10",
+            "catch_up": true,
+            "retry_min": 15,
+            "max_retries": 3
+          },
+          "dispatch": {
+            "enabled": true,
+            "interval_min": 15,
+            "unlimited": false,
+            "cycle_gold": 120,
+            "day_gold": 600,
+            "max_orders": 100,
+            "max_refresh": 16,
+            "idle_headroom": 2000,
+            "diamond_refresh": true,
+            "idle_enabled": false
+          },
+          "goldtouch": {
+            "enabled": false,
+            "interval_min": 15
+          },
+          "exploration": {
+            "enabled": true,
+            "time": "01:00",
+            "interval_min": 60,
+            "interstellar": true,
+            "labyrinth": true,
+            "max_rooms": 3000
+          },
+          "gem": {
+            "enabled": true,
+            "interval_min": 5,
+            "tiers": [
+              3,
+              2,
+              1
+            ],
+            "allow_players": true,
+            "empty_first": true,
+            "policy": "prefer_blacklist",
+            "sort_by": "power",
+            "players_first": false,
+            "optimize_team": true,
+            "power_percent": 100,
+            "max_power": 0,
+            "min_left_min": 0,
+            "max_left_min": 420,
+            "white_names": [],
+            "white_rids": [],
+            "black_names": [],
+            "black_rids": [],
+            "assassinate": false,
+            "target_name": "",
+            "target_rid": 0,
+            "cutoff_hours": 7.0
+          }
+        }
+      },
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    },
+    "valid": true,
+    "normalized": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+          "schema": 1,
+          "concurrency": 12,
+          "monitor": {
+            "adaptive": true,
+            "max_interval_min": 30
+          },
+          "spending": {
+            "day_limit": 3000,
+            "reserve": 1000,
+            "categories": {
+              "dispatch": 600,
+              "tower": 20,
+              "guildboss": 20,
+              "labyrinth": 2000,
+              "pass": 400,
+              "merchant": 0,
+              "other": 0,
+              "stargod": 700,
+              "quickbattle": 50
+            }
+          },
+          "daily": {
+            "enabled": true,
+            "time": "00:10",
+            "catch_up": true,
+            "retry_min": 15,
+            "max_retries": 3
+          },
+          "dispatch": {
+            "enabled": true,
+            "interval_min": 15,
+            "unlimited": false,
+            "cycle_gold": 120,
+            "day_gold": 600,
+            "max_orders": 100,
+            "max_refresh": 16,
+            "idle_headroom": 2000,
+            "diamond_refresh": true,
+            "idle_enabled": false
+          },
+          "goldtouch": {
+            "enabled": false,
+            "interval_min": 15
+          },
+          "exploration": {
+            "enabled": true,
+            "time": "01:00",
+            "interval_min": 60,
+            "interstellar": true,
+            "labyrinth": true,
+            "max_rooms": 3000
+          },
+          "gem": {
+            "enabled": true,
+            "interval_min": 5,
+            "tiers": [
+              3,
+              2,
+              1
+            ],
+            "allow_players": true,
+            "empty_first": true,
+            "policy": "prefer_blacklist",
+            "sort_by": "power",
+            "players_first": false,
+            "optimize_team": true,
+            "power_percent": 100,
+            "max_power": 0,
+            "min_left_min": 0,
+            "max_left_min": 420,
+            "white_names": [],
+            "white_rids": [],
+            "black_names": [],
+            "black_rids": [],
+            "assassinate": false,
+            "target_name": "",
+            "target_rid": 0,
+            "cutoff_hours": 7.0
+          }
+        }
+      },
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      }
+    }
+  },
+  {
+    "name": "unknown-top-field",
+    "input": {
+      "schema": 1,
+      "concurrency": 12,
+      "roles": {},
+      "monitor": {
+        "adaptive": true,
+        "max_interval_min": 30
+      },
+      "spending": {
+        "day_limit": 3000,
+        "reserve": 1000,
+        "categories": {
+          "dispatch": 600,
+          "tower": 20,
+          "guildboss": 20,
+          "labyrinth": 2000,
+          "pass": 400,
+          "merchant": 0,
+          "other": 0,
+          "stargod": 700,
+          "quickbattle": 50
+        }
+      },
+      "daily": {
+        "enabled": true,
+        "time": "00:10",
+        "catch_up": true,
+        "retry_min": 15,
+        "max_retries": 3
+      },
+      "dispatch": {
+        "enabled": true,
+        "interval_min": 15,
+        "unlimited": true,
+        "cycle_gold": 120,
+        "day_gold": 600,
+        "max_orders": 100,
+        "max_refresh": 16,
+        "idle_headroom": 2000,
+        "diamond_refresh": true,
+        "idle_enabled": false
+      },
+      "goldtouch": {
+        "enabled": false,
+        "interval_min": 15
+      },
+      "exploration": {
+        "enabled": true,
+        "time": "01:00",
+        "interval_min": 60,
+        "interstellar": true,
+        "labyrinth": true,
+        "max_rooms": 3000
+      },
+      "gem": {
+        "enabled": true,
+        "interval_min": 5,
+        "tiers": [
+          3,
+          2,
+          1
+        ],
+        "allow_players": true,
+        "empty_first": true,
+        "policy": "prefer_blacklist",
+        "sort_by": "power",
+        "players_first": false,
+        "optimize_team": true,
+        "power_percent": 100,
+        "max_power": 0,
+        "min_left_min": 0,
+        "max_left_min": 420,
+        "white_names": [],
+        "white_rids": [],
+        "black_names": [],
+        "black_rids": [],
+        "assassinate": false,
+        "target_name": "",
+        "target_rid": 0,
+        "cutoff_hours": 7.0
+      },
+      "unknown": true
+    },
+    "valid": false
+  }
+]

@@ -1,0 +1,9 @@
+[workspace]
+members = ["crates/nvshen-core", "crates/tauri-plugin-nvshen-keystore", "src-tauri"]
+default-members = ["crates/nvshen-core"]
+resolver = "2"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

@@ -1,0 +1,878 @@
+{
+  "genericPanels": {
+    "1": {
+      "class": "ActionInvestPanel",
+      "source": "src_lua\\game\\action\\view\\action_invest_panel.lua"
+    },
+    "2": {
+      "class": "ActionGiftPanel",
+      "source": "src_lua\\game\\action\\view\\action_gift_panel.lua"
+    },
+    "3": {
+      "class": "ActionAccChargePanel",
+      "source": "src_lua\\game\\action\\view\\action_acc_charge_panel.lua"
+    },
+    "4": {
+      "class": "ActionAccCostPanel",
+      "source": "src_lua\\game\\action\\view\\action_acc_cost_panel.lua"
+    },
+    "5": {
+      "class": "ActionLimitBuyPanel",
+      "source": "src_lua\\game\\action\\view\\action_limit_buy_panel.lua"
+    },
+    "6": {
+      "class": "ActionLimitBossPanel",
+      "source": "src_lua\\game\\action\\view\\action_limit_boss_panel.lua"
+    },
+    "7": {
+      "class": "ActionGrowFundPanel",
+      "source": "src_lua\\game\\action\\view\\action_grow_fund_panel.lua"
+    },
+    "16": {
+      "class": "ActionCommonPanel",
+      "source": "hotfix_lua\\game\\action\\view\\action_common_panel.lua"
+    },
+    "17": {
+      "class": "ActionLimitChangePanel",
+      "source": "src_lua\\game\\action\\view\\action_limit_change_panel.lua"
+    },
+    "18": {
+      "class": "ActivityExpeditRankPanel",
+      "source": "src_lua\\game\\activity_new\\view\\activity_expeditrank_panel.lua"
+    },
+    "20": {
+      "class": "ActionLimitGroupbuyPanel",
+      "source": "src_lua\\game\\action\\view\\action_limit_groupbuy_panel.lua"
+    },
+    "100": {
+      "class": "AnimateActionFestvalPanel",
+      "source": "src_lua\\game\\animate_action\\view\\animate_action_festval_panel.lua"
+    },
+    "102": {
+      "class": "ActionLimitYuanZhenPanel",
+      "source": "hotfix_lua\\game\\action\\view\\action_limit_yuanzhen_panel.lua"
+    },
+    "104": {
+      "class": "ActionTimeShopPanel",
+      "source": "src_lua\\game\\action\\view\\action_time_shop_panel.lua"
+    },
+    "105": {
+      "class": "ActionLimitFullExchangePanel",
+      "source": "src_lua\\game\\action\\view\\action_limit_full_exchange_panel.lua"
+    },
+    "106": {
+      "class": "DialActionMainPanel",
+      "source": "src_lua\\game\\dial_action\\view\\dial_action_main_panel.lua"
+    },
+    "107": {
+      "class": "QingMingPanel",
+      "source": "src_lua\\game\\festivalaction\\view\\qing_ming_panel.lua"
+    },
+    "111": {
+      "class": "ActionHighValueGiftPanel",
+      "source": "src_lua\\game\\action\\view\\action_high_value_gift_panel.lua"
+    },
+    "115": {
+      "class": "ActionBuySkinPanel",
+      "source": "src_lua\\game\\action\\view\\action_buy_skin_panel.lua"
+    },
+    "117": {
+      "class": "ActionSevenChargePanel",
+      "source": "src_lua\\game\\action\\view\\action_seven_charge_panel.lua"
+    },
+    "125": {
+      "class": "ActionActivityNoticePanel",
+      "source": "src_lua\\game\\action\\view\\action_activity_notice_panel.lua"
+    },
+    "126": {
+      "class": "ActionCarnivalReportPanel",
+      "source": "src_lua\\game\\action\\view\\action_carnival_report_panel.lua"
+    },
+    "142": {
+      "class": "ActionRechargeRebatePanel",
+      "source": "src_lua\\game\\action\\view\\action_recharge_rebate_panel.lua"
+    },
+    "145": {
+      "class": "ActionLuckyDogPanel",
+      "source": "src_lua\\game\\action\\view\\action_lucky_dog_panel.lua"
+    },
+    "150": {
+      "class": "ActionWhiteDayPanel",
+      "source": "src_lua\\game\\action\\view\\action_white_day_panel.lua"
+    },
+    "127": {
+      "class": "MergeTimeShopPanel",
+      "source": "src_lua\\game\\action\\view\\merge_action\\merge_time_shop_panel.lua"
+    },
+    "128": {
+      "class": "MergeSignPanel",
+      "source": "src_lua\\game\\action\\view\\merge_action\\merge_sign_panel.lua"
+    },
+    "129": {
+      "class": "MergeFirstChargePanel",
+      "source": "src_lua\\game\\action\\view\\merge_action\\merge_first_charge_panel.lua"
+    },
+    "132": {
+      "class": "ActionSmallAmountGiftPanel",
+      "source": "src_lua\\game\\action\\view\\action_small_amount_gift_panel.lua"
+    },
+    "152": {
+      "class": "ActionNoviceGiftPanel",
+      "source": "src_lua\\game\\action\\view\\action_novice_gift_panel.lua"
+    },
+    "153": {
+      "class": "ActionPractiseTowerPanel",
+      "source": "src_lua\\game\\action\\view\\action_practise_tower_panel.lua"
+    },
+    "154": {
+      "class": "BigDialActionMainPanel",
+      "source": "src_lua\\game\\dial_action\\view\\big_dial_action_main_panel.lua"
+    },
+    "156": {
+      "class": "ActionBuySkinPanel",
+      "source": "src_lua\\game\\action\\view\\action_buy_skin_panel.lua"
+    },
+    "160": {
+      "class": "ActionHighValueGiftPanelNew",
+      "source": "src_lua\\game\\action\\view\\action_high_value_gift_panel_new.lua"
+    },
+    "164": {
+      "class": "HeroThemeSummon",
+      "source": "hotfix_lua\\game\\activity_new\\view\\hero_theme_summon.lua"
+    },
+    "165": {
+      "class": "LimitItemDrop",
+      "source": "src_lua\\game\\activity_new\\view\\limit_item_drop.lua"
+    }
+  },
+  "moneyFixtures": [
+    {
+      "channel": "gjx",
+      "value": 0,
+      "text": "$0"
+    },
+    {
+      "channel": "gjx",
+      "value": 1,
+      "text": "$1"
+    },
+    {
+      "channel": "gjx",
+      "value": 7,
+      "text": "$1"
+    },
+    {
+      "channel": "gjx",
+      "value": 14,
+      "text": "$2"
+    },
+    {
+      "channel": "gjx",
+      "value": 700,
+      "text": "$100"
+    },
+    {
+      "channel": "gjx",
+      "value": 4294967295,
+      "text": "$613566757"
+    },
+    {
+      "channel": "h365",
+      "value": 0,
+      "text": "0 H币"
+    },
+    {
+      "channel": "h365",
+      "value": 1,
+      "text": "14 H币"
+    },
+    {
+      "channel": "h365",
+      "value": 7,
+      "text": "100 H币"
+    },
+    {
+      "channel": "h365",
+      "value": 14,
+      "text": "200 H币"
+    },
+    {
+      "channel": "h365",
+      "value": 700,
+      "text": "10000 H币"
+    },
+    {
+      "channel": "h365",
+      "value": 4294967295,
+      "text": "61356675642 H币"
+    },
+    {
+      "channel": "lsj",
+      "value": 0,
+      "text": "0 车票"
+    },
+    {
+      "channel": "lsj",
+      "value": 1,
+      "text": "4 车票"
+    },
+    {
+      "channel": "lsj",
+      "value": 7,
+      "text": "30 车票"
+    },
+    {
+      "channel": "lsj",
+      "value": 14,
+      "text": "60 车票"
+    },
+    {
+      "channel": "lsj",
+      "value": 700,
+      "text": "3000 车票"
+    },
+    {
+      "channel": "lsj",
+      "value": 4294967295,
+      "text": "18407002692 车票"
+    },
+    {
+      "channel": "jgg",
+      "value": 0,
+      "text": "0 OP币"
+    },
+    {
+      "channel": "jgg",
+      "value": 1,
+      "text": "7 OP币"
+    },
+    {
+      "channel": "jgg",
+      "value": 7,
+      "text": "58 OP币"
+    },
+    {
+      "channel": "jgg",
+      "value": 14,
+      "text": "100 OP币"
+    },
+    {
+      "channel": "jgg",
+      "value": 700,
+      "text": "5000 OP币"
+    },
+    {
+      "channel": "jgg",
+      "value": 4294967295,
+      "text": "30678337821 OP币"
+    },
+    {
+      "channel": "gk",
+      "value": 0,
+      "text": "0 HoneyP"
+    },
+    {
+      "channel": "gk",
+      "value": 1,
+      "text": "10 HoneyP"
+    },
+    {
+      "channel": "gk",
+      "value": 7,
+      "text": "70 HoneyP"
+    },
+    {
+      "channel": "gk",
+      "value": 14,
+      "text": "140 HoneyP"
+    },
+    {
+      "channel": "gk",
+      "value": 700,
+      "text": "7000 HoneyP"
+    },
+    {
+      "channel": "gk",
+      "value": 4294967295,
+      "text": "42949672950 HoneyP"
+    },
+    {
+      "channel": "erolabs",
+      "value": 0,
+      "text": "0 ECoin"
+    },
+    {
+      "channel": "erolabs",
+      "value": 1,
+      "text": "10 ECoin"
+    },
+    {
+      "channel": "erolabs",
+      "value": 7,
+      "text": "70 ECoin"
+    },
+    {
+      "channel": "erolabs",
+      "value": 14,
+      "text": "140 ECoin"
+    },
+    {
+      "channel": "erolabs",
+      "value": 700,
+      "text": "7000 ECoin"
+    },
+    {
+      "channel": "erolabs",
+      "value": 4294967295,
+      "text": "42949672950 ECoin"
+    },
+    {
+      "channel": "jsgame",
+      "value": 0,
+      "text": "0（原始金额，当前渠道单位未收录）"
+    },
+    {
+      "channel": "jsgame",
+      "value": 1,
+      "text": "1（原始金额，当前渠道单位未收录）"
+    },
+    {
+      "channel": "jsgame",
+      "value": 7,
+      "text": "7（原始金额，当前渠道单位未收录）"
+    },
+    {
+      "channel": "jsgame",
+      "value": 14,
+      "text": "14（原始金额，当前渠道单位未收录）"
+    },
+    {
+      "channel": "jsgame",
+      "value": 700,
+      "text": "700（原始金额，当前渠道单位未收录）"
+    },
+    {
+      "channel": "jsgame",
+      "value": 4294967295,
+      "text": "4294967295（原始金额，当前渠道单位未收录）"
+    }
+  ],
+  "conditionFixtures": [
+    {
+      "channel": "gjx",
+      "event": {
+        "bid": 1,
+        "panel_type": 132
+      },
+      "finish": 0,
+      "row": {
+        "aim": 1,
+        "aim_str": "",
+        "aim_args": [
+          {
+            "aim_args_key": 27,
+            "aim_args_val": 7,
+            "aim_args_str": ""
+          },
+          {
+            "aim_args_key": 4,
+            "aim_args_val": 3,
+            "aim_args_str": ""
+          },
+          {
+            "aim_args_key": 5,
+            "aim_args_val": 1,
+            "aim_args_str": ""
+          },
+          {
+            "aim_args_key": 33,
+            "aim_args_val": 100,
+            "aim_args_str": ""
+          }
+        ]
+      },
+      "text": "购买价格：$1；限购次数：1/3"
+    },
+    {
+      "channel": "gjx",
+      "event": {
+        "bid": 2,
+        "panel_type": 16
+      },
+      "finish": 7,
+      "row": {
+        "aim": 14,
+        "aim_str": "累計充值<div>14</div>",
+        "aim_args": []
+      },
+      "text": "原始充值档位 14；充值目标：$2；当前累计：$1"
+    },
+    {
+      "channel": "gjx",
+      "event": {
+        "bid": 3,
+        "panel_type": 16
+      },
+      "finish": 1,
+      "row": {
+        "aim": 2,
+        "aim_str": "",
+        "aim_args": []
+      },
+      "text": "档位 2：服务端未提供获取条件"
+    },
+    {
+      "channel": "gjx",
+      "event": {
+        "bid": 991036,
+        "panel_type": 117
+      },
+      "finish": 1,
+      "row": {
+        "aim": 4,
+        "aim_str": "",
+        "aim_args": [
+          {
+            "aim_args_key": 38,
+            "aim_args_val": 7,
+            "aim_args_str": ""
+          }
+        ]
+      },
+      "text": "第 4 天奖励；补签尚需充值：$1"
+    },
+    {
+      "channel": "gjx",
+      "event": {
+        "bid": 4,
+        "panel_type": 16
+      },
+      "finish": 1,
+      "row": {
+        "aim": 2,
+        "aim_str": "",
+        "aim_args": [
+          {
+            "aim_args_key": 33,
+            "aim_args_val": 100,
+            "aim_args_str": ""
+          },
+          {
+            "aim_args_key": 34,
+            "aim_args_val": 0,
+            "aim_args_str": "累计领取奖励"
+          }
+        ]
+      },
+      "text": "需购买礼包（支付编号 100，价格未返回）；累计领取奖励"
+    },
+    {
+      "channel": "h365",
+      "event": {
+        "bid": 1,
+        "panel_type": 132
+      },
+      "finish": 0,
+      "row": {
+        "aim": 1,
+        "aim_str": "",
+        "aim_args": [
+          {
+            "aim_args_key": 27,
+            "aim_args_val": 7,
+            "aim_args_str": ""
+          },
+          {
+            "aim_args_key": 4,
+            "aim_args_val": 3,
+            "aim_args_str": ""
+          },
+          {
+            "aim_args_key": 5,
+            "aim_args_val": 1,
+            "aim_args_str": ""
+          },
+          {
+            "aim_args_key": 33,
+            "aim_args_val": 100,
+            "aim_args_str": ""
+          }
+        ]
+      },
+      "text": "购买价格：100 H币；限购次数：1/3"
+    },
+    {
+      "channel": "h365",
+      "event": {
+        "bid": 2,
+        "panel_type": 16
+      },
+      "finish": 7,
+      "row": {
+        "aim": 14,
+        "aim_str": "累計充值<div>14</div>",
+        "aim_args": []
+      },
+      "text": "原始充值档位 14；充值目标：200 H币；当前累计：100 H币"
+    },
+    {
+      "channel": "h365",
+      "event": {
+        "bid": 3,
+        "panel_type": 16
+      },
+      "finish": 1,
+      "row": {
+        "aim": 2,
+        "aim_str": "",
+        "aim_args": []
+      },
+      "text": "档位 2：服务端未提供获取条件"
+    },
+    {
+      "channel": "h365",
+      "event": {
+        "bid": 991036,
+        "panel_type": 117
+      },
+      "finish": 1,
+      "row": {
+        "aim": 4,
+        "aim_str": "",
+        "aim_args": [
+          {
+            "aim_args_key": 38,
+            "aim_args_val": 7,
+            "aim_args_str": ""
+          }
+        ]
+      },
+      "text": "第 4 天奖励；补签尚需充值：100 H币"
+    },
+    {
+      "channel": "h365",
+      "event": {
+        "bid": 4,
+        "panel_type": 16
+      },
+      "finish": 1,
+      "row": {
+        "aim": 2,
+        "aim_str": "",
+        "aim_args": [
+          {
+            "aim_args_key": 33,
+            "aim_args_val": 100,
+            "aim_args_str": ""
+          },
+          {
+            "aim_args_key": 34,
+            "aim_args_val": 0,
+            "aim_args_str": "累计领取奖励"
+          }
+        ]
+      },
+      "text": "需购买礼包（支付编号 100，价格未返回）；累计领取奖励"
+    }
+  ],
+  "detailFixtures": [
+    {
+      "bid": 7,
+      "value": {},
+      "accepted": false
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 1,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 8,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 1,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": []
+      },
+      "accepted": true
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 1,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          },
+          {
+            "aim": 1,
+            "status": 1,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": true,
+            "status": 1,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 3,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": true,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 1,
+            "aim_str": "当前目标",
+            "item_list": [],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 1,
+            "aim_str": "",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "bid": 7,
+      "value": {
+        "bid": 7,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 1,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": [
+              {
+                "aim_args_key": 1,
+                "aim_args_val": 1,
+                "aim_args_str": ""
+              },
+              {
+                "aim_args_key": 1,
+                "aim_args_val": 1,
+                "aim_args_str": ""
+              }
+            ]
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "bid": 991036,
+      "value": {
+        "bid": 991036,
+        "cli_type": 15,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 3,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "bid": 991036,
+      "value": {
+        "bid": 991036,
+        "cli_type": 16,
+        "remain_sec": 900,
+        "finish": 1,
+        "aim_list": [
+          {
+            "aim": 1,
+            "status": 3,
+            "aim_str": "当前目标",
+            "item_list": [
+              {
+                "bid": 3,
+                "num": 50
+              }
+            ],
+            "aim_args": []
+          }
+        ]
+      },
+      "accepted": false
+    }
+  ]
+}

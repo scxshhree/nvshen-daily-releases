@@ -1,0 +1,281 @@
+{
+  "authority": {
+    "parser": "bot/parse_proto_mate.py",
+    "precedence": [
+      "hotfix_lua/config",
+      "src_lua/config"
+    ],
+    "selected": {
+      "currency": "hotfix_lua/config/item_data.lua",
+      "daily": "hotfix_lua/config/quest_data.lua",
+      "protocolJson": "tauri-client/data/protos.json",
+      "protocolLua": "src_lua/sys/net/proto_mate.lua",
+      "tower": "hotfix_lua/config/star_tower_data.lua"
+    },
+    "sources": {
+      "bot/parse_proto_mate.py": {
+        "bytes": 3513,
+        "sha256": "D2504B6C44B89A56976500832415CAA84529F5BCE873D8BE45678D6219418155"
+      },
+      "bot/protos.json": {
+        "bytes": 540762,
+        "sha256": "8B4CE6BB20E76C304EA2056C3CDFC449DD0F8FB8A1D92EFD52C1EB02B89059D8"
+      },
+      "hotfix_lua/config/item_data.lua": {
+        "bytes": 38529,
+        "sha256": "C37A9ADD58366A9BCB72CB5DF6FA8FBBA258344C43519CD8BD629BC63EDCC870"
+      },
+      "hotfix_lua/config/quest_data.lua": {
+        "bytes": 12458,
+        "sha256": "754E94ED348809D141368F04BA654FEA47B4FB80C330224CAF89F6681886D3F9"
+      },
+      "hotfix_lua/config/star_tower_data.lua": {
+        "bytes": 317241,
+        "sha256": "11E7B72918932D366A74577268B18434596F3BFD8D979096CF2639137285FF41"
+      },
+      "src_lua/config/item_data.lua": {
+        "bytes": 38529,
+        "sha256": "C37A9ADD58366A9BCB72CB5DF6FA8FBBA258344C43519CD8BD629BC63EDCC870"
+      },
+      "src_lua/config/quest_data.lua": {
+        "bytes": 12458,
+        "sha256": "754E94ED348809D141368F04BA654FEA47B4FB80C330224CAF89F6681886D3F9"
+      },
+      "src_lua/config/star_tower_data.lua": {
+        "bytes": 317241,
+        "sha256": "11E7B72918932D366A74577268B18434596F3BFD8D979096CF2639137285FF41"
+      },
+      "src_lua/sys/net/proto_mate.lua": {
+        "bytes": 680991,
+        "sha256": "CA25D5BB088AC03F7A5C01F6DFAA976E114FC74161CEFB4E93FF8D6A52BDA139"
+      },
+      "tauri-client/data/protos.json": {
+        "bytes": 540762,
+        "sha256": "8B4CE6BB20E76C304EA2056C3CDFC449DD0F8FB8A1D92EFD52C1EB02B89059D8"
+      },
+      "tauri-client/native-config/current/item_data.lua": {
+        "bytes": 38529,
+        "sha256": "C37A9ADD58366A9BCB72CB5DF6FA8FBBA258344C43519CD8BD629BC63EDCC870"
+      }
+    }
+  },
+  "currency": {
+    "assetIdToLabel": {
+      "1": "coin",
+      "10": "guild",
+      "11": "hero_soul",
+      "12": "feat_point",
+      "13": "boss_point",
+      "14": "friend_point",
+      "15": "red_gold_or_gold",
+      "16": "guild_exp",
+      "17": "star_hun",
+      "18": "star_point",
+      "19": "arena_coin",
+      "2": "silver_coin",
+      "20": "arena_guesscent",
+      "21": "sky_coin",
+      "22": "hero_exp",
+      "23": "recruit_hero",
+      "24": "recruithigh_hero",
+      "25": "expedition_medal",
+      "26": "artifact_bless",
+      "27": "elite_coin",
+      "28": "holy_eqm_coin",
+      "29": "skin_debris",
+      "3": "gold",
+      "30": "cluster_coin",
+      "31": "home_coin",
+      "32": "hallow_refine",
+      "33": "cluster_guess_coin",
+      "34": "cluster_guess_cent",
+      "35": "feather_exchange",
+      "36": "brave_symbol",
+      "37": "peak_guess_coin",
+      "38": "peak_guess_cent",
+      "39": "predict_point",
+      "4": "red_gold",
+      "41": "fj_activity",
+      "42": "secret_coin",
+      "46": "fish_coin",
+      "47": "sea_coin",
+      "5": "exp",
+      "6": "partner_exp",
+      "7": "energy",
+      "8": "arena_cent",
+      "9": "activity"
+    },
+    "assetLabelToId": {
+      "activity": 9,
+      "arena_cent": 8,
+      "arena_coin": 19,
+      "arena_guesscent": 20,
+      "artifact_bless": 26,
+      "boss_point": 13,
+      "brave_symbol": 36,
+      "cluster_coin": 30,
+      "cluster_guess_cent": 34,
+      "cluster_guess_coin": 33,
+      "coin": 1,
+      "elite_coin": 27,
+      "energy": 7,
+      "exp": 5,
+      "expedition_medal": 25,
+      "feat_point": 12,
+      "feather_exchange": 35,
+      "fish_coin": 46,
+      "fj_activity": 41,
+      "friend_point": 14,
+      "gold": 3,
+      "guild": 10,
+      "guild_exp": 16,
+      "hallow_refine": 32,
+      "hero_exp": 22,
+      "hero_soul": 11,
+      "holy_eqm_coin": 28,
+      "home_coin": 31,
+      "partner_exp": 6,
+      "peak_guess_cent": 38,
+      "peak_guess_coin": 37,
+      "predict_point": 39,
+      "recruit_hero": 23,
+      "recruithigh_hero": 24,
+      "red_gold": 4,
+      "red_gold_or_gold": 15,
+      "sea_coin": 47,
+      "secret_coin": 42,
+      "silver_coin": 2,
+      "skin_debris": 29,
+      "sky_coin": 21,
+      "star_hun": 17,
+      "star_point": 18
+    },
+    "purchaseId": 15,
+    "purchaseLabel": "red_gold_or_gold"
+  },
+  "daily": {
+    "event": "evt_star_tower_pass",
+    "id": 90012,
+    "name": "\u901a\u5929\u5854\u6311\u6230",
+    "rawTarget": 0,
+    "targetVal": 3
+  },
+  "kind": "towerNativeContract",
+  "protocols": {
+    "recv": {
+      "11320": [
+        {
+          "name": "result",
+          "type": "uint8"
+        },
+        {
+          "name": "msg",
+          "type": "string"
+        },
+        {
+          "name": "max_tower",
+          "type": "uint32"
+        },
+        {
+          "name": "count",
+          "type": "uint32"
+        },
+        {
+          "name": "buy_count",
+          "type": "uint32"
+        },
+        {
+          "fields": [
+            {
+              "name": "id",
+              "type": "uint32"
+            },
+            {
+              "name": "status",
+              "type": "uint8"
+            }
+          ],
+          "name": "award_list",
+          "type": "array"
+        }
+      ],
+      "11321": [
+        {
+          "name": "result",
+          "type": "uint8"
+        },
+        {
+          "name": "msg",
+          "type": "string"
+        },
+        {
+          "name": "count",
+          "type": "uint32"
+        },
+        {
+          "name": "buy_count",
+          "type": "uint32"
+        }
+      ],
+      "11324": [
+        {
+          "name": "result",
+          "type": "uint8"
+        },
+        {
+          "name": "msg",
+          "type": "string"
+        },
+        {
+          "name": "count",
+          "type": "uint32"
+        },
+        {
+          "name": "buy_count",
+          "type": "uint32"
+        }
+      ]
+    },
+    "send": {
+      "11320": [],
+      "11321": [],
+      "11324": [
+        {
+          "name": "tower",
+          "type": "uint32"
+        }
+      ]
+    }
+  },
+  "revision": "B1AB7CF6587A9B415F81403EE35E76F44B45C017604FDEADBF84F0ABA0BAF2B4",
+  "schema": 1,
+  "tower": {
+    "attemptsPerSweep": 1,
+    "freeAttempts": 2,
+    "purchaseRows": [
+      {
+        "amount": 20,
+        "currencyId": 15,
+        "index": 1
+      },
+      {
+        "amount": 30,
+        "currencyId": 15,
+        "index": 2
+      },
+      {
+        "amount": 40,
+        "currencyId": 15,
+        "index": 3
+      }
+    ],
+    "reset": {
+      "ambiguous": true,
+      "nativeDescription": "5\u9ede\u91cd\u7f6e\u6b21\u6578",
+      "nativeValue": 5,
+      "resolvedHour": null,
+      "ruleClockLiteral": "00:00",
+      "ruleDescription": "1.\u901a\u5929\u5854\u9996\u901a\u53ef\u7372\u5f97<div fontcolor=#289b14>\u9032\u968e\u77f3</div>\u734e\u52f5\uff0c\u657410\u5c64\u984d\u5916\u9818\u53d6\u4e00\u4efd<div fontcolor=#289b14>\u901a\u95dc\u734e\u52f5</div>\u3002\n2.\u6bcf\u4e00\u5c64\u9996\u6b21\u6311\u6230\u4e0d\u6d88\u8017\u6b21\u6578\uff0c\u5df2\u901a\u95dc\u5c64\u53ef\u9032\u884c<div fontcolor=#289b14>\u6383\u8569</div>\uff0c\u6bcf\u5929\u67092\u6b21\u514d\u8cbb\u6383\u8569\u6b21\u6578\uff0c\u514d\u8cbb\u6383\u8569\u6b21\u6578\u6bcf\u592900:00\u5237\u65b0\u3002\n3.\u53ef\u6d88\u8017\u947d\u77f3\u8cfc\u8cb7\u6311\u6230\u6b21\u6578\uff0c\u6bcf\u65e5\u9650\u8cfc3\u6b21\u3002\n4.\u7576\u73a9\u5bb6\u7684\u6230\u529b\u5927\u4e8e<div fontcolor=#289b14>\u5411\u4e0a5\u5c64</div>\u602a\u7269\u6230\u529b\u6642\uff0c\u53ef\u4ee5\u9032\u884c<div fontcolor=#289b14>\u4e00\u9375\u8df3\u5c64</div>\uff0c\u8a72\u529f\u80fd\u5728\u901a\u95dc\u7b2c<div fontcolor=#289b14>10</div>\u5c64\u6642\u958b\u653e\u3002\n5.\u4e00\u9375\u8df3\u5c64\u4e00\u6b21\u6700\u591a\u53ef\u8df3\u8e8d<div fontcolor=#289b14>20</div>\u5c64\uff0c\u5230\u9054<div fontcolor=#289b14>200</div>\u5c64\u6642\u7121\u6cd5\u7e7c\u7e8c\u8df3\u5c64\u3002"
+    }
+  }
+}

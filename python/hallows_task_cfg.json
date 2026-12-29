@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "sourceHashes": {
+    "hotfix_lua/config/hallows_data.lua": "9ec06c031da9f679ef11f6614e956eeaf0194ef633a54e882049050dfbcebb7b"
+  },
+  "tasks": {
+    "101": {
+      "id": 101,
+      "hallowsId": 1,
+      "title": "通關劇情1-2",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "102": {
+      "id": 102,
+      "hallowsId": 1,
+      "title": "指揮官等級5級",
+      "target": 5,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "103": {
+      "id": 103,
+      "hallowsId": 1,
+      "title": "1個夥伴達到20級",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "104": {
+      "id": 104,
+      "hallowsId": 1,
+      "title": "進行1次高級招募",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "201": {
+      "id": 201,
+      "hallowsId": 2,
+      "title": "通關劇情1-20",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "202": {
+      "id": 202,
+      "hallowsId": 2,
+      "title": "指揮官等級10級",
+      "target": 10,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "203": {
+      "id": 203,
+      "hallowsId": 2,
+      "title": "競技場挑戰3次",
+      "target": 3,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "204": {
+      "id": 204,
+      "hallowsId": 2,
+      "title": "參加1次派遣",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "301": {
+      "id": 301,
+      "hallowsId": 3,
+      "title": "通關劇情1-30",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "302": {
+      "id": 302,
+      "hallowsId": 3,
+      "title": "指揮官等級15級",
+      "target": 15,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "303": {
+      "id": 303,
+      "hallowsId": 3,
+      "title": "快速作戰1次",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "304": {
+      "id": 304,
+      "hallowsId": 3,
+      "title": "黑市購買3次",
+      "target": 3,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "401": {
+      "id": 401,
+      "hallowsId": 4,
+      "title": "通關劇情2-10",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "402": {
+      "id": 402,
+      "hallowsId": 4,
+      "title": "指揮官等級20級",
+      "target": 20,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "403": {
+      "id": 403,
+      "hallowsId": 4,
+      "title": "參與1次公會挑戰",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "404": {
+      "id": 404,
+      "hallowsId": 4,
+      "title": "通天塔通關10層",
+      "target": 10,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "501": {
+      "id": 501,
+      "hallowsId": 5,
+      "title": "通關劇情2-30",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "502": {
+      "id": 502,
+      "hallowsId": 5,
+      "title": "指揮官等級25級",
+      "target": 25,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "503": {
+      "id": 503,
+      "hallowsId": 5,
+      "title": "總戰力5萬",
+      "target": 50000,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "504": {
+      "id": 504,
+      "hallowsId": 5,
+      "title": "升星出一位5星夥伴",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    }
+  },
+  "magic": {
+    "101": {
+      "id": 101,
+      "hallowsId": 2,
+      "title": "指揮官等級70級",
+      "target": 70,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "103": {
+      "id": 103,
+      "hallowsId": 2,
+      "title": "序列排位達到王者段位",
+      "target": 1,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "104": {
+      "id": 104,
+      "hallowsId": 2,
+      "title": "擁有2個10星夥伴",
+      "target": 2,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    },
+    "106": {
+      "id": 106,
+      "hallowsId": 2,
+      "title": "獵頭公司召喚20次",
+      "target": 20,
+      "awards": [
+        [
+          3,
+          50
+        ]
+      ]
+    }
+  }
+}

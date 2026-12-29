@@ -1,0 +1,3509 @@
+{
+  "schema": 1,
+  "syntheticOnly": true,
+  "accountDataIncluded": false,
+  "originalPythonBaselines": [
+    {
+      "name": "default",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": true,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000005010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": 0,
+            "day_combat_count": 3,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 1,
+            "start_time": 0,
+            "end_time": 0,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": 1,
+            "day_max_buy_count": 0,
+            "is_skip": 1,
+            "rmb_status": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000003000000000000000000000000000000000001000000000000000000000000000000000001000000000000000100"
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 1,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0100000000"
+        },
+        {
+          "command": 24901,
+          "values": {},
+          "reply": {
+            "day_combat_count": 3,
+            "match_cd_time": 0,
+            "to_combat_time": 0,
+            "is_match": 0,
+            "rand_list": [
+              {
+                "end_time": 0,
+                "rid": 2,
+                "srv_id": "other",
+                "name": "Opponent",
+                "gname": "",
+                "power": 0,
+                "lev": 0,
+                "sex": 0,
+                "face": 0,
+                "look_id": 0,
+                "score": 0,
+                "elite_lev": 0,
+                "defense": [],
+                "face_update_time": 0,
+                "face_file": ""
+              }
+            ]
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000030000000000000000000001000000000000000200056f7468657200084f70706f6e656e740000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24911,
+          "values": {
+            "period": 1,
+            "start_rank": 1,
+            "end_rank": 10,
+            "zone_id": 1
+          },
+          "reply": {
+            "rank": 0,
+            "elite_lev": 0,
+            "score": 0,
+            "period": 1,
+            "arena_elite_rank": [],
+            "zone_id": 1,
+            "max_zone_id": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001010a00000001",
+          "replyHex": "0000000000000000000000000000000100000000000100000000"
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 1
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 1,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001",
+          "replyHex": "00000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0027010a00",
+          "replyHex": "000027010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24300,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "best_rank": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "combat_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000000000000000000000"
+        },
+        {
+          "command": 24312,
+          "values": {},
+          "reply": {
+            "code": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00"
+        },
+        {
+          "command": 24204,
+          "values": {},
+          "reply": {
+            "status": 1,
+            "flag": 0,
+            "start_time": 0,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "01000000000000000000"
+        }
+      ],
+      "confirmedQueries": 14
+    },
+    {
+      "name": "all-open",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": true,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000005010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": 0,
+            "day_combat_count": 3,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 1,
+            "start_time": 0,
+            "end_time": 0,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": 1,
+            "day_max_buy_count": 0,
+            "is_skip": 1,
+            "rmb_status": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000003000000000000000000000000000000000001000000000000000000000000000000000001000000000000000100"
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 1,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0100000000"
+        },
+        {
+          "command": 24901,
+          "values": {},
+          "reply": {
+            "day_combat_count": 3,
+            "match_cd_time": 0,
+            "to_combat_time": 0,
+            "is_match": 0,
+            "rand_list": [
+              {
+                "end_time": 0,
+                "rid": 2,
+                "srv_id": "other",
+                "name": "Opponent",
+                "gname": "",
+                "power": 0,
+                "lev": 0,
+                "sex": 0,
+                "face": 0,
+                "look_id": 0,
+                "score": 0,
+                "elite_lev": 0,
+                "defense": [],
+                "face_update_time": 0,
+                "face_file": ""
+              }
+            ]
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000030000000000000000000001000000000000000200056f7468657200084f70706f6e656e740000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24911,
+          "values": {
+            "period": 1,
+            "start_rank": 1,
+            "end_rank": 10,
+            "zone_id": 1
+          },
+          "reply": {
+            "rank": 0,
+            "elite_lev": 0,
+            "score": 0,
+            "period": 1,
+            "arena_elite_rank": [],
+            "zone_id": 1,
+            "max_zone_id": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001010a00000001",
+          "replyHex": "0000000000000000000000000000000100000000000100000000"
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 1
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 1,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001",
+          "replyHex": "00000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0027010a00",
+          "replyHex": "000027010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24300,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "best_rank": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "combat_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000000000000000000000"
+        },
+        {
+          "command": 24312,
+          "values": {},
+          "reply": {
+            "code": 1
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "01"
+        },
+        {
+          "command": 24301,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 24308,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 24309,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "best_rank": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 33,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 1
+          },
+          "reply": {
+            "is_cluster": 1,
+            "type": 33,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0021010a01",
+          "replyHex": "010021010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24204,
+          "values": {},
+          "reply": {
+            "status": 4,
+            "flag": 1,
+            "start_time": 0,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "04010000000000000000"
+        },
+        {
+          "command": 24200,
+          "values": {},
+          "reply": {
+            "count": 0,
+            "result": 0,
+            "ranks": [],
+            "gname1": "",
+            "hp1": 0,
+            "buff_lev1": 0,
+            "gname2": "",
+            "g_id": 0,
+            "g_sid": "",
+            "hp2": 0,
+            "defense": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24213,
+          "values": {},
+          "reply": {
+            "ranks": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 24205,
+          "values": {},
+          "reply": {
+            "match_info": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 30,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 30,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "001e010a00",
+          "replyHex": "00001e010a0000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "confirmedQueries": 22
+    },
+    {
+      "name": "fight-preview",
+      "options": {
+        "fight": true,
+        "dry_run": true
+      },
+      "ok": true,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000005010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": 0,
+            "day_combat_count": 3,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 1,
+            "start_time": 0,
+            "end_time": 0,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": 1,
+            "day_max_buy_count": 0,
+            "is_skip": 1,
+            "rmb_status": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000003000000000000000000000000000000000001000000000000000000000000000000000001000000000000000100"
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 1,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0100000000"
+        },
+        {
+          "command": 24901,
+          "values": {},
+          "reply": {
+            "day_combat_count": 3,
+            "match_cd_time": 0,
+            "to_combat_time": 0,
+            "is_match": 0,
+            "rand_list": [
+              {
+                "end_time": 0,
+                "rid": 2,
+                "srv_id": "other",
+                "name": "Opponent",
+                "gname": "",
+                "power": 0,
+                "lev": 0,
+                "sex": 0,
+                "face": 0,
+                "look_id": 0,
+                "score": 0,
+                "elite_lev": 0,
+                "defense": [],
+                "face_update_time": 0,
+                "face_file": ""
+              }
+            ]
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000030000000000000000000001000000000000000200056f7468657200084f70706f6e656e740000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24911,
+          "values": {
+            "period": 1,
+            "start_rank": 1,
+            "end_rank": 10,
+            "zone_id": 1
+          },
+          "reply": {
+            "rank": 0,
+            "elite_lev": 0,
+            "score": 0,
+            "period": 1,
+            "arena_elite_rank": [],
+            "zone_id": 1,
+            "max_zone_id": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001010a00000001",
+          "replyHex": "0000000000000000000000000000000100000000000100000000"
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 1
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 1,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001",
+          "replyHex": "00000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0027010a00",
+          "replyHex": "000027010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24300,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "best_rank": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "combat_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000000000000000000000"
+        },
+        {
+          "command": 24312,
+          "values": {},
+          "reply": {
+            "code": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00"
+        },
+        {
+          "command": 24204,
+          "values": {},
+          "reply": {
+            "status": 1,
+            "flag": 0,
+            "start_time": 0,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "01000000000000000000"
+        }
+      ],
+      "confirmedQueries": 14
+    },
+    {
+      "name": "elite-rest",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": true,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000005010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": 0,
+            "day_combat_count": 3,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 1,
+            "start_time": 0,
+            "end_time": 0,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": 1,
+            "day_max_buy_count": 0,
+            "is_skip": 1,
+            "rmb_status": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000003000000000000000000000000000000000001000000000000000000000000000000000001000000000000000100"
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 0,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000"
+        },
+        {
+          "command": 24300,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "best_rank": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "combat_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000000000000000000000"
+        },
+        {
+          "command": 24312,
+          "values": {},
+          "reply": {
+            "code": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00"
+        },
+        {
+          "command": 24204,
+          "values": {},
+          "reply": {
+            "status": 1,
+            "flag": 0,
+            "start_time": 0,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "01000000000000000000"
+        }
+      ],
+      "confirmedQueries": 10
+    },
+    {
+      "name": "negative-zone",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": true,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000005010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": 0,
+            "day_combat_count": 3,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 1,
+            "start_time": 0,
+            "end_time": 0,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": -1,
+            "day_max_buy_count": 0,
+            "is_skip": 1,
+            "rmb_status": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000000000000000030000000000000000000000000000000000010000000000000000000000000000ffffffff000000000000000100"
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 1,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0100000000"
+        },
+        {
+          "command": 24901,
+          "values": {},
+          "reply": {
+            "day_combat_count": 3,
+            "match_cd_time": 0,
+            "to_combat_time": 0,
+            "is_match": 0,
+            "rand_list": [
+              {
+                "end_time": 0,
+                "rid": 2,
+                "srv_id": "other",
+                "name": "Opponent",
+                "gname": "",
+                "power": 0,
+                "lev": 0,
+                "sex": 0,
+                "face": 0,
+                "look_id": 0,
+                "score": 0,
+                "elite_lev": 0,
+                "defense": [],
+                "face_update_time": 0,
+                "face_file": ""
+              }
+            ]
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000030000000000000000000001000000000000000200056f7468657200084f70706f6e656e740000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 1
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 1,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001",
+          "replyHex": "00000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0027010a00",
+          "replyHex": "000027010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24300,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "best_rank": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "combat_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000000000000000000000"
+        },
+        {
+          "command": 24312,
+          "values": {},
+          "reply": {
+            "code": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00"
+        },
+        {
+          "command": 24204,
+          "values": {},
+          "reply": {
+            "status": 1,
+            "flag": 0,
+            "start_time": 0,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "01000000000000000000"
+        }
+      ],
+      "confirmedQueries": 13
+    },
+    {
+      "name": "period-zero",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": true,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000005010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": 0,
+            "day_combat_count": 3,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": 1,
+            "day_max_buy_count": 0,
+            "is_skip": 1,
+            "rmb_status": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000003000000000000000000000000000000000000000000000000000000000000000000000001000000000000000100"
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 1,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0100000000"
+        },
+        {
+          "command": 24901,
+          "values": {},
+          "reply": {
+            "day_combat_count": 3,
+            "match_cd_time": 0,
+            "to_combat_time": 0,
+            "is_match": 0,
+            "rand_list": [
+              {
+                "end_time": 0,
+                "rid": 2,
+                "srv_id": "other",
+                "name": "Opponent",
+                "gname": "",
+                "power": 0,
+                "lev": 0,
+                "sex": 0,
+                "face": 0,
+                "look_id": 0,
+                "score": 0,
+                "elite_lev": 0,
+                "defense": [],
+                "face_update_time": 0,
+                "face_file": ""
+              }
+            ]
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000030000000000000000000001000000000000000200056f7468657200084f70706f6e656e740000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0027010a00",
+          "replyHex": "000027010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24300,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "best_rank": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "combat_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000000000000000000000"
+        },
+        {
+          "command": 24312,
+          "values": {},
+          "reply": {
+            "code": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00"
+        },
+        {
+          "command": 24204,
+          "values": {},
+          "reply": {
+            "status": 1,
+            "flag": 0,
+            "start_time": 0,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "01000000000000000000"
+        }
+      ],
+      "confirmedQueries": 12
+    },
+    {
+      "name": "wrong-rank",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": false,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 99,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000063010a0000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "confirmedQueries": 5
+    },
+    {
+      "name": "missing-read",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": true,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": null,
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": ""
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000005010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": 0,
+            "day_combat_count": 3,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 1,
+            "start_time": 0,
+            "end_time": 0,
+            "state_time": 0,
+            "lev_reward": [],
+            "zone_id": 1,
+            "day_max_buy_count": 0,
+            "is_skip": 1,
+            "rmb_status": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000003000000000000000000000000000000000001000000000000000000000000000000000001000000000000000100"
+        },
+        {
+          "command": 24905,
+          "values": {},
+          "reply": {
+            "state": 1,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0100000000"
+        },
+        {
+          "command": 24901,
+          "values": {},
+          "reply": {
+            "day_combat_count": 3,
+            "match_cd_time": 0,
+            "to_combat_time": 0,
+            "is_match": 0,
+            "rand_list": [
+              {
+                "end_time": 0,
+                "rid": 2,
+                "srv_id": "other",
+                "name": "Opponent",
+                "gname": "",
+                "power": 0,
+                "lev": 0,
+                "sex": 0,
+                "face": 0,
+                "look_id": 0,
+                "score": 0,
+                "elite_lev": 0,
+                "defense": [],
+                "face_update_time": 0,
+                "face_file": ""
+              }
+            ]
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000030000000000000000000001000000000000000200056f7468657200084f70706f6e656e740000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24911,
+          "values": {
+            "period": 1,
+            "start_rank": 1,
+            "end_rank": 10,
+            "zone_id": 1
+          },
+          "reply": {
+            "rank": 0,
+            "elite_lev": 0,
+            "score": 0,
+            "period": 1,
+            "arena_elite_rank": [],
+            "zone_id": 1,
+            "max_zone_id": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001010a00000001",
+          "replyHex": "0000000000000000000000000000000100000000000100000000"
+        },
+        {
+          "command": 24940,
+          "values": {
+            "period": 1
+          },
+          "reply": {
+            "best_mvp": 0,
+            "my_score": 0,
+            "my_elite_lev": 0,
+            "period": 1,
+            "max_lev": 0,
+            "max_score": 0,
+            "combat_win_count1": 0,
+            "combat_all_count1": 0,
+            "combat_win_count2": 0,
+            "combat_all_count2": 0,
+            "max_dps": 0,
+            "winning_streak": 0,
+            "rid": 0,
+            "srv_id": "",
+            "name": "",
+            "lev": 0,
+            "sex": 0,
+            "g_rid": 0,
+            "g_srv_id": "",
+            "gname": "",
+            "power": [],
+            "face": 0,
+            "score": 0,
+            "elite_lev": 0,
+            "avatar_id": 0,
+            "face_update_time": 0,
+            "face_file": "",
+            "log_zone_id": 0,
+            "log_rank": 0,
+            "use_skin": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "00000001",
+          "replyHex": "00000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 39,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0027010a00",
+          "replyHex": "000027010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24300,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "best_rank": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "combat_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000000000000000000000000000"
+        },
+        {
+          "command": 24312,
+          "values": {},
+          "reply": {
+            "code": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00"
+        },
+        {
+          "command": 24204,
+          "values": {},
+          "reply": {
+            "status": 1,
+            "flag": 0,
+            "start_time": 0,
+            "end_time": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "01000000000000000000"
+        }
+      ],
+      "confirmedQueries": 14
+    },
+    {
+      "name": "nested-malformed",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": false,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 20201,
+          "values": {},
+          "reply": {
+            "f_list": [],
+            "type": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000"
+        },
+        {
+          "command": 20220,
+          "values": {},
+          "reply": {
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "0000"
+        },
+        {
+          "command": 20221,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "worship": 0,
+            "rank_list": []
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000000"
+        },
+        {
+          "command": 12900,
+          "values": {
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "is_cluster": 0
+          },
+          "reply": {
+            "is_cluster": 0,
+            "type": 5,
+            "start": 1,
+            "num": 10,
+            "len": 0,
+            "time": 0,
+            "my_idx": 0,
+            "lev": 0,
+            "face_id": 0,
+            "avatar_bid": 0,
+            "name": "",
+            "my_val1": "",
+            "my_val2": "",
+            "my_val3": "",
+            "rank_list": [],
+            "face_update_time": 0,
+            "face_file": ""
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "0005010a00",
+          "replyHex": "000005010a0000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "command": 24900,
+          "values": {},
+          "reply": {
+            "lev": 0,
+            "score": 0,
+            "day_combat_count": 3,
+            "day_buy_count": 0,
+            "match_cd_time": 0,
+            "rank": 0,
+            "is_king": 0,
+            "promoted_info": [],
+            "state": 0,
+            "period": 1,
+            "start_time": 0,
+            "end_time": 0,
+            "state_time": 0,
+            "lev_reward": [
+              {
+                "lev": 1,
+                "flag": 0,
+                "_extra": 0
+              }
+            ],
+            "zone_id": 1,
+            "day_max_buy_count": 0,
+            "is_skip": 1,
+            "rmb_status": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "000000000000000000000003000000000000000000000000000000000001000000000000000000000000000100010000000001000000000000000100"
+        }
+      ],
+      "confirmedQueries": 5
+    },
+    {
+      "name": "changed-role",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": false,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793621877,
+          "role": {
+            "rid": 8,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        }
+      ],
+      "confirmedQueries": 0
+    },
+    {
+      "name": "cross-day",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": false,
+      "done": 0,
+      "transcript": [
+        {
+          "command": 20200,
+          "values": {},
+          "reply": {
+            "rank": 0,
+            "score": 0,
+            "can_combat_num": 0,
+            "buy_combat_num": 0,
+            "ref_time": 0,
+            "start_time": 0,
+            "end_time": 0,
+            "cont_win": 0
+          },
+          "serverTime": 1793708277,
+          "role": {
+            "rid": 7,
+            "srv_id": "ns_300",
+            "name": "Fixture"
+          },
+          "cancelled": false,
+          "requestHex": "",
+          "replyHex": "00000000000000000000000000000000000000000000"
+        }
+      ],
+      "confirmedQueries": 0
+    },
+    {
+      "name": "before-stop",
+      "options": {
+        "fight": false,
+        "dry_run": false
+      },
+      "ok": false,
+      "done": 0,
+      "transcript": [],
+      "confirmedQueries": 0
+    }
+  ],
+  "nativeFixtures": {
+    "role": {
+      "rid": 7,
+      "srv_id": "ns_300",
+      "name": "Fixture",
+      "lev": 90,
+      "is_vip": 0,
+      "vip_lev": 0,
+      "vip_exp": 0,
+      "is_show_vip": 0,
+      "sex": 0,
+      "career": 0,
+      "face_id": 0,
+      "event": 0,
+      "gid": 77,
+      "gsrv_id": "ns_300",
+      "position": 0,
+      "gname": "",
+      "signature": "",
+      "exp_max": 0,
+      "exp_total_nextlev": 0,
+      "buffs": [],
+      "reg_time": 0,
+      "guild_lev": 3,
+      "power": 0,
+      "is_first_rename": 0,
+      "avatar_base_id": 0,
+      "guild_quit_time": 0,
+      "look_id": 0,
+      "max_power": 0,
+      "auto_pk": 0,
+      "fans_num": 0,
+      "arena_elite_lev": 0,
+      "city_id": 0,
+      "room_bbs_set": 0,
+      "backdrop_id": 0,
+      "is_open_home": 0,
+      "sprite_lev": 0,
+      "sprites": [],
+      "face_file": "",
+      "face_update_time": 0,
+      "helper_base_id": 0
+    },
+    "assets": {
+      "lev": 90,
+      "exp": 0,
+      "gold": 0,
+      "gold_acc": 0,
+      "coin": 0,
+      "red_gold": 0,
+      "energy": 0,
+      "energy_max": 0,
+      "arena_cent": 0,
+      "activity": 0,
+      "guild": 0,
+      "hero_soul": 0,
+      "friend_point": 0,
+      "boss_point": 0,
+      "silver_coin": 0,
+      "star_hun": 0,
+      "star_point": 0,
+      "arena_guesscent": 0,
+      "sky_coin": 0,
+      "hero_exp": 0,
+      "recruit_hero": 0,
+      "recruithigh_hero": 0,
+      "expedition_medal": 0,
+      "elite_coin": 0,
+      "holy_eqm_coin": 0,
+      "skin_debris": 0,
+      "cluster_coin": 0,
+      "home_coin": 0,
+      "hallow_refine": 0,
+      "cluster_guess_cent": 0,
+      "feather_exchange": 0,
+      "brave_symbol": 0,
+      "peak_guess_cent": 0,
+      "acc_recruit_hero": 0,
+      "predict_point": 0,
+      "favor_tool": 0,
+      "favor_times_tool": 0,
+      "play_video_tool": 0,
+      "play_point": 0,
+      "max_play_point": 0,
+      "fj_activity": 0,
+      "secret_coin": 0,
+      "fish_coin": 0,
+      "sea_coin": 0
+    },
+    "replies": {
+      "20200": {
+        "value": {
+          "rank": 23,
+          "score": 1200,
+          "can_combat_num": 3,
+          "buy_combat_num": 0,
+          "ref_time": -1,
+          "start_time": 1793620000,
+          "end_time": 1793700000,
+          "cont_win": 0
+        },
+        "hex": "0017000004b00300ffffffff6ae878206ae9b0a00000"
+      },
+      "20201": {
+        "value": {
+          "f_list": [
+            {
+              "idx": 1,
+              "rid": 8,
+              "srv_id": "ns_301",
+              "name": "Arena Rival",
+              "lev": 0,
+              "sex": 0,
+              "face": 0,
+              "power": 0,
+              "score": 0,
+              "get_score": 0,
+              "status": 0,
+              "p_list": [],
+              "face_update_time": 0,
+              "face_file": "",
+              "gid": 0,
+              "gsrv_id": "",
+              "gname": ""
+            }
+          ],
+          "type": 0
+        },
+        "hex": "0001010000000800066e735f333031000b4172656e6120526976616c00000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "20220": {
+        "value": {
+          "rank_list": []
+        },
+        "hex": "0000"
+      },
+      "20221": {
+        "value": {
+          "rank": 23,
+          "score": 1200,
+          "worship": 0,
+          "rank_list": []
+        },
+        "hex": "0017000004b0000000000000"
+      },
+      "24900": {
+        "value": {
+          "lev": 2,
+          "score": -20,
+          "day_combat_count": 3,
+          "day_buy_count": 0,
+          "match_cd_time": 0,
+          "rank": 0,
+          "is_king": 0,
+          "promoted_info": [],
+          "state": 1,
+          "period": 5,
+          "start_time": 1793600000,
+          "end_time": 1794200000,
+          "state_time": 100,
+          "lev_reward": [
+            {
+              "lev": 2,
+              "flag": 1
+            }
+          ],
+          "zone_id": 2,
+          "day_max_buy_count": 0,
+          "is_skip": 1,
+          "rmb_status": 0
+        },
+        "hex": "00000002ffffffec000000030000000000000000000000000001000000056ae82a006af151c000000064000100020100000002000000000000000100"
+      },
+      "24905": {
+        "value": {
+          "state": 0,
+          "end_time": 60
+        },
+        "hex": "000000003c"
+      },
+      "24901": {
+        "value": {
+          "day_combat_count": 3,
+          "match_cd_time": 0,
+          "to_combat_time": 0,
+          "is_match": 0,
+          "rand_list": [
+            {
+              "end_time": 1793700000,
+              "rid": 9,
+              "srv_id": "ns_302",
+              "name": "Elite Rival",
+              "gname": "",
+              "power": 0,
+              "lev": 0,
+              "sex": 0,
+              "face": 0,
+              "look_id": 0,
+              "score": 0,
+              "elite_lev": 0,
+              "defense": [],
+              "face_update_time": 0,
+              "face_file": ""
+            }
+          ]
+        },
+        "hex": "0000000300000000000000000000016ae9b0a00000000900066e735f333032000b456c69746520526976616c0000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "24911": {
+        "value": {
+          "rank": 0,
+          "elite_lev": 0,
+          "score": 0,
+          "period": 5,
+          "arena_elite_rank": [
+            {
+              "rank": 1,
+              "rid": 13,
+              "srv_id": "ns_306",
+              "name": "Elite Ranked Rival",
+              "lev": 0,
+              "face": 0,
+              "power": 0,
+              "score": 0,
+              "elite_lev": 0,
+              "avatar_id": 0,
+              "look_id": 0,
+              "face_update_time": 0,
+              "face_file": ""
+            }
+          ],
+          "zone_id": 2,
+          "max_zone_id": 3
+        },
+        "hex": "00000000000000000000000000000005000100010000000d00066e735f3330360012456c6974652052616e6b656420526976616c00000000000000000000000000000000000000000000000000000000000000000000000200000003"
+      },
+      "24940": {
+        "value": {
+          "best_mvp": 0,
+          "my_score": 123,
+          "my_elite_lev": 2,
+          "period": 5,
+          "max_lev": 0,
+          "max_score": 0,
+          "combat_win_count1": 0,
+          "combat_all_count1": 0,
+          "combat_win_count2": 0,
+          "combat_all_count2": 0,
+          "max_dps": 0,
+          "winning_streak": 0,
+          "rid": 9,
+          "srv_id": "ns_302",
+          "name": "Strongest Rival",
+          "lev": 0,
+          "sex": 0,
+          "g_rid": 0,
+          "g_srv_id": "",
+          "gname": "",
+          "power": [],
+          "face": 0,
+          "score": 0,
+          "elite_lev": 0,
+          "avatar_id": 0,
+          "face_update_time": 0,
+          "face_file": "",
+          "log_zone_id": 0,
+          "log_rank": 0,
+          "use_skin": 0
+        },
+        "hex": "000000000000007b00000002000000050000000000000000000000000000000000000000000000000000000000000900066e735f333032000f5374726f6e6765737420526976616c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "24312": {
+        "value": {
+          "code": 1
+        },
+        "hex": "01"
+      },
+      "24300": {
+        "value": {
+          "rank": 120,
+          "best_rank": 80,
+          "can_combat_num": 3,
+          "buy_combat_num": 0,
+          "ref_time": -1,
+          "combat_time": 1793621900
+        },
+        "hex": "007800500300ffffffff6ae87f8c"
+      },
+      "24301": {
+        "value": {
+          "f_list": [
+            {
+              "rid": 10,
+              "srv_id": "ns_303",
+              "idx": 1,
+              "name": "Ladder Rival",
+              "lev": 0,
+              "sex": 0,
+              "face": 0,
+              "power": 0,
+              "rank": 110,
+              "look": 0,
+              "face_update_time": 0,
+              "face_file": ""
+            }
+          ],
+          "type": 0
+        },
+        "hex": "00010000000a00066e735f33303301000c4c616464657220526976616c00000000000000000000000000006e0000000000000000000000"
+      },
+      "24308": {
+        "value": {
+          "rank_list": []
+        },
+        "hex": "0000"
+      },
+      "24309": {
+        "value": {
+          "rank": 120,
+          "best_rank": 80,
+          "rank_list": []
+        },
+        "hex": "007800500000"
+      },
+      "24204": {
+        "value": {
+          "status": 4,
+          "flag": 1,
+          "start_time": 1793620000,
+          "end_time": 1793700000
+        },
+        "hex": "04016ae878206ae9b0a0"
+      },
+      "24200": {
+        "value": {
+          "count": 1,
+          "result": 0,
+          "ranks": [],
+          "gname1": "Our Guild",
+          "hp1": 0,
+          "buff_lev1": 0,
+          "gname2": "Other Guild",
+          "g_id": 88,
+          "g_sid": "ns_304",
+          "hp2": 0,
+          "defense": [
+            {
+              "pos": 1,
+              "rid": 0,
+              "srv_id": "",
+              "name": "",
+              "lev": 0,
+              "face": 0,
+              "power": 0,
+              "hp": 100,
+              "hp_max": 100,
+              "relic_def_count": 0,
+              "status": 0,
+              "face_update_time": 0,
+              "face_file": ""
+            },
+            {
+              "pos": 2,
+              "rid": 11,
+              "srv_id": "ns_304",
+              "name": "Guild Rival",
+              "lev": 0,
+              "face": 0,
+              "power": 0,
+              "hp": 50,
+              "hp_max": 100,
+              "relic_def_count": 0,
+              "status": 0,
+              "face_update_time": 0,
+              "face_file": ""
+            }
+          ]
+        },
+        "hex": "0000000100000000094f7572204775696c6400000000000b4f74686572204775696c640000005800066e735f333034000000020100000000000000000000000000000000000000640064000000000000000000020000000b00066e735f333034000b4775696c6420526976616c0000000000000000000000320064000000000000000000"
+      },
+      "24213": {
+        "value": {
+          "ranks": []
+        },
+        "hex": "0000"
+      },
+      "24205": {
+        "value": {
+          "match_info": []
+        },
+        "hex": "0000"
+      },
+      "12900": {
+        "value": {
+          "is_cluster": 0,
+          "type": 0,
+          "start": 1,
+          "num": 10,
+          "len": 1,
+          "time": 1793621877,
+          "my_idx": 23,
+          "lev": 0,
+          "face_id": 0,
+          "avatar_bid": 0,
+          "name": "Fixture",
+          "my_val1": "1200",
+          "my_val2": "",
+          "my_val3": "",
+          "rank_list": [
+            {
+              "rid": 12,
+              "srv_id": "ns_305",
+              "name": "Ranked Rival",
+              "guild_name": "",
+              "val2": 0,
+              "face_id": 0,
+              "avatar_bid": 0,
+              "val1": "999999",
+              "val2s": "Guild",
+              "val3s": "Unparsed",
+              "idx": 1,
+              "look_id": 0,
+              "val4": 0,
+              "face_update_time": 0,
+              "face_file": ""
+            }
+          ],
+          "face_update_time": 0,
+          "face_file": ""
+        },
+        "hex": "000000010a016ae87f7500170000000000000007466978747572650004313230300000000000010000000c00066e735f333035000c52616e6b656420526976616c000000000000000000000000000639393939393900054775696c640008556e70617273656401000000000000000000000000000000000000"
+      },
+      "10905": {
+        "value": {
+          "world_lev": 90
+        },
+        "hex": "005a"
+      },
+      "10906": {
+        "value": {
+          "open_day": 4
+        },
+        "hex": "00000004"
+      }
+    },
+    "arenaRobotOpponents": {
+      "value": {
+        "f_list": [
+          {
+            "idx": 1,
+            "rid": 1,
+            "srv_id": "",
+            "name": "Fixture Robot A",
+            "lev": 0,
+            "sex": 0,
+            "face": 0,
+            "power": 0,
+            "score": 0,
+            "get_score": 0,
+            "status": 0,
+            "p_list": [],
+            "face_update_time": 0,
+            "face_file": "",
+            "gid": 0,
+            "gsrv_id": "",
+            "gname": ""
+          },
+          {
+            "idx": 2,
+            "rid": 2,
+            "srv_id": "",
+            "name": "Fixture Robot B",
+            "lev": 0,
+            "sex": 0,
+            "face": 0,
+            "power": 0,
+            "score": 0,
+            "get_score": 0,
+            "status": 0,
+            "p_list": [],
+            "face_update_time": 0,
+            "face_file": "",
+            "gid": 0,
+            "gsrv_id": "",
+            "gname": ""
+          },
+          {
+            "idx": 3,
+            "rid": 8,
+            "srv_id": "ns_301",
+            "name": "Arena Rival",
+            "lev": 0,
+            "sex": 0,
+            "face": 0,
+            "power": 0,
+            "score": 0,
+            "get_score": 0,
+            "status": 0,
+            "p_list": [],
+            "face_update_time": 0,
+            "face_file": "",
+            "gid": 0,
+            "gsrv_id": "",
+            "gname": ""
+          }
+        ],
+        "type": 0
+      },
+      "hex": "000301000000010000000f4669787475726520526f626f74204100000000000000000000000000000000000000000000000000000000000000000002000000020000000f4669787475726520526f626f742042000000000000000000000000000000000000000000000000000000000000000000030000000800066e735f333031000b4172656e6120526976616c00000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "adaptations": [
+      "Native positive current-session level, elite world and guild server-day preflight.",
+      "Ladder24312 precedes details; no read retry on a closed Rust session.",
+      "Elite24900 season controls details;24905 matching closure does not close the season.",
+      "Guild24200 defense needs matched phase4/5;24205 matchup list is separate.",
+      "Native gate rechecks are separate reads, never rewritten Python transcripts.",
+      "Only20201 opponent robots retain an exact empty server namespace; other player routes require a server."
+    ]
+  },
+  "sources": {
+    "bot/pvp_runtime.py": "6634a7388a6469926475c3d241cde7d42464634f46147d5c6bb866d180444aa7",
+    "bot/test_pvp_runtime.py": "583b25dde5fd984c99c700480ebe049954b87eef41fc81b8394969242e1e4c23",
+    "bot/protos.json": "8b4ce6bb20e76c304ea2056c3cdfc449dd0f8fb8a1d92efd52c1eb02b89059d8",
+    "bot/task_config.py": "4b1f3cc0f06d3b0ac51fa041d7f8f5712b04b7a3445fcc007802678868e271b5",
+    "bot/arena_runtime.py": "982c3fd39a99ac42566e0cc4931e3e08106c3d99e239dcd134312386b36a8fc1",
+    "src_lua/game/arena/arena_controller.lua": "c407b15a9349c37d424e0109696ca6f89371c7137ec7838f646564817fc8cfd0",
+    "src_lua/game/arena/arena_model.lua": "76d5c4fdf35512a34cf641b3b4a1d14df65f6bca2b2973c2a79929428dec543b",
+    "src_lua/game/arena/arena_loop_challenge_vo.lua": "b62e232d829e92f3f21f159da123b1ef51855bc2077640e6dce5640284175635",
+    "src_lua/game/arena/view/loop/arena_loop_challenge_panel.lua": "b523da850f055103e5eb0b54c2fbcb9f27fc512274485d1c6b151b4c8f9b83db",
+    "src_lua/game/elitematch/elitematch_model.lua": "13a90c8a271c5a7d2381d552d4baae2ebc9c4e7214237b93b329fe1df19b5b07",
+    "src_lua/game/elitematch/elitematch_controller.lua": "fab8f0f5a639ca2acd722f39ca4b75999988be568edab53c19cca3e65263561b",
+    "src_lua/game/ladder/ladder_controller.lua": "cc5436c95b8a7c11932d26f41d6d4c0de64206d33963da92d095948c93b24ec6",
+    "src_lua/game/guildwar/guildwar_controller.lua": "308a695d5da2fd5252589c1562c0857c79c89ac8e5519ac3af6543ceaca30ade",
+    "src_lua/game/guildwar/view/guildwar_main_window.lua": "d08d34d4b87605e6d68dcfa6414fb490710feedd500b71e9b638b4aa5394f37e"
+  }
+}

@@ -1,0 +1,256 @@
+[
+  {
+    "kind": "login",
+    "value": null,
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {},
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 0,
+      "status_list": []
+    },
+    "accepted": true
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 0,
+      "status_list": [
+        {
+          "day": 1,
+          "status": 2
+        },
+        {
+          "day": 7,
+          "status": 1
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": true,
+      "status_list": [
+        {
+          "day": 1,
+          "status": 2
+        },
+        {
+          "day": 7,
+          "status": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 2,
+      "status_list": [
+        {
+          "day": 1,
+          "status": 2
+        },
+        {
+          "day": 7,
+          "status": 1
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 0,
+      "status_list": null
+    },
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 0,
+      "status_list": [
+        {
+          "day": 8,
+          "status": 2
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 0,
+      "status_list": [
+        {
+          "day": 1,
+          "status": 2
+        },
+        {
+          "day": 1,
+          "status": 2
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 0,
+      "status_list": [
+        {
+          "day": 1,
+          "status": 0
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 0,
+      "status_list": [
+        {
+          "day": true,
+          "status": 2
+        }
+      ]
+    },
+    "accepted": false
+  },
+  {
+    "kind": "login",
+    "value": {
+      "type": 1,
+      "status_list": [
+        {
+          "day": 8,
+          "status": 2
+        }
+      ]
+    },
+    "accepted": true
+  },
+  {
+    "kind": "month",
+    "value": null,
+    "accepted": false
+  },
+  {
+    "kind": "month",
+    "value": {},
+    "accepted": false
+  },
+  {
+    "kind": "month",
+    "value": {
+      "card1_is_reward": 1,
+      "card1_end_time": 1793800000,
+      "card1_days": 0,
+      "card1_acc": 0,
+      "card2_is_reward": 1,
+      "card2_end_time": 1793800000,
+      "card2_days": 0,
+      "card2_acc": 0
+    },
+    "accepted": true
+  },
+  {
+    "kind": "month",
+    "value": {
+      "card1_is_reward": 1,
+      "card1_end_time": 1793800000,
+      "card1_days": true,
+      "card1_acc": 0,
+      "card2_is_reward": 1,
+      "card2_end_time": 1793800000,
+      "card2_days": 0,
+      "card2_acc": 0
+    },
+    "accepted": false
+  },
+  {
+    "kind": "month",
+    "value": {
+      "card1_is_reward": 1,
+      "card1_end_time": 1793800000,
+      "card1_days": 0,
+      "card1_acc": 0,
+      "card2_is_reward": 1,
+      "card2_end_time": 1793800000,
+      "card2_days": 0,
+      "card2_acc": 65536
+    },
+    "accepted": false
+  },
+  {
+    "kind": "month",
+    "value": {
+      "card1_is_reward": 3,
+      "card1_end_time": 1793800000,
+      "card1_days": 0,
+      "card1_acc": 0,
+      "card2_is_reward": 1,
+      "card2_end_time": 1793800000,
+      "card2_days": 0,
+      "card2_acc": 0
+    },
+    "accepted": false
+  },
+  {
+    "kind": "month",
+    "value": {
+      "card1_is_reward": 1,
+      "card1_end_time": 1793800000,
+      "card1_days": 0,
+      "card1_acc": 0,
+      "card2_is_reward": 1,
+      "card2_end_time": -1,
+      "card2_days": 0,
+      "card2_acc": 0
+    },
+    "accepted": false
+  },
+  {
+    "kind": "month",
+    "value": {
+      "card1_is_reward": 0,
+      "card1_end_time": 1793800000,
+      "card1_days": 0,
+      "card1_acc": 0,
+      "card2_is_reward": 1,
+      "card2_end_time": 1793800000,
+      "card2_days": 0,
+      "card2_acc": 0
+    },
+    "accepted": true
+  },
+  {
+    "kind": "month",
+    "value": {
+      "card1_is_reward": 1,
+      "card1_end_time": 1793800000,
+      "card1_days": 0,
+      "card1_acc": 0,
+      "card2_is_reward": 1,
+      "card2_end_time": 1793800000,
+      "card2_days": 65535,
+      "card2_acc": 0
+    },
+    "accepted": true
+  }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "function_id": 630,
+  "group_id": 3,
+  "holiday_id": 997013,
+  "partner_name": "暴走浪花"
+ },
+ {
+  "function_id": 631,
+  "group_id": 2,
+  "holiday_id": 997014,
+  "partner_name": "湮滅星霜"
+ },
+ {
+  "function_id": 633,
+  "group_id": 4,
+  "holiday_id": 997015,
+  "partner_name": "重力星神"
+ },
+ {
+  "function_id": 632,
+  "group_id": 5,
+  "holiday_id": 997016,
+  "partner_name": "荊棘公主"
+ },
+ {
+  "function_id": 902,
+  "group_id": 6,
+  "holiday_id": 97017,
+  "partner_name": "深淵鯨鯊"
+ },
+ {
+  "function_id": 634,
+  "group_id": 7,
+  "holiday_id": 997018,
+  "partner_name": "禁空之翼"
+ },
+ {
+  "function_id": 635,
+  "group_id": 8,
+  "holiday_id": 997019,
+  "partner_name": "樱花妹·阿璃"
+ },
+ {
+  "function_id": 636,
+  "group_id": 9,
+  "holiday_id": 997021,
+  "partner_name": "海淵塞壬"
+ },
+ {
+  "function_id": 637,
+  "group_id": 10,
+  "holiday_id": 997022,
+  "partner_name": "天截蒼穹"
+ },
+ {
+  "function_id": 638,
+  "group_id": 11,
+  "holiday_id": 997023,
+  "partner_name": "戰爭召喚"
+ }
+]

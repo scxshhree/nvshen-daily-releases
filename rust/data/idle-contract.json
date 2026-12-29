@@ -1,0 +1,1281 @@
+{
+  "schema": 1,
+  "pools": [
+    {
+      "value": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "accepted": true,
+      "seconds": 600,
+      "rewards": {
+        "7": 100
+      }
+    },
+    {
+      "value": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "accepted": true,
+      "seconds": 0,
+      "rewards": {
+        "7": 0
+      }
+    },
+    {
+      "value": {
+        "hook_time": 10,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "accepted": true,
+      "seconds": 10,
+      "rewards": {
+        "7": 0
+      }
+    },
+    {
+      "value": {
+        "hook_time": 10,
+        "list": []
+      },
+      "accepted": true,
+      "seconds": 10,
+      "rewards": {}
+    },
+    {
+      "value": {
+        "hook_time": 4294967295,
+        "list": [
+          {
+            "bid": 4294967295,
+            "num": 4294967295
+          }
+        ]
+      },
+      "accepted": true,
+      "seconds": 4294967295,
+      "rewards": {
+        "4294967295": 4294967295
+      }
+    },
+    {
+      "value": null,
+      "accepted": false
+    },
+    {
+      "value": {},
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": true,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": -1,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 4294967296,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 10,
+        "list": null
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 10,
+        "list": [
+          null
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 10,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          },
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": true
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": -1
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 4294967296
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 10,
+        "list": [
+          {
+            "bid": 0,
+            "num": 100
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 10,
+        "list": [
+          {
+            "bid": true,
+            "num": 100
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 10,
+        "list": [
+          {
+            "bid": 7,
+            "num": 1,
+            "extra": 1
+          }
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ],
+        "_trailing": 1
+      },
+      "accepted": false
+    },
+    {
+      "value": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "accepted": false
+    }
+  ],
+  "identities": [
+    {
+      "rid": 7,
+      "server": "fixture",
+      "pythonJson": "[7, \"fixture\"]",
+      "digest": "496235c53cb9b298c12ab360433d4c165f412da88b2d8fed7a75e29a72f67ccd"
+    },
+    {
+      "rid": 123,
+      "server": "ns_300",
+      "pythonJson": "[123, \"ns_300\"]",
+      "digest": "46f3d2d546ad83e718bc7ee48fef08f5a7e03b4080b09762cbf4c615a58071ee"
+    },
+    {
+      "rid": 4294967295,
+      "server": "zone \"x\"",
+      "pythonJson": "[4294967295, \"zone \\\"x\\\"\"]",
+      "digest": "ab2c4911c0b86a11efd34e473e7b93519b6997c0cfc618a7eeb78f69c4d896ae"
+    },
+    {
+      "rid": 9,
+      "server": "測試🌟",
+      "pythonJson": "[9, \"\\u6e2c\\u8a66\\ud83c\\udf1f\"]",
+      "digest": "4b7c98526f64cb68258fb071abcd2132492b02b47885574cfa1ecaea4d2d052f"
+    }
+  ],
+  "cases": [
+    {
+      "name": "normal",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 0,
+            "list": [
+              {
+                "bid": 7,
+                "num": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "confirmed": true,
+      "accepted": true,
+      "deferred": false,
+      "unknownWrite": false,
+      "energyCreditVerified": true
+    },
+    {
+      "name": "no-credit",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": false,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 0,
+            "list": [
+              {
+                "bid": 7,
+                "num": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "confirmed": true,
+      "accepted": true,
+      "deferred": false,
+      "unknownWrite": false,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "unchanged-credit",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1000,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 0,
+            "list": [
+              {
+                "bid": 7,
+                "num": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "confirmed": true,
+      "accepted": true,
+      "deferred": false,
+      "unknownWrite": false,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "no-expected-energy",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 5,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1000,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 5,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 0,
+            "list": [
+              {
+                "bid": 7,
+                "num": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "confirmed": true,
+      "accepted": true,
+      "deferred": false,
+      "unknownWrite": false,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "preview",
+      "dry": true,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "confirmed": false,
+      "accepted": false,
+      "deferred": false,
+      "unknownWrite": false,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "empty",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "confirmed": false,
+      "accepted": false,
+      "deferred": false,
+      "unknownWrite": false,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "deferred",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 27000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "confirmed": false,
+      "accepted": false,
+      "deferred": true,
+      "unknownWrite": false,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "missing-capacity",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "confirmed": false,
+      "accepted": false,
+      "deferred": false,
+      "unknownWrite": false,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "no-headroom",
+      "dry": false,
+      "deferIntelligence": false,
+      "headroom": 0,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 0,
+            "list": [
+              {
+                "bid": 7,
+                "num": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ok": true,
+      "confirmed": true,
+      "accepted": true,
+      "deferred": false,
+      "unknownWrite": false,
+      "energyCreditVerified": true
+    },
+    {
+      "name": "reject",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 0,
+            "msg": ""
+          }
+        }
+      ],
+      "ok": false,
+      "confirmed": false,
+      "accepted": false,
+      "deferred": false,
+      "unknownWrite": true,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "no-reset",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "confirmed": false,
+      "accepted": true,
+      "deferred": false,
+      "unknownWrite": true,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "decrease-not-reset",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 300,
+        "list": [
+          {
+            "bid": 7,
+            "num": 50
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 300,
+            "list": [
+              {
+                "bid": 7,
+                "num": 50
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "confirmed": false,
+      "accepted": true,
+      "deferred": false,
+      "unknownWrite": true,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "new-reward",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 1,
+        "list": [
+          {
+            "bid": 99999,
+            "num": 500
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        },
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 1,
+            "list": [
+              {
+                "bid": 99999,
+                "num": 500
+              }
+            ]
+          }
+        }
+      ],
+      "ok": false,
+      "confirmed": false,
+      "accepted": true,
+      "deferred": false,
+      "unknownWrite": true,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "new-day",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        }
+      ],
+      "ok": false,
+      "confirmed": false,
+      "accepted": false,
+      "deferred": false,
+      "unknownWrite": true,
+      "energyCreditVerified": false
+    },
+    {
+      "name": "stop-after-send",
+      "dry": false,
+      "deferIntelligence": true,
+      "headroom": 2000,
+      "before": {
+        "hook_time": 600,
+        "list": [
+          {
+            "bid": 7,
+            "num": 100
+          }
+        ]
+      },
+      "after": {
+        "hook_time": 0,
+        "list": [
+          {
+            "bid": 7,
+            "num": 0
+          }
+        ]
+      },
+      "assets": {
+        "lev": 100,
+        "coin": 123,
+        "activity": 0,
+        "energy": 1000,
+        "energy_max": 27000
+      },
+      "push": true,
+      "updated": 1100,
+      "transcript": [
+        {
+          "command": 13017,
+          "values": {},
+          "reply": {
+            "hook_time": 600,
+            "list": [
+              {
+                "bid": 7,
+                "num": 100
+              }
+            ]
+          }
+        },
+        {
+          "command": 13018,
+          "values": {},
+          "reply": {
+            "code": 1,
+            "msg": ""
+          }
+        }
+      ],
+      "ok": false,
+      "confirmed": false,
+      "accepted": false,
+      "deferred": false,
+      "unknownWrite": true,
+      "energyCreditVerified": false
+    }
+  ]
+}

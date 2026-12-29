@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "gifts": {
+    "39158": {
+      "id": 39158,
+      "name": "自選信物",
+      "choices": [
+        {
+          "id": 39158,
+          "bid": 17210,
+          "num": 1,
+          "bind": 1,
+          "career": 0,
+          "sex": 2,
+          "min_lev": 1,
+          "max_lev": 999,
+          "auto_open": 1,
+          "sort_id": 1
+        },
+        {
+          "id": 39158,
+          "bid": 17211,
+          "num": 1,
+          "bind": 1,
+          "career": 0,
+          "sex": 2,
+          "min_lev": 1,
+          "max_lev": 999,
+          "auto_open": 1,
+          "sort_id": 2
+        }
+      ]
+    }
+  },
+  "sourceHashes": {
+    "hotfix_lua/config/gift_data.lua": "0e4b329f9ee6f2c4686a30c2ff603e9a550a7d13d15154135ccfca0884c618c4"
+  }
+}

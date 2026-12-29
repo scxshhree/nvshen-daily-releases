@@ -1,0 +1,1148 @@
+{
+  "schema": 1,
+  "syntheticOnly": true,
+  "alreadyClaimedMessages": [
+    "已兌換過該禮包",
+    "已兑换过该礼包",
+    "已經兌換過該禮包",
+    "已經領取過該禮包",
+    "已经兑换过该礼包",
+    "已经领取过该礼包",
+    "已領取過該禮包",
+    "已领取过该礼包"
+  ],
+  "identities": [
+    {
+      "rid": 7,
+      "server": "ns_300",
+      "pythonJson": "[7, \"ns_300\"]",
+      "digest": "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822"
+    },
+    {
+      "rid": 7,
+      "server": "fixture server",
+      "pythonJson": "[7, \"fixture server\"]",
+      "digest": "b72a371fcd43001cce10223ac148f5261d3281ff9f0aee574219e314c6594ac8"
+    },
+    {
+      "rid": 7,
+      "server": "quote\"slash\\",
+      "pythonJson": "[7, \"quote\\\"slash\\\\\"]",
+      "digest": "ea4cc8340a4bc2920c1213066a46141b76774ddd7db935939a2594f357c928ce"
+    },
+    {
+      "rid": 7,
+      "server": "",
+      "pythonJson": "[7, \"\\u007f\"]",
+      "digest": "46790bd4956ee8724c1db7f8371540ecc94083c7a34864d19fd038b6cfe5e274"
+    },
+    {
+      "rid": 7,
+      "server": "合服",
+      "pythonJson": "[7, \"\\u5408\\u670d\"]",
+      "digest": "e1323a270e14cccb235440f3ffcc5dcce8bf1a37f0c2f7c38dc8fe5a22440e6e"
+    },
+    {
+      "rid": 7,
+      "server": "星🌏",
+      "pythonJson": "[7, \"\\u661f\\ud83c\\udf0f\"]",
+      "digest": "4bfb27f3f2c4bf1902c7b2f40c92a1305d9501f1fc3fb757a43cb6dff8b52abd"
+    },
+    {
+      "rid": 4294967295,
+      "server": "ns_1",
+      "pythonJson": "[4294967295, \"ns_1\"]",
+      "digest": "98c62037309e3c8e262013ee02c7079386d554866583c8bb520f6a0af9c9dda4"
+    }
+  ],
+  "cases": [
+    {
+      "name": "accepted-and-local-repeat",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 2,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 2,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "accepted",
+          "FIXTURE_TWO": "accepted"
+        }
+      }
+    },
+    {
+      "name": "explicit-refusal-continues",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "fixture invalid"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 1,
+          "alreadyClaimed": 0,
+          "rejected": 1,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_TWO": "accepted"
+        }
+      }
+    },
+    {
+      "name": "partial-then-unknown",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": null
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 1,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 1,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "accepted",
+          "FIXTURE_TWO": "pending"
+        }
+      }
+    },
+    {
+      "name": "preview-offline",
+      "syntheticOnly": true,
+      "dry": true,
+      "contextChange": null,
+      "transcript": [],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": false,
+        "skipped": true,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {}
+    },
+    {
+      "name": "already-0",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已兌換過該禮包。!！"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已兌換過該禮包。!！"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "alreadyClaimed",
+          "FIXTURE_TWO": "alreadyClaimed"
+        }
+      }
+    },
+    {
+      "name": "already-1",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已兑换过该礼包。!！"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已兑换过该礼包。!！"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "alreadyClaimed",
+          "FIXTURE_TWO": "alreadyClaimed"
+        }
+      }
+    },
+    {
+      "name": "already-2",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已經兌換過該禮包。!！"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已經兌換過該禮包。!！"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "alreadyClaimed",
+          "FIXTURE_TWO": "alreadyClaimed"
+        }
+      }
+    },
+    {
+      "name": "already-3",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已經領取過該禮包。!！"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已經領取過該禮包。!！"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "alreadyClaimed",
+          "FIXTURE_TWO": "alreadyClaimed"
+        }
+      }
+    },
+    {
+      "name": "already-4",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已经兑换过该礼包。!！"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已经兑换过该礼包。!！"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "alreadyClaimed",
+          "FIXTURE_TWO": "alreadyClaimed"
+        }
+      }
+    },
+    {
+      "name": "already-5",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已经领取过该礼包。!！"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已经领取过该礼包。!！"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "alreadyClaimed",
+          "FIXTURE_TWO": "alreadyClaimed"
+        }
+      }
+    },
+    {
+      "name": "already-6",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已領取過該禮包。!！"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已領取過該禮包。!！"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "alreadyClaimed",
+          "FIXTURE_TWO": "alreadyClaimed"
+        }
+      }
+    },
+    {
+      "name": "already-7",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已领取过该礼包。!！"
+          }
+        },
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_TWO"
+          },
+          "reply": {
+            "code": 0,
+            "msg": "\u001c已领取过该礼包。!！"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": true,
+        "done": 0,
+        "idle": true,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 2,
+          "rejected": 0,
+          "unknownWrite": false,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "alreadyClaimed",
+          "FIXTURE_TWO": "alreadyClaimed"
+        }
+      }
+    },
+    {
+      "name": "malformed-0",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": null
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "malformed-1",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {}
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "malformed-2",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": true,
+            "msg": ""
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "malformed-3",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "malformed-4",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 2,
+            "msg": ""
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "malformed-5",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 255,
+            "msg": ""
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "malformed-6",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": null,
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "",
+            "_trailing": 1
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "context-role",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": "role",
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "context-name",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": "name",
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "context-server",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": "server",
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "context-day",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": "day",
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "context-stop",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": "stop",
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    },
+    {
+      "name": "context-eof",
+      "syntheticOnly": true,
+      "dry": false,
+      "contextChange": "eof",
+      "transcript": [
+        {
+          "command": 10945,
+          "values": {
+            "card_id": "FIXTURE_ONE"
+          },
+          "reply": {
+            "code": 1,
+            "msg": "fixture accepted"
+          }
+        }
+      ],
+      "pythonResult": {
+        "ok": false,
+        "done": 0,
+        "idle": false,
+        "skipped": false,
+        "summary": {
+          "kind": "giftCodes",
+          "requested": 2,
+          "accepted": 0,
+          "alreadyClaimed": 0,
+          "rejected": 0,
+          "unknownWrite": true,
+          "rewardDeliveryVerified": false
+        }
+      },
+      "pythonRepeat": null,
+      "originalReceipts": {
+        "62880dfd83f3b443b95b519e082076d9a950917d55e96ebfbe6347041853b822.json": {
+          "FIXTURE_ONE": "pending"
+        }
+      }
+    }
+  ],
+  "sourceHashes": {
+    "bot/gift_code.py": "4abbd1deeb2acf6ba13d14c1c68c57b7d4c6dd17947bda619935a405ddaf9782"
+  },
+  "parityBoundary": "Original Python transcripts are retained separately. Rust additionally uses lifetime SQLite admission, durable dual-store mirroring, task-wide unknown exclusion, retained unknown locks and serialized clock barriers."
+}

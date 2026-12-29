@@ -1,0 +1,7343 @@
+{
+  "schema": 1,
+  "maxFloor": 3,
+  "skipLevel": 40,
+  "events": {
+    "0": {
+      "name": "",
+      "type": 0,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "710201": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10101
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710202": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10201
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710203": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "710204": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "710205": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "710206": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "710301": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10102
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710302": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10202
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710303": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "710304": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "710305": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "710306": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "710401": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10103
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710402": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10203
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710403": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "710404": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "710405": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "710406": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "710501": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10104
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710502": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10204
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710503": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "710504": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "710505": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "710506": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "710601": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10105
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710602": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10205
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710603": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "710604": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "710605": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "710606": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "710701": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10106
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710702": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10206
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710703": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "710704": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "710705": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "710706": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "710801": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10107
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710802": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10207
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710803": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "710804": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "710805": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "710806": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "710901": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10108
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710902": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10208
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "710903": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "710904": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "710905": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "710906": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "711001": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "711002": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "711003": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "711004": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "711005": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "711006": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "711101": {
+      "name": "敵將首領",
+      "type": 1,
+      "exchange_id": 3023,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          30101
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720201": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10111
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720202": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10211
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720203": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "720204": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "720205": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "720206": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "720301": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10112
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720302": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10212
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720303": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "720304": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "720305": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "720306": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "720401": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720402": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720403": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "720404": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "720405": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "720406": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "720501": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10113
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720502": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10213
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720503": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "720504": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "720505": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "720506": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "720601": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10114
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720602": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10214
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720603": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "720604": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "720605": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "720606": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "720701": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10115
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720702": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10215
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720703": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "720704": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "720705": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "720706": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "720801": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10116
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720802": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10216
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720803": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "720804": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "720805": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "720806": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "720901": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10117
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720902": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10217
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "720903": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "720904": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "720905": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "720906": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "721001": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "721002": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "721003": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "721004": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "721005": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "721006": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "721101": {
+      "name": "敵將首領",
+      "type": 1,
+      "exchange_id": 3023,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          30102
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730201": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730202": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730203": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "730204": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "730205": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "730206": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "730301": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10121
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730302": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10221
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730303": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "730304": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "730305": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "730306": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "730401": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730402": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730403": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "730404": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "730405": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "730406": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "730501": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10122
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730502": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10222
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730503": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "730504": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "730505": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "730506": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "730601": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10123
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730602": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10223
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730603": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "730604": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "730605": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "730606": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "730701": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10124
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730702": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10224
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730703": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "730704": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "730705": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "730706": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "730801": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10125
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730802": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10225
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730803": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "730804": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "730805": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "730806": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "730901": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10126
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730902": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          10226
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "730903": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "730904": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "730905": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "730906": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "731001": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "731002": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "731003": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "731004": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "731005": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "731006": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "731101": {
+      "name": "敵將首領",
+      "type": 1,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          30103
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740201": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740202": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740203": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "740204": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "740205": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "740206": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "740301": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740302": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740303": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "740304": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "740305": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "740306": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "740401": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740402": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740403": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "740404": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "740405": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "740406": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "740501": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740502": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740503": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "740504": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "740505": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "740506": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "740601": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740602": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740603": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "740604": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "740605": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "740606": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "740701": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740702": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740703": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "740704": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "740705": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "740706": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "740801": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740802": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740803": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "740804": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "740805": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "740806": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "740901": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740902": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "740903": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "740904": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "740905": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "740906": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "740907": {
+      "name": "藏寶洞穴",
+      "type": 1,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "741001": {
+      "name": "守衛",
+      "type": 1,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "741002": {
+      "name": "高級守衛",
+      "type": 1,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "741003": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "741004": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "741005": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "741006": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "741101": {
+      "name": "敵將首領",
+      "type": 1,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40301
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "810201": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1101
+        ]
+      ]
+    },
+    "810202": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2101
+        ]
+      ]
+    },
+    "810203": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "810204": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "810205": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "810206": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "810301": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1102
+        ]
+      ]
+    },
+    "810302": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2102
+        ]
+      ]
+    },
+    "810303": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "810304": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "810305": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "810306": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "810401": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1103
+        ]
+      ]
+    },
+    "810402": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2103
+        ]
+      ]
+    },
+    "810403": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "810404": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "810405": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ]
+      ]
+    },
+    "810406": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "810501": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1104
+        ]
+      ]
+    },
+    "810502": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2104
+        ]
+      ]
+    },
+    "810503": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "810504": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "810505": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ]
+      ]
+    },
+    "810506": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "810601": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1103
+        ]
+      ]
+    },
+    "810602": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2103
+        ]
+      ]
+    },
+    "810603": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "810604": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "810605": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "810606": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "810701": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1104
+        ]
+      ]
+    },
+    "810702": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2104
+        ]
+      ]
+    },
+    "810703": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "810704": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "810705": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "810706": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "810801": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1105
+        ]
+      ]
+    },
+    "810802": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2105
+        ]
+      ]
+    },
+    "810803": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "810804": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "810805": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "810806": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "810901": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1106
+        ]
+      ]
+    },
+    "810902": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2106
+        ]
+      ]
+    },
+    "810903": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "810904": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "810905": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "810906": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "811001": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1106
+        ]
+      ]
+    },
+    "811002": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2106
+        ]
+      ]
+    },
+    "811003": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "811004": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "811005": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          2
+        ]
+      ]
+    },
+    "811006": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "811101": {
+      "name": "敵將首領",
+      "type": 1,
+      "exchange_id": 3023,
+      "ext": [
+        [
+          "radio",
+          600
+        ],
+        [
+          "group",
+          40101
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1000
+          ]
+        ]
+      ]
+    },
+    "820201": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1201
+        ]
+      ]
+    },
+    "820202": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2201
+        ]
+      ]
+    },
+    "820203": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "820204": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "820205": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "820206": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "820301": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1202
+        ]
+      ]
+    },
+    "820302": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2202
+        ]
+      ]
+    },
+    "820303": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "820304": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "820305": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "820306": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "820401": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1202
+        ]
+      ]
+    },
+    "820402": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2202
+        ]
+      ]
+    },
+    "820403": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "820404": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "820405": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "820406": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "820501": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1203
+        ]
+      ]
+    },
+    "820502": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2203
+        ]
+      ]
+    },
+    "820503": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "820504": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "820505": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "820506": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "820601": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1204
+        ]
+      ]
+    },
+    "820602": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2204
+        ]
+      ]
+    },
+    "820603": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "820604": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "820605": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ]
+      ]
+    },
+    "820606": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "820701": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1205
+        ]
+      ]
+    },
+    "820702": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2205
+        ]
+      ]
+    },
+    "820703": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "820704": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "820705": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ]
+      ]
+    },
+    "820706": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "820801": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1204
+        ]
+      ]
+    },
+    "820802": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2204
+        ]
+      ]
+    },
+    "820803": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "820804": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "820805": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "820806": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "820901": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1205
+        ]
+      ]
+    },
+    "820902": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2205
+        ]
+      ]
+    },
+    "820903": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "820904": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "820905": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "820906": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "821001": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1205
+        ]
+      ]
+    },
+    "821002": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2205
+        ]
+      ]
+    },
+    "821003": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "821004": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "821005": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "821006": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "821101": {
+      "name": "敵將首領",
+      "type": 1,
+      "exchange_id": 3023,
+      "ext": [
+        [
+          "radio",
+          950
+        ],
+        [
+          "group",
+          40101
+        ],
+        [
+          "strength",
+          1300,
+          [
+            "hp_max_per",
+            1560
+          ],
+          [
+            "atk_per",
+            1040
+          ]
+        ]
+      ]
+    },
+    "830201": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1311
+        ]
+      ]
+    },
+    "830202": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2311
+        ]
+      ]
+    },
+    "830203": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "830204": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "830205": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "830206": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "830301": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1311
+        ]
+      ]
+    },
+    "830302": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2311
+        ]
+      ]
+    },
+    "830303": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "830304": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "830305": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "830306": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "830401": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1311
+        ]
+      ]
+    },
+    "830402": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2311
+        ]
+      ]
+    },
+    "830403": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "830404": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "830405": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "830406": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "830501": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1312
+        ]
+      ]
+    },
+    "830502": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2312
+        ]
+      ]
+    },
+    "830503": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "830504": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "830505": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ]
+      ]
+    },
+    "830506": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "830601": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1312
+        ]
+      ]
+    },
+    "830602": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2312
+        ]
+      ]
+    },
+    "830603": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "830604": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "830605": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ]
+      ]
+    },
+    "830606": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "830701": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1312
+        ]
+      ]
+    },
+    "830702": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2312
+        ]
+      ]
+    },
+    "830703": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "830704": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "830705": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "830706": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "830801": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1313
+        ]
+      ]
+    },
+    "830802": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2313
+        ]
+      ]
+    },
+    "830803": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "830804": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "830805": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "830806": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "830901": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1314
+        ]
+      ]
+    },
+    "830902": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2314
+        ]
+      ]
+    },
+    "830903": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "830904": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "830905": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "830906": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "831001": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1314
+        ]
+      ]
+    },
+    "831002": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2314
+        ]
+      ]
+    },
+    "831003": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "831004": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "831005": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "831006": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "831101": {
+      "name": "敵將首領",
+      "type": 1,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40102
+        ],
+        [
+          "strength",
+          1500,
+          [
+            "hp_max_per",
+            1800
+          ],
+          [
+            "atk_per",
+            1200
+          ]
+        ]
+      ]
+    },
+    "840201": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1321
+        ]
+      ]
+    },
+    "840202": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2321
+        ]
+      ]
+    },
+    "840203": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "840204": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "840205": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "840206": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "840301": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1321
+        ]
+      ]
+    },
+    "840302": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2321
+        ]
+      ]
+    },
+    "840303": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "840304": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "840305": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "840306": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "840401": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1321
+        ]
+      ]
+    },
+    "840402": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2321
+        ]
+      ]
+    },
+    "840403": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "840404": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "840405": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "840406": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "840501": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1322
+        ]
+      ]
+    },
+    "840502": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2322
+        ]
+      ]
+    },
+    "840503": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "840504": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "840505": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ]
+      ]
+    },
+    "840506": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "840601": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1322
+        ]
+      ]
+    },
+    "840602": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2322
+        ]
+      ]
+    },
+    "840603": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "840604": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "840605": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ]
+      ]
+    },
+    "840606": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "840701": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1322
+        ]
+      ]
+    },
+    "840702": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2322
+        ]
+      ]
+    },
+    "840703": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "840704": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "840705": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "840706": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "840801": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1323
+        ]
+      ]
+    },
+    "840802": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2323
+        ]
+      ]
+    },
+    "840803": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "840804": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "840805": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "840806": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "840901": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1324
+        ]
+      ]
+    },
+    "840902": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2324
+        ]
+      ]
+    },
+    "840903": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "840904": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "840905": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "840906": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "840907": {
+      "name": "藏寶洞穴",
+      "type": 1,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "radio",
+          1500
+        ],
+        [
+          "group",
+          20101
+        ],
+        [
+          "strength",
+          1000,
+          [
+            "hp_max_per",
+            1000
+          ],
+          [
+            "atk_per",
+            1100
+          ]
+        ]
+      ]
+    },
+    "841001": {
+      "name": "守衛",
+      "type": 2,
+      "exchange_id": 3021,
+      "ext": [
+        [
+          "group",
+          1324
+        ]
+      ]
+    },
+    "841002": {
+      "name": "高級守衛",
+      "type": 2,
+      "exchange_id": 3022,
+      "ext": [
+        [
+          "group",
+          2324
+        ]
+      ]
+    },
+    "841003": {
+      "name": "回復泉水",
+      "type": 3,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "all_add_hp",
+          30
+        ]
+      ]
+    },
+    "841004": {
+      "name": "七星續命燈",
+      "type": 4,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "revive",
+          70,
+          100
+        ]
+      ]
+    },
+    "841005": {
+      "name": "夥伴僱傭",
+      "type": 5,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "num",
+          4
+        ],
+        [
+          "group",
+          1
+        ]
+      ]
+    },
+    "841006": {
+      "name": "旅行商人",
+      "type": 7,
+      "exchange_id": 0,
+      "ext": []
+    },
+    "841101": {
+      "name": "敵將首領",
+      "type": 1,
+      "exchange_id": 0,
+      "ext": [
+        [
+          "radio",
+          1000
+        ],
+        [
+          "group",
+          40102
+        ],
+        [
+          "strength",
+          2000,
+          [
+            "hp_max_per",
+            2500
+          ],
+          [
+            "atk_per",
+            1400
+          ]
+        ]
+      ]
+    },
+    "3021": {
+      "name": "遺物",
+      "type": 6,
+      "exchange_id": 0,
+      "ext": [
+        101,
+        102,
+        103
+      ]
+    },
+    "3022": {
+      "name": "高級遺物",
+      "type": 6,
+      "exchange_id": 0,
+      "ext": [
+        201,
+        202,
+        203
+      ]
+    },
+    "3023": {
+      "name": "極品遺物",
+      "type": 6,
+      "exchange_id": 0,
+      "ext": [
+        301,
+        302,
+        303
+      ]
+    }
+  },
+  "buffs": {
+    "10101": {
+      "name": "攻擊強化",
+      "quality": 1,
+      "range": []
+    },
+    "10102": {
+      "name": "攻擊強化",
+      "quality": 2,
+      "range": []
+    },
+    "10103": {
+      "name": "攻擊強化",
+      "quality": 3,
+      "range": []
+    },
+    "10201": {
+      "name": "生命強化",
+      "quality": 1,
+      "range": []
+    },
+    "10202": {
+      "name": "生命強化",
+      "quality": 2,
+      "range": []
+    },
+    "10203": {
+      "name": "生命強化",
+      "quality": 3,
+      "range": []
+    },
+    "10301": {
+      "name": "速度強化",
+      "quality": 1,
+      "range": []
+    },
+    "10302": {
+      "name": "速度強化",
+      "quality": 2,
+      "range": []
+    },
+    "10303": {
+      "name": "速度強化",
+      "quality": 3,
+      "range": []
+    },
+    "10501": {
+      "name": "治癒之章",
+      "quality": 1,
+      "range": []
+    },
+    "10502": {
+      "name": "治癒之章",
+      "quality": 2,
+      "range": []
+    },
+    "10503": {
+      "name": "治癒之章",
+      "quality": 3,
+      "range": []
+    },
+    "10602": {
+      "name": "遠征旗幟",
+      "quality": 2,
+      "range": []
+    },
+    "10603": {
+      "name": "遠征旗幟",
+      "quality": 3,
+      "range": []
+    },
+    "10701": {
+      "name": "體魄強化",
+      "quality": 1,
+      "range": []
+    },
+    "10702": {
+      "name": "體魄強化",
+      "quality": 2,
+      "range": []
+    },
+    "10703": {
+      "name": "體魄強化",
+      "quality": 3,
+      "range": []
+    },
+    "10801": {
+      "name": "愈力之軀",
+      "quality": 1,
+      "range": []
+    },
+    "10802": {
+      "name": "愈力之軀",
+      "quality": 2,
+      "range": []
+    },
+    "10803": {
+      "name": "愈力之軀",
+      "quality": 3,
+      "range": []
+    },
+    "20101": {
+      "name": "戰士攻擊",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20102": {
+      "name": "戰士攻擊",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20201": {
+      "name": "戰士暴擊",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20202": {
+      "name": "戰士暴擊",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20301": {
+      "name": "戰士暴傷",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20302": {
+      "name": "戰士暴傷",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20401": {
+      "name": "戰士物傷",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20402": {
+      "name": "戰士物傷",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20501": {
+      "name": "戰士雙暴",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "20502": {
+      "name": "戰士雙暴",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          3
+        ]
+      ]
+    },
+    "21101": {
+      "name": "異能攻擊",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21102": {
+      "name": "異能攻擊",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21201": {
+      "name": "異能暴擊",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21202": {
+      "name": "異能暴擊",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21301": {
+      "name": "異能暴傷",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21302": {
+      "name": "異能暴傷",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21401": {
+      "name": "異能法傷",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21402": {
+      "name": "異能法傷",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21501": {
+      "name": "異能雙暴",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21502": {
+      "name": "異能雙暴",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21601": {
+      "name": "異能控制",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "21602": {
+      "name": "異能控制",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          2
+        ]
+      ]
+    },
+    "22101": {
+      "name": "輔助閃躲",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          5
+        ]
+      ]
+    },
+    "22102": {
+      "name": "輔助閃躲",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          5
+        ]
+      ]
+    },
+    "22201": {
+      "name": "輔助抗控",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          5
+        ]
+      ]
+    },
+    "22202": {
+      "name": "輔助抗控",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          5
+        ]
+      ]
+    },
+    "22301": {
+      "name": "輔助速度",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          5
+        ]
+      ]
+    },
+    "22302": {
+      "name": "輔助速度",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          5
+        ]
+      ]
+    },
+    "22401": {
+      "name": "輔助治療",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          5
+        ]
+      ]
+    },
+    "22402": {
+      "name": "輔助治療",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          5
+        ]
+      ]
+    },
+    "23101": {
+      "name": "護衛閃躲",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          4
+        ]
+      ]
+    },
+    "23102": {
+      "name": "護衛閃躲",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          4
+        ]
+      ]
+    },
+    "23201": {
+      "name": "護衛抗控",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          4
+        ]
+      ]
+    },
+    "23202": {
+      "name": "護衛抗控",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          4
+        ]
+      ]
+    },
+    "23301": {
+      "name": "護衛速度",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          4
+        ]
+      ]
+    },
+    "23302": {
+      "name": "護衛速度",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          4
+        ]
+      ]
+    },
+    "23401": {
+      "name": "護衛受療",
+      "quality": 1,
+      "range": [
+        [
+          "career_type",
+          4
+        ]
+      ]
+    },
+    "23402": {
+      "name": "護衛受療",
+      "quality": 2,
+      "range": [
+        [
+          "career_type",
+          4
+        ]
+      ]
+    },
+    "27101": {
+      "name": "疾風之術",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          3
+        ]
+      ]
+    },
+    "27102": {
+      "name": "疾風之術",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          3
+        ]
+      ]
+    },
+    "28101": {
+      "name": "光之守護",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          4
+        ]
+      ]
+    },
+    "28102": {
+      "name": "光之守護",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          4
+        ]
+      ]
+    },
+    "30001": {
+      "name": "塗毒",
+      "quality": 1,
+      "range": []
+    },
+    "30002": {
+      "name": "塗毒",
+      "quality": 2,
+      "range": []
+    },
+    "30003": {
+      "name": "塗毒",
+      "quality": 3,
+      "range": []
+    },
+    "30101": {
+      "name": "傷害加深",
+      "quality": 1,
+      "range": []
+    },
+    "30102": {
+      "name": "傷害加深",
+      "quality": 2,
+      "range": []
+    },
+    "30103": {
+      "name": "傷害加深",
+      "quality": 3,
+      "range": []
+    },
+    "30201": {
+      "name": "受創急療",
+      "quality": 1,
+      "range": []
+    },
+    "30202": {
+      "name": "受創急療",
+      "quality": 2,
+      "range": []
+    },
+    "30203": {
+      "name": "受創急療",
+      "quality": 3,
+      "range": []
+    },
+    "30301": {
+      "name": "格擋盾",
+      "quality": 1,
+      "range": []
+    },
+    "30302": {
+      "name": "格擋盾",
+      "quality": 2,
+      "range": []
+    },
+    "30303": {
+      "name": "格擋盾",
+      "quality": 3,
+      "range": []
+    },
+    "30401": {
+      "name": "自我修復",
+      "quality": 1,
+      "range": []
+    },
+    "30402": {
+      "name": "自我修復",
+      "quality": 2,
+      "range": []
+    },
+    "30403": {
+      "name": "自我修復",
+      "quality": 3,
+      "range": []
+    },
+    "30501": {
+      "name": "折刃",
+      "quality": 1,
+      "range": []
+    },
+    "30502": {
+      "name": "折刃",
+      "quality": 2,
+      "range": []
+    },
+    "30503": {
+      "name": "折刃",
+      "quality": 3,
+      "range": []
+    },
+    "30602": {
+      "name": "汲魂之術",
+      "quality": 2,
+      "range": []
+    },
+    "30603": {
+      "name": "汲魂之術",
+      "quality": 3,
+      "range": []
+    },
+    "30701": {
+      "name": "輕羽之術",
+      "quality": 1,
+      "range": []
+    },
+    "30702": {
+      "name": "輕羽之術",
+      "quality": 2,
+      "range": []
+    },
+    "30703": {
+      "name": "輕羽之術",
+      "quality": 3,
+      "range": []
+    },
+    "30802": {
+      "name": "活力之萃",
+      "quality": 2,
+      "range": []
+    },
+    "30803": {
+      "name": "活力之萃",
+      "quality": 3,
+      "range": []
+    },
+    "30902": {
+      "name": "榮光守護",
+      "quality": 2,
+      "range": []
+    },
+    "30903": {
+      "name": "榮光守護",
+      "quality": 3,
+      "range": []
+    },
+    "35101": {
+      "name": "奧技淨化",
+      "quality": 1,
+      "range": []
+    },
+    "35102": {
+      "name": "奧技淨化",
+      "quality": 2,
+      "range": []
+    },
+    "35103": {
+      "name": "奧技淨化",
+      "quality": 3,
+      "range": []
+    },
+    "41102": {
+      "name": "寒冰霜雪",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          1
+        ]
+      ]
+    },
+    "41103": {
+      "name": "寒冰霜雪",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          1
+        ]
+      ]
+    },
+    "41202": {
+      "name": "寒冰侵襲",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          1
+        ]
+      ]
+    },
+    "41203": {
+      "name": "寒冰侵襲",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          1
+        ]
+      ]
+    },
+    "42102": {
+      "name": "灼熱之氣",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          2
+        ]
+      ]
+    },
+    "42103": {
+      "name": "灼熱之氣",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          2
+        ]
+      ]
+    },
+    "42202": {
+      "name": "灼熱之刃",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          2
+        ]
+      ]
+    },
+    "42203": {
+      "name": "灼熱之刃",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          2
+        ]
+      ]
+    },
+    "43102": {
+      "name": "靈動一擊",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          3
+        ]
+      ]
+    },
+    "43103": {
+      "name": "靈動一擊",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          3
+        ]
+      ]
+    },
+    "44102": {
+      "name": "神靈之志",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          4
+        ]
+      ]
+    },
+    "44103": {
+      "name": "神靈之志",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          4
+        ]
+      ]
+    },
+    "45102": {
+      "name": "暗咒之刃",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          5
+        ]
+      ]
+    },
+    "45103": {
+      "name": "暗咒之刃",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          5
+        ]
+      ]
+    },
+    "45202": {
+      "name": "魔化侵蝕",
+      "quality": 2,
+      "range": [
+        [
+          "camp_type",
+          5
+        ]
+      ]
+    },
+    "45203": {
+      "name": "魔化侵蝕",
+      "quality": 3,
+      "range": [
+        [
+          "camp_type",
+          5
+        ]
+      ]
+    },
+    "46103": {
+      "name": "秘術物連",
+      "quality": 3,
+      "range": []
+    },
+    "46203": {
+      "name": "秘術暴追",
+      "quality": 3,
+      "range": []
+    },
+    "46303": {
+      "name": "秘術穿透",
+      "quality": 3,
+      "range": []
+    },
+    "47103": {
+      "name": "秘術法連",
+      "quality": 3,
+      "range": []
+    },
+    "47203": {
+      "name": "秘術挑釁",
+      "quality": 3,
+      "range": []
+    },
+    "47303": {
+      "name": "秘術波動",
+      "quality": 3,
+      "range": []
+    },
+    "48103": {
+      "name": "秘術再生",
+      "quality": 3,
+      "range": []
+    },
+    "48203": {
+      "name": "秘術保命",
+      "quality": 3,
+      "range": []
+    },
+    "48303": {
+      "name": "秘術神祐",
+      "quality": 3,
+      "range": []
+    },
+    "49103": {
+      "name": "秘術再生",
+      "quality": 3,
+      "range": []
+    },
+    "49203": {
+      "name": "秘術保命",
+      "quality": 3,
+      "range": []
+    },
+    "49303": {
+      "name": "秘術神祐",
+      "quality": 3,
+      "range": []
+    },
+    "60102": {
+      "name": "必勝之志",
+      "quality": 2,
+      "range": []
+    },
+    "60202": {
+      "name": "勝利旗幟",
+      "quality": 2,
+      "range": []
+    },
+    "1001": {
+      "name": "專屬-百裂冰瀑",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          10505
+        ]
+      ]
+    },
+    "1002": {
+      "name": "專屬-寒霜晶蝶",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          10502
+        ]
+      ]
+    },
+    "1003": {
+      "name": "專屬-爆炎破碎",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          20508
+        ]
+      ]
+    },
+    "1004": {
+      "name": "專屬-靈能震波",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          20507
+        ]
+      ]
+    },
+    "1005": {
+      "name": "專屬-幻影爪擊",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          30508
+        ]
+      ]
+    },
+    "1006": {
+      "name": "專屬-颶風爆殺",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          30509
+        ]
+      ]
+    },
+    "1007": {
+      "name": "專屬-裁決射線",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          40509
+        ]
+      ]
+    },
+    "1008": {
+      "name": "專屬-歡樂女神",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          40507
+        ]
+      ]
+    },
+    "1009": {
+      "name": "專屬-滿月斬首",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          50504
+        ]
+      ]
+    },
+    "1010": {
+      "name": "專屬-星界死神",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          50508
+        ]
+      ]
+    },
+    "1011": {
+      "name": "專屬-冥界撕裂",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          50502
+        ]
+      ]
+    },
+    "1012": {
+      "name": "專屬-冰山碎爆",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          10510
+        ]
+      ]
+    },
+    "1013": {
+      "name": "專屬-反應導彈",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          20504
+        ]
+      ]
+    },
+    "1014": {
+      "name": "專屬-智械空襲",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          30510
+        ]
+      ]
+    },
+    "1015": {
+      "name": "專屬-泡沫洗禮",
+      "quality": 3,
+      "range": [
+        [
+          "partner",
+          10501
+        ]
+      ]
+    },
+    "99991": {
+      "name": "攻擊加成",
+      "quality": 1,
+      "range": []
+    },
+    "99992": {
+      "name": "傷害加成",
+      "quality": 1,
+      "range": []
+    },
+    "99993": {
+      "name": "暴擊率加成",
+      "quality": 1,
+      "range": []
+    },
+    "99994": {
+      "name": "閃躲加成",
+      "quality": 1,
+      "range": []
+    },
+    "99995": {
+      "name": "免傷加成",
+      "quality": 1,
+      "range": []
+    },
+    "99996": {
+      "name": "生命值加成",
+      "quality": 1,
+      "range": []
+    }
+  },
+  "orders": {
+    "1": {
+      "1": 0,
+      "2": 400,
+      "3": 800,
+      "4": 1200,
+      "5": 1600,
+      "6": 2000,
+      "7": 2400,
+      "8": 2800,
+      "9": 3200,
+      "10": 3600,
+      "11": 4000,
+      "12": 4400,
+      "13": 4800,
+      "14": 5200,
+      "15": 5600,
+      "16": 6000,
+      "17": 6400,
+      "18": 6800,
+      "19": 7200,
+      "20": 7600,
+      "21": 8000,
+      "22": 8400,
+      "23": 8800,
+      "24": 9200,
+      "25": 9600,
+      "26": 10000,
+      "27": 10400,
+      "28": 10800,
+      "29": 11200,
+      "30": 11600,
+      "31": 12000
+    },
+    "2": {
+      "1": 0,
+      "2": 400,
+      "3": 800,
+      "4": 1200,
+      "5": 1600,
+      "6": 2000,
+      "7": 2400,
+      "8": 2800,
+      "9": 3200,
+      "10": 3600,
+      "11": 4000,
+      "12": 4400,
+      "13": 4800,
+      "14": 5200,
+      "15": 5600,
+      "16": 6000,
+      "17": 6400,
+      "18": 6800,
+      "19": 7200,
+      "20": 7600,
+      "21": 8000,
+      "22": 8400,
+      "23": 8800,
+      "24": 9200,
+      "25": 9600,
+      "26": 10000,
+      "27": 10400,
+      "28": 10800,
+      "29": 11200,
+      "30": 11600,
+      "31": 12000
+    }
+  },
+  "sourceHashes": {
+    "src_lua\\config\\planes_data.lua": "1711e6d71c09a2b1f98e28e9e78fc1b4e3224c6d7ff527d673ca3494323cc88e",
+    "src_lua\\config\\planes_war_order_data.lua": "f3aa44e0e900cee7008c6ab880d0ebee8980230862a50918db063c7a2588a902"
+  }
+}

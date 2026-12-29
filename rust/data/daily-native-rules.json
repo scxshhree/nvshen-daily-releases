@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "dailyKeys": [
+    "hangji",
+    "sign",
+    "dailygift",
+    "7day",
+    "yueka",
+    "online",
+    "mail",
+    "friendenergy",
+    "goldtouch",
+    "date",
+    "recruit",
+    "tower",
+    "stonedun",
+    "arena",
+    "donate",
+    "equipmake",
+    "guildboss",
+    "dispatch",
+    "fastcombat",
+    "element",
+    "heaven",
+    "bossrealm",
+    "endless2",
+    "feat",
+    "orderact",
+    "battlepass",
+    "festival",
+    "actclaim"
+  ],
+  "objectiveIds": {
+    "recruit": 90003,
+    "tower": 90012,
+    "arena": 90005,
+    "endless2": 90018,
+    "guildboss": 90013,
+    "donate": 90014,
+    "dispatch": 90020,
+    "stonedun": 90023,
+    "equipmake": 90024,
+    "date": 90025
+  },
+  "passKeys": [
+    "orderact",
+    "battlepass"
+  ],
+  "rewardTail": [
+    "orderact",
+    "battlepass",
+    "festival",
+    "actclaim"
+  ],
+  "caretakerAlwaysExcluded": [
+    "goldtouch"
+  ],
+  "chestThresholds": [
+    25,
+    50,
+    75,
+    100
+  ],
+  "dispatchDefaults": {
+    "enabled": true,
+    "interval_min": 15,
+    "unlimited": true,
+    "cycle_gold": 120,
+    "day_gold": 600,
+    "max_orders": 100,
+    "max_refresh": 1000,
+    "idle_headroom": 2000,
+    "diamond_refresh": true,
+    "idle_enabled": false
+  },
+  "caretakerGuiDispatchRefreshOverride": false,
+  "normalizationFunctionLine": 90,
+  "normalizationFunctionEndLine": 198
+}

@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "levels": [
+    {
+      "id": 1,
+      "name": "陣營克制教學",
+      "partner_id": [
+        96011,
+        96012,
+        96013
+      ],
+      "required_partner": [],
+      "ban_pos": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "unlock": [],
+      "formation": 1,
+      "flag": 0,
+      "tips": "暴風隊能克制冰海軍",
+      "plan": {
+        "formation_type": 1,
+        "pos_info": [
+          {
+            "pos": 1,
+            "id": 96013
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "name": "控制教學",
+      "partner_id": [
+        96021,
+        96022,
+        96023
+      ],
+      "required_partner": [
+        [
+          96029,
+          4
+        ]
+      ],
+      "ban_pos": [
+        2,
+        3,
+        5
+      ],
+      "unlock": [
+        1
+      ],
+      "formation": 1,
+      "flag": 0,
+      "tips": "冰海之心能釋放控制",
+      "plan": {
+        "formation_type": 1,
+        "pos_info": [
+          {
+            "pos": 1,
+            "id": 96021
+          },
+          {
+            "pos": 4,
+            "id": 96029
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "name": "減益buff教學",
+      "partner_id": [
+        96031,
+        96032,
+        96033
+      ],
+      "required_partner": [
+        [
+          96039,
+          4
+        ]
+      ],
+      "ban_pos": [
+        2,
+        3,
+        5
+      ],
+      "unlock": [
+        2
+      ],
+      "formation": 1,
+      "flag": 0,
+      "tips": "集群母巢能使對面防禦降低",
+      "plan": {
+        "formation_type": 1,
+        "pos_info": [
+          {
+            "pos": 1,
+            "id": 96031
+          },
+          {
+            "pos": 4,
+            "id": 96039
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "name": "出手順序教學",
+      "partner_id": [
+        96041,
+        96042,
+        96043
+      ],
+      "required_partner": [
+        [
+          96049,
+          4
+        ]
+      ],
+      "ban_pos": [
+        2,
+        3,
+        5
+      ],
+      "unlock": [
+        3
+      ],
+      "formation": 1,
+      "flag": 0,
+      "tips": "寒霜晶蝶能使對面減速",
+      "plan": {
+        "formation_type": 1,
+        "pos_info": [
+          {
+            "pos": 1,
+            "id": 96041
+          },
+          {
+            "pos": 4,
+            "id": 96049
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "name": "增益buff教學",
+      "partner_id": [
+        96051,
+        96052,
+        96053
+      ],
+      "required_partner": [
+        [
+          96059,
+          4
+        ]
+      ],
+      "ban_pos": [
+        2,
+        3,
+        5
+      ],
+      "unlock": [
+        4
+      ],
+      "formation": 1,
+      "flag": 0,
+      "tips": "幻影氣泡能提升己方屬性",
+      "plan": {
+        "formation_type": 1,
+        "pos_info": [
+          {
+            "pos": 1,
+            "id": 96051
+          },
+          {
+            "pos": 4,
+            "id": 96059
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "name": "站位教學",
+      "partner_id": [
+        96065
+      ],
+      "required_partner": [
+        [
+          96066,
+          1
+        ]
+      ],
+      "ban_pos": [
+        2,
+        3
+      ],
+      "unlock": [
+        5
+      ],
+      "formation": 5,
+      "flag": 0,
+      "tips": "保護輸出，避開深淵鯨鯊（請拖動夥伴變更站位）",
+      "plan": {
+        "formation_type": 5,
+        "pos_info": [
+          {
+            "pos": 1,
+            "id": 96066
+          },
+          {
+            "pos": 5,
+            "id": 96065
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "name": "陣法教學",
+      "partner_id": [],
+      "required_partner": [
+        [
+          96075,
+          3
+        ],
+        [
+          96076,
+          2
+        ],
+        [
+          96077,
+          1
+        ],
+        [
+          96078,
+          4
+        ],
+        [
+          96079,
+          5
+        ]
+      ],
+      "ban_pos": [],
+      "unlock": [
+        6
+      ],
+      "formation": 0,
+      "flag": 1,
+      "tips": "掠陣，能讓己方三個輸出站後排",
+      "plan": {
+        "formation_type": 5,
+        "pos_info": [
+          {
+            "pos": 1,
+            "id": 96077
+          },
+          {
+            "pos": 2,
+            "id": 96076
+          },
+          {
+            "pos": 3,
+            "id": 96075
+          },
+          {
+            "pos": 4,
+            "id": 96078
+          },
+          {
+            "pos": 5,
+            "id": 96079
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "name": "陣容教學",
+      "partner_id": [
+        96081,
+        96082,
+        96083
+      ],
+      "required_partner": [
+        [
+          96086,
+          1
+        ],
+        [
+          96087,
+          4
+        ],
+        [
+          96088,
+          2
+        ],
+        [
+          96089,
+          5
+        ]
+      ],
+      "ban_pos": [],
+      "unlock": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "formation": 6,
+      "flag": 0,
+      "tips": "靈能迴響能讓己方暴擊回血",
+      "plan": {
+        "formation_type": 6,
+        "pos_info": [
+          {
+            "pos": 1,
+            "id": 96086
+          },
+          {
+            "pos": 2,
+            "id": 96088
+          },
+          {
+            "pos": 3,
+            "id": 96081
+          },
+          {
+            "pos": 4,
+            "id": 96087
+          },
+          {
+            "pos": 5,
+            "id": 96089
+          }
+        ]
+      }
+    }
+  ],
+  "planScope": "Legal tip-derived choices; not a claim of verified victories",
+  "sourceHashes": {
+    "src_lua\\config\\training_camp_data.lua": "83b0295af5fb7ce2d85c07f1276e5dd050f58a0f12316c8ba5a2407e2c139938",
+    "src_lua\\config\\unit_data3.lua": "5ea283739981cfedd9cbb34dbf66e9d3e1cf9e03d0682531547b8fdf11d1abe4",
+    "src_lua\\config\\formation_data.lua": "b268cddfc19455ca35a1530462723b3cf538fe9c500f0184be4948e27eb17ab5"
+  }
+}
